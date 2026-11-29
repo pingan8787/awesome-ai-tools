@@ -2168,6 +2168,7 @@ Join 2700+ creators to reach billions of people globally
 
 
 73. [TinyTools](https://tinytools-smoky.vercel.app/) 👉 Free browser-based AI background remover that runs fully on-device via WebAssembly — no upload, no signup. Also includes OG image generator, favicon generator, color palette generator, SEO meta tag generator, AI cost calculator, and AI robots.txt generator. Open source.
+74. [Pinin](https://pinin.ai/) 👉 AI photo restoration for old and damaged photographs — repairs scratches, tears, creases and water damage, fixes fading and blur, upscales low-resolution scans, and colorizes black-and-white photos in one pass at print resolution. First photo free, no watermark, no credit card.
 ## 8. <a name='TextSpeech'></a>🗣️ Text & Speech
 
 1. [AI Alfred](https://www.theaialfred.com/) 👉 Summarize what you want in 1 single click, using AI
