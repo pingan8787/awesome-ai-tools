@@ -1790,7 +1790,9 @@ Join 2700+ creators to reach billions of people globally
 
 96. [HeyVid](https://heyvid.ai) 👉 All-in-one AI video and image generator with text-to-image and text-to-video in a single workspace.
 
-97. [Magic Hour](https://magichour.ai/) 👉 Create and edit AI videos, images, and audio with text-to-video, image-to-video, face swap, lip sync, and a public API.
+97. [OpenMontage Drama Studio](https://github.com/charliewwdev/OpenMontage) 👉 Self-hosted, open-source (AGPL-3.0) studio for AI vertical short dramas: script, characters, scenes, props, storyboard, voice and edit, with versioned reference-image assets reused across shots. Video/image via paid Seedance/Seedream APIs or your own ComfyUI.
+
+98. [Magic Hour](https://magichour.ai/) 👉 Create and edit AI videos, images, and audio with text-to-video, image-to-video, face swap, lip sync, and a public API.
 
 ## 6. <a name='Design'></a>🎨 Design
 
@@ -2015,6 +2017,8 @@ Join 2700+ creators to reach billions of people globally
 125. [Icon Craft AI](https://iconcraftai.com/) 👉 Accelerate Your Icon Creation Process: Harness the Power of Our AI Digital Icon Generator for Your Business Website, Applications, and Brand.
 
 126. [Image3D](https://image3d.io/) 👉 Convert images into 3D assets with GLB, OBJ, STL, and PLY exports.
+
+127. [Spaceora](https://spaceora.app) 👉 AI-powered interior, exterior, virtual staging, and garden design platform plus a free Before & After Photo Maker. Upload a photo of any room or backyard to generate realistic redesigns in seconds.
 
 ## 7. <a name='ImageEditing'></a>📷 Image Editing
 
@@ -2584,6 +2588,8 @@ Join 2700+ creators to reach billions of people globally
 60. [CiteMe](https://www.citeme.ai/) 👉 AI-powered academic citation generator that searches 11+ databases (OpenAlex, PubMed, Semantic Scholar, CrossRef) and formats in 40+ CSL styles (APA, MLA, Chicago, ABNT). Available as browser extension, Google Docs add-on, and Word add-in.
 
 61. [BGPT MCP](https://github.com/connerlambden/bgpt-mcp) 👉 搜索科学论文，从全文研究中提取结构化实验数据。支持 SSE 和 Streamable HTTP。
+
+62. [Slashspace](https://www.slashspace.ai/) 👉 Local-first desktop AI canvas for research: branch chats, add PDFs and web pages as context, and compare models side by side.
 
 ## 11. <a name='AvatarsProfilePics'></a>🧑 Avatars & Profile Pics
 
