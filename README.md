@@ -3648,6 +3648,8 @@ Altered AI is ideal for anyone who needs high-quality voice content for their br
 
 34. [AceTagGen](https://acetaggen.com) 👉 Structured prompt builder for Suno AI. 12-step tag picker with a few thousand tested tags and an open-source scorer on npm. Free core, no signup.
 
+35. [Personalized Song Gift](https://personalized-song-gift.com/) 👉 A personalized song gift with their name in the chorus, written from your story. Hear two 60-second versions free in minutes (no account or card), then unlock one-time from $9.99.
+
 ## 20. <a name='Emails'></a>📥 Emails
 
 1. [BaruaAI](https://baruaai.com/) 👉 Save time and effort with AI email sequence generation
