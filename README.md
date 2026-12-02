@@ -4056,6 +4056,8 @@ Altered AI is ideal for anyone who needs high-quality voice content for their br
 
 15. [KeepRule](https://keeprule.com/) 👉 AI-powered investment discipline tracking with principles from 26 legendary investors including Buffett, Munger, and Dalio. Features scenario analysis and psychological tests.
 
+16. [UnHideA](https://unhidea.com/en/) 👉 Global investment research platform explaining institutional broker briefs, interviews, and daily market recaps with clear source attribution and target-price reasoning, plus a remote Wall Street Research MCP Server.
+
 ## 29. <a name='FashionStyle'></a>👜 Fashion & Style
 
 1. [AweMyFace](https://apps.apple.com/app/apple-store/id1621101995) 👉 AweMyFace — is a skincare app and your only guide on the way to the perfect skin.
