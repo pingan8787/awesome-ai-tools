@@ -1796,6 +1796,8 @@ Join 2700+ creators to reach billions of people globally
 
 1. [Adobe Sensei](https://www.adobe.com/sensei.html) 👉 Power incredible experiences with AI.
 
+1. [Refto](https://refto.one) 👉 Local-first Mac reference library with on-device AI visual, semantic, color, and OCR search for images, videos, PDFs, and web pages (plus a free web design inspiration gallery at [refto.one/explore](https://refto.one/explore)).
+
 2. [AI Reality](https://aireality.tech/) 👉 Create augmented reality prototypes through text from AI. Learn by doing and discover how to empower your AR projects with this technology.
 
 3. [AI Room Planner](https://airoomplanner.com/) 👉 Get hundreds of interior design ideas for your room - free with no limit.
