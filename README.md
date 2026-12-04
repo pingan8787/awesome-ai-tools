@@ -1592,7 +1592,7 @@ Describe the problem your product/service solves. Help the bot with top level in
 
 105. [Sistava](https://sistava.com) 👉 AI agent orchestration platform for deploying and operating multiple AI agents that run sales, marketing, finance, and customer support. Reach agents through Slack, WhatsApp, email, voice, Telegram, API, MCP, A2A, and webhooks, with full computer use on your own OS.
 
-106. [MimikFlow](https://mimikflow.com) 👉 AI SDR that finds hot leads (buying signals, post engagers, profile visitors) and works them across LinkedIn, email, WhatsApp and phone until the meeting is booked.
+106. [MimikFlow](https://mimikflow.com) 👉 AI SDR that finds hot leads (buying signals, post engagers, profile visitors), works them across LinkedIn, email and WhatsApp, finds their phone numbers for a call list, and books the meetings.
 
 ## 5. <a name='Video'></a>🎥 Video
 
