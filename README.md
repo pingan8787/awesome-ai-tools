@@ -1792,6 +1792,8 @@ Join 2700+ creators to reach billions of people globally
 
 97. [OpenMontage Drama Studio](https://github.com/charliewwdev/OpenMontage) 👉 Self-hosted, open-source (AGPL-3.0) studio for AI vertical short dramas: script, characters, scenes, props, storyboard, voice and edit, with versioned reference-image assets reused across shots. Video/image via paid Seedance/Seedream APIs or your own ComfyUI.
 
+98. [Wery](https://www.wery.ai/en) 👉 Multi-agent AI creative workspace for connected video, image, storyboard, and music production across frontier models (Seedance 2.5, Kling, Veo, Runway), paired with standalone video utilities ([WeryAI Video Extender](https://www.weryai.com/ai-video-extender), Video to Anime, Subtitle Remover) and an open [50-prompt benchmark](https://github.com/WeryAI-Developer/awesome-ai-video-benchmarks).
+
 ## 6. <a name='Design'></a>🎨 Design
 
 1. [Adobe Sensei](https://www.adobe.com/sensei.html) 👉 Power incredible experiences with AI.
