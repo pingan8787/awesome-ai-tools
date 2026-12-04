@@ -1792,6 +1792,8 @@ Join 2700+ creators to reach billions of people globally
 
 97. [OpenMontage Drama Studio](https://github.com/charliewwdev/OpenMontage) 👉 Self-hosted, open-source (AGPL-3.0) studio for AI vertical short dramas: script, characters, scenes, props, storyboard, voice and edit, with versioned reference-image assets reused across shots. Video/image via paid Seedance/Seedream APIs or your own ComfyUI.
 
+98. [VideoTranslator.org](https://videotranslator.org) 👉 Pay-as-you-go AI video translator and bilingual subtitle editor supporting videos up to 2 hours (2 GB) across 31 languages. Transcribe speech, edit side-by-side subtitles, export SRT/VTT/ASS/TXT, render burned-in or soft-subtitled MP4s, and add optional AI voice dubbing; includes a standalone [AI SRT Translator](https://videotranslator.org/tools/srt-translator).
+
 ## 6. <a name='Design'></a>🎨 Design
 
 1. [Adobe Sensei](https://www.adobe.com/sensei.html) 👉 Power incredible experiences with AI.
