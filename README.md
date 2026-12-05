@@ -3954,6 +3954,8 @@ Altered AI is ideal for anyone who needs high-quality voice content for their br
 
 18. [TextureLab](https://www.texturelab.xyz/) 👉 Generate 3D textures for your game in seconds thanks to AI.
 
+19. [ThreeNative Studio](https://threenative.com/studio/) 👉 Chat with an AI agent to build a 3D Three.js game, with a live playable preview and TypeScript source export. Free trial, no card required.
+
 ## 26. <a name='HomeArchitecture'></a>🏠 Home & Architecture
 
 1. [AI Room Planner](https://airoomplanner.com/interiorai/design) 👉 AI Room Planner - Interior Design By AI
