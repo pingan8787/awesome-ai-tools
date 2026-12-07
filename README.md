@@ -1726,6 +1726,8 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Tunes For Tales](https://tunesfortales.fun/) — Recommends songs that vibe with your story and emotions.
 - [AceTagGen](https://acetaggen.com) — Structured prompt builder for Suno AI. 12-step tag picker with a few thousand tested tags and an open-source scorer on npm. Free core, no signup.
 - [GrooveSheet](https://www.groovesheet.net/) — Turns any song into sheet music for drums, piano, guitar and bass, a chord chart, isolated stems and MIDI. Export PDF, MusicXML or Guitar Pro. Free 30-second preview of any song.
+- [Name in Tune](https://nameintune.com/) — Personalized English song gifts with editable lyrics, paid MP3/WAV recordings, and a private gift page.
+
 
 <a id="category-20"></a>
 ## 📥 Emails
