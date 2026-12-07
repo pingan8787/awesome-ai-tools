@@ -804,6 +804,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [CutVoke](https://github.com/frankShan001/CutVoke) — Open-source (MIT), local-first AI video editor with a built-in MCP server: Claude Code, Codex, Cursor or any MCP client can cut, caption and add effects, then you finish the edit by hand on the same multi-track timeline. Desktop app for Windows, macOS and Linux (preview).
 
 <a id="category-6"></a>
+- [RemakeReel](https://remakereel.com/) — Browser-based, template-first AI photo-to-video generator that turns 1–3 photos into personalized trending short-form clips (dance routines, pet memes, monochrome cinema edits, and holiday videos) with zero prompt writing, a free 3-second preview, and pay-per-video 720p/1080p watermark-free MP4 exports.
 ## 🎨 Design
 
 - [Adobe Sensei](https://www.adobe.com/sensei.html) — Power incredible experiences with AI.
