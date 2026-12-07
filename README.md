@@ -1796,9 +1796,11 @@ Join 2700+ creators to reach billions of people globally
 
 97. [OpenMontage Drama Studio](https://github.com/charliewwdev/OpenMontage) 👉 Self-hosted, open-source (AGPL-3.0) studio for AI vertical short dramas: script, characters, scenes, props, storyboard, voice and edit, with versioned reference-image assets reused across shots. Video/image via paid Seedance/Seedream APIs or your own ComfyUI.
 
-98. [Recut](https://tryrecut.com) 👉 AI video agent: resize for TikTok/Reels/Shorts, captions, music and long-to-short, from one prompt.
+98. [SurgeShorts](https://surgeshorts.com) 👉 Paste a past YouTube live, Twitch VOD or Kick broadcast and SurgeShorts reads the chat across the whole stream, ranks the moments chat reacted to most and plays each one on the page. Any part exports as a 9:16 short for TikTok, YouTube Shorts and Reels, or as a 16:9 MP4. Finding where chat reacted is free with no sign-up; free plan with daily exports, Pro $19/month.
 
-99. [Angry Dance](https://angrydance.com/) 👉 Turn a single portrait, duo photo, or pet photo into watermark-free AI dance, dog dance, and hug videos powered by Kling 2.5 Turbo, Muse Video, and Hailuo 2.3 Fast.
+99. [Recut](https://tryrecut.com) 👉 AI video agent: resize for TikTok/Reels/Shorts, captions, music and long-to-short, from one prompt.
+
+100. [Angry Dance](https://angrydance.com/) 👉 Turn a single portrait, duo photo, or pet photo into watermark-free AI dance, dog dance, and hug videos powered by Kling 2.5 Turbo, Muse Video, and Hailuo 2.3 Fast.
 
 ## 6. <a name='Design'></a>🎨 Design
 
