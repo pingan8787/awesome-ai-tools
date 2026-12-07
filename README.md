@@ -3637,36 +3637,42 @@ Altered AI is ideal for anyone who needs high-quality voice content for their br
 
 18. [Musenet](https://openai.com/blog/musenet/) 👉 We’ve created Musenet, a deep neural network that can generate 4-minute musical compositions with 10 different instruments and can combine styles from country to Mozart to the Beatles.
 
-19. [Musico](https://www.musi-co.com/) 👉 Musico is an AI-driven software engine that generates music. It can react to gesture, movement, code or other sound.
+19. [MusicBun](https://musicbun.com/) 👉 An AI music generator you chat with. Describe a song in plain words, edit the lyrics and style, then get two finished songs, sung or instrumental.
 
-20. [Natural Language Playlist](https://www.naturallanguageplaylist.com/) 👉 Natural Language Playlist
+20. [Musico](https://www.musi-co.com/) 👉 Musico is an AI-driven software engine that generates music. It can react to gesture, movement, code or other sound.
 
-21. [Orb Producer](https://www.orbplugins.com/orb-producer-suite/) 👉 Orb Producer Suite is a set of 4 unique AI music plugins, computing infinite patterns, chord progressions, melodies , basslines and arpeggios
+21. [Natural Language Playlist](https://www.naturallanguageplaylist.com/) 👉 Natural Language Playlist
 
-22. [PlaylistAI](https://www.playlistai.app/) 👉 The best app for making playlists on Spotify and Apple Music. Create playlists from AI prompts, images, videos, and your most-listened-to music.
+22. [Orb Producer](https://www.orbplugins.com/orb-producer-suite/) 👉 Orb Producer Suite is a set of 4 unique AI music plugins, computing infinite patterns, chord progressions, melodies , basslines and arpeggios
 
-23. [Raplyrics](https://raplyrics.eu/) 👉 AI generated rap music lyrics, compose in the styles of your preferred artists.
+23. [PlaylistAI](https://www.playlistai.app/) 👉 The best app for making playlists on Spotify and Apple Music. Create playlists from AI prompts, images, videos, and your most-listened-to music.
 
-24. [Riffusion](https://www.riffusion.com/) 👉 Stable diffusion for real-time music generation
+24. [Raplyrics](https://raplyrics.eu/) 👉 AI generated rap music lyrics, compose in the styles of your preferred artists.
 
-25. [Songmastr](https://www.songmastr.com/) 👉 Master your song to a commercial reference track automatically using AI. FREE (7/week) & no registration.
+25. [Riffusion](https://www.riffusion.com/) 👉 Stable diffusion for real-time music generation
 
-26. [Songtell](https://www.songtell.com/) 👉 Unlock the hidden depths of your favorite songs with the help of AI. Discover the true meaning behind the lyrics you love with Songtell.
+26. [Songmastr](https://www.songmastr.com/) 👉 Master your song to a commercial reference track automatically using AI. FREE (7/week) & no registration.
 
-27. [Suede](https://suedeai.ai) 👉 AI music and video generation with automatic on-chain ownership and licensing/royalty routing.
-28. [Soundful](https://soundful.com/) 👉 Soundful is an AI Music Generator platform that enables content creators and music artists to create unlimited tracks and monetize music.
+27. [Songtell](https://www.songtell.com/) 👉 Unlock the hidden depths of your favorite songs with the help of AI. Discover the true meaning behind the lyrics you love with Songtell.
 
-29. [Soundraw](https://soundraw.io/) 👉 Your personal AI music generator.
+28. [Suede](https://suedeai.ai) 👉 AI music and video generation with automatic on-chain ownership and licensing/royalty routing.
+29. [Soundful](https://soundful.com/) 👉 Soundful is an AI Music Generator platform that enables content creators and music artists to create unlimited tracks and monetize music.
 
-30. [Splash](https://www.splashmusic.com/) 👉 Bringing the joy of music making to everyone
+30. [Soundraw](https://soundraw.io/) 👉 Your personal AI music generator.
 
-31. [Staccato](https://staccato.ai/) 👉 Generative AI for musicians & lyricists.
+31. [Splash](https://www.splashmusic.com/) 👉 Bringing the joy of music making to everyone
 
-32. [Synthesizer V](https://dreamtonics.com/en/synthesizerv/) 👉 Synthesizer V | Dreamtonics 株式会社
+32. [Staccato](https://staccato.ai/) 👉 Generative AI for musicians & lyricists.
 
-33. [Tunes For Tales](https://tunesfortales.fun/) 👉 Recommends songs that vibe with your story and emotions.
+33. [Synthesizer V](https://dreamtonics.com/en/synthesizerv/) 👉 Synthesizer V | Dreamtonics 株式会社
 
-34. [AceTagGen](https://acetaggen.com) 👉 Structured prompt builder for Suno AI. 12-step tag picker with a few thousand tested tags and an open-source scorer on npm. Free core, no signup.
+34. [Tunes For Tales](https://tunesfortales.fun/) 👉 Recommends songs that vibe with your story and emotions.
+
+35ps://dreamtonics.com/en/synthesizerv/) 👉 Synthesizer V | Dreamtonics 株式会社
+
+34. [Tunes For Tales](https://tunesfortales.fun/) 👉 Recommends songs that vibe with your story and emotions.
+
+35. [AceTagGen](https://acetaggen.com) 👉 Structured prompt builder for Suno AI. 12-step tag picker with a few thousand tested tags and an open-source scorer on npm. Free core, no signup.
 
 35. [GrooveSheet](https://www.groovesheet.net/) 👉 Turns any song into sheet music for drums, piano, guitar and bass, a chord chart, isolated stems and MIDI. Export PDF, MusicXML or Guitar Pro. Free 30-second preview of any song.
 
