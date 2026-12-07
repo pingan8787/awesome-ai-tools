@@ -2490,6 +2490,8 @@ Join 2700+ creators to reach billions of people globally
 
 79. [Quock](https://github.com/matteocelani/quock) 👉 Native iOS client for Ollama Cloud. Sign in with an ollama.com account to chat with cloud-hosted models; chat history stays on the device.
 
+79. [Okroh](https://okroh.com) 👉 Private AI chat app for Mac and Windows that keeps chats and memory encrypted on your computer and works with Claude, GPT and other models.
+
 ## 10. <a name='ResearchEducation'></a>📚 Research & Education
 
 1. [AI Alfred](https://www.theaialfred.com/) 👉 Summarize what you want in 1 single click, using AI
