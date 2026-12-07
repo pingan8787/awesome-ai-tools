@@ -291,6 +291,8 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Prompt to Asset](https://github.com/MohamedAbdallah-14/prompt-to-asset) — MCP server that generates production-ready visual assets (app icons, favicons, OG images, logos, wordmarks) by routing requests across 30+ image generation models. Zero API key required for first run.
 - [Punch Needle Generator](https://www.punchneedle.co.il/en) — AI-powered punch needle embroidery pattern generator with color-coded yarn maps. Generates patterns from text prompts or image uploads, exports PDF/PNG/SVG.
 - [Veida AI](https://veida.ai/) — Unlimited free AI image generator. Sign in with Google to make pictures and edit your own photos on Veida AI Image v1 with no limit and no card.
+- [帧灵 FrameSprite](https://www.framesprite.com/) — AI 2D game character animation and sprite sheet generator from a single image with transparent PNG, GIF, and Unity/Godot/Cocos exports, plus free browser Sprite Sheet & 2D Tilemap tools (30 free credits, no card; CN: [https://cn.framesprite.com/](https://cn.framesprite.com/))
+
 
 <a id="category-2"></a>
 ## ✍️ Writing
