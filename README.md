@@ -1672,6 +1672,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 <a id="category-18"></a>
 ## 🎓 Notes & Studying
 
+- [AI Certification Practice Exams](https://aicertexams.com/) — Free Claude certification practice platform with 870+ original questions across 4 complete tracks, a 20-question no-signup practice test, and per-option explanations.
 - [AI Paraphrasing Tool](https://contentbot.ai/paraphrasing-tool) — Use the world's most advanced artificial intelligence to paraphrase content on the fly. From full articles to product descriptions, our paraphrasing tool will rewrite any content you like with AI!
 - [chatGPT save history to Notion](https://chrome.google.com/webstore/detail/chatgpt-save-history-to-n/ddjioimofpjakfcpimdlbicbljlmfbac) — A chrome extension that saves chatGPT conversation to notion by converting html to markdown and then markdown to notion blocks.
 - [MindMap AI](https://mindmapai.app/text-summarizer) — Convert PDFs, videos, text into structured mind maps with AI Copilot
