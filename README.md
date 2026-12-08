@@ -1908,6 +1908,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [KeepRule](https://keeprule.com/) — AI-powered investment discipline tracking with principles from 26 legendary investors including Buffett, Munger, and Dalio. Features scenario analysis and psychological tests.
 - [AutoCat](https://autocatsol.com/) — Free Solana AI analytics desk with a whale cluster bubble map, bundle and wallet X-Ray, sniper and dev-exit tracking, and a strategy backtester. No wallet connect or sign-up.
 - [AlphaSift](https://github.com/ZhuLinsen/alphasift) — Open-source (Apache-2.0) multi-market AI quantitative stock screening CLI, zero-dependency Web UI workbench, STDIO MCP server (14 tools & 4 resources), and public T+1/T+5/T+10 purged walk-forward empirical radar across 7 equity markets.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) — Open-source (MIT) dual Streamable HTTP MCP servers (keyless Docs MCP + Ed25519 prepaid Spend MCP) and OpenAPI 3.0.3 API enabling AI agents to issue virtual Visa/Mastercard cards (Apple Pay & Google Pay), 150+ country travel eSIMs, and ~20,000 digital gift cards with zero crypto-withdrawal endpoints.
 
 <a id="category-29"></a>
 ## 👜 Fashion & Style
