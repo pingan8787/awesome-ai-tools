@@ -1939,3 +1939,5 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Ravyn](https://ravyn.app/) — Ravyn is the world's first, ultra-fast AI sales tool for capturing insights to grow your revenue and deepen your relationships.
 - [AI Dating Simulator](https://boredhumans.com/dating.php) — Practice going on dates. Free, no signup needed.
 - [DatingAI.pro](https://datingai.pro/) — DatingAI.pro is an AI Dating assistant to help you up your dating game by helping you write an AI-generated impressive bio, impress your dates with amazing pickup lines, and get smart replies to their messages.
+- [RingHer](https://ringher.ai/) — Real-time AI companion platform featuring live interactive AI video calls, persistent relationship memory, and custom voice personas.
+- [WinkHer](https://winkher.ai/) — Realistic and anime AI girlfriend and companion studio with custom persona creation, voice chat, live video calls, and persistent conversation memory.
