@@ -957,6 +957,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Reface](https://hey.reface.ai/) — Create realistic face swap videos, GIFs and memes with just one selfie
 - [ReImage AI](https://apps.apple.com/app/apple-store/id1641365018) — ReImage AI edits and generates images using state of the art artificial intelligence (AI). Cloud based AI servers provide access to the latest AI models, but from the ease of a phone. Edit your own photos using natural language.
 - [Removal.ai](https://removal.ai/) — Remove background online from image using background remover. Create transparent background | Download high-resolution instantly & free.
+- [Shopix AI](https://shopix-ai.company/) — Ecommerce product visual suite that turns raw product photos into pure-white hero shots, lifestyle scenes, detail-page sets, and product videos for Amazon, Shopify, TikTok Shop, Taobao, and JD, with free no-login browser compliance tools and a remote MCP server.
 - [Rentoor](https://rentoor.vercel.app/) — Enhance Your Photos face photos and keep the memories alive.
 - [RestorePhotos](https://www.restorephotos.io/) — Restore your old face photos and keep the memories alive.
 - [SceneryAI](https://sceneryai.com/) — Generate or update existing images with our AI image editing tool.
