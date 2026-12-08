@@ -585,6 +585,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Riku.ai](https://riku.ai/) — Empowering you to build AI models without code. Use AI through integrations, API, or public share links. Accessible AI for everyone.
 - [Roundtable](https://github.com/askbudi/roundtable) — Production-ready MCP server for unified AI assistant management across Codex, Claude Code, Cursor, and Gemini with zero-configuration setup.
 - [Shumai (by Meta)](https://github.com/facebookresearch/shumai/) — Open-source, fast, network-connected, differentiable tensor library for TypeScript (and JavaScript).
+- [SightRadar](https://sightradar.com/) — Face recognition API: index photos, find every photo of a person from one selfie, compare two faces and detect faces. Pay per photo with free starting credit; Python and Node SDKs, an MCP server and agent skills.
 - [SourceAI](https://sourceai.dev/) — SourceAI is an AI-powered tool that can generate code in any programming language from any human language description. It can also simplify, find errors and fix them and debug your code.
 - [Spellbox](https://spellbox.app/) — Create the code you need from simple prompts. Solve your toughest programming problems with AI in seconds!
 - [SQLgenius](https://sqlgenius.app/) — Turn English into SQL queries using AI
