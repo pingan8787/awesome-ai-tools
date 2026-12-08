@@ -934,6 +934,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Green Screen AI](https://greenscreenai.com/) — Green Screen AI is a fun & easy way to transform your pics into generative AI art.
 - [Hama](https://www.hama.app/) — Amazing photo eraser
 - [Holovolo](https://holovolo.tv/) — holovolo - immersive volumetric VR180 videos and photos, and 3D stable diffusion, for Quest and WebVR
+- [ImageTextTools](https://imagetexttools.com/) — Browser-based editor that replaces text inside flattened JPGs and photos while matching the surrounding lighting, perspective and lettering style; each run returns three candidates and one HD PNG download is free (no signup to try).
 - [Imgupscaler](https://imgupscaler.com/) — Free image upscaler to upscale image by 400% and upto 16000\*16000. Upscale and enlarge images without losing quality. Support JPG/PNG/JPEG
 - [jpghd](https://jpghd.com/) — Using 2022 cutting-edge AI models for lossless restoration of old photos (supports old, scratched photo restoration, colorization, and Magic Photo)
 - [jpgRM](https://jpgrm.com/) — Using 2022 cutting edged AI model to remove any unwanted bojects from your images, automatically fill the background
