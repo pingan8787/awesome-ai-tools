@@ -1245,6 +1245,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Podsqueeze](https://podsqueeze.com/) — Podsqueeze is an AI-powered tool that enables you to effortlessly repurpose your podcast content. With just a single click, it generates shownotes, newsletter, catchy titles, engaging tweets, social media posts and more.
 - [Replica](https://replicastudios.com/) — Synthesize AI voice for your creative projects. Create naturally expressive voice performances with a Replica Voice.
 - [Replicastudios](https://www.replicastudios.com/) — Create naturally expressive voice performances with a Replica Voice.
+- [ShortConvos](https://shortconvos.com/) — Practice unscripted 60-second real-life voice conversations live on your mic with a 15-second voice check
 - [Snipd Podcast Summaries](https://www.snipd.com/ai-podcast-summaries) — Read or listen to key insights from a podcast episode with AI-generated summaries in audio and text form, created by the Snipd app.
 - [Soundful](https://www.soundful.com/) — Generative AI-solution for music offering royalty-free music for content producers.
 - [Splashmusic](https://www.splashmusic.com/) — Bringing the joy of music making to everyone
@@ -1919,6 +1920,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Glow AI](https://glow-ai.vercel.app/) — Generate your next skincare routine in seconds.
 - [Hair by AI](https://www.hairbyai.com/) — We're on a mission to empower women with hairstyle recommendations that are unique to their preferences. We want to remove the uncertainty of choosing the wrong hairstyle and give beauticians better guidance on how their clients want their hair configured.
 - [Hairgen](https://www.hairgen.ai/) — Preview your FUE/FUT hair transplant using AI | hairgen.ai
+- [The Face Report](https://thefacereport.com/tools/face-shape) — Free 478-landmark AI face shape detector and calculator with hairstyle, glasses, and beard recommendations, no signup required
 - [Visualhound](https://visualhound.com/) — Visualize your product designs before going to production. Create realistic-looking product images to feed your moodboards and boost your design process.
 - [Wardrobe](https://wardrobe-ai.com/) — Personalised fashion advice with the power of AI
 - [Face Rate](https://facerate.co/face-symmetry-test/) — Browser-based facial symmetry test: compares left and right landmark positions, reports the underlying proportion ratios (interocular, thirds), runs on-device and deletes photos within two hours.
