@@ -747,6 +747,7 @@ Image AI App is a tool that utilizes artificial intelligence (AI) to generate va
 68. [Eilla AI](https://eilla.ai/) 👉 AI-powered assistant that generates SEO-friendly content for blogs, Facebook/Google ads, emails and realistic images or art.
 
 69. [EmailMagic AI](https://www.emailmagic.ai/) 👉 AI email assistant that helps you write emails 10x faster.
+- [EndSchool](https://endschool.today) — AI text humanizer with real-time Pangram detection scoring, showing actual detection percentages before and after rewriting.
 
 70. [EssayBar](https://www.essay.bar/) 👉 Revolutionize your essay writing process with our AI-powered essay generator. Get the help you need to write essays quickly and easily with artificial intelligence technology.
 
