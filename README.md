@@ -1048,7 +1048,8 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Ask RBG](https://ask-rbg.ai/) — An AI experiment: Ask Justice Ruth Bader Ginsburg to make a decision about any question your heart desires. The first AI Drop from AI21 Labs.
 - [Askrobi](https://www.askrobi.com/) — Robi is a powerful AI companion that lives in your contact list and can be talked to through WhatsApp, he can help you write an essay or generate original images!
 - [Bahasa](https://www.bahasa.ai/) — Automation that helps your business serves millions of happy customers fastly—powered by AI specially built for Bahasa Indonesia.
-- [BFF](https://www.bffapp.me/) — AI friend that's always there for you in your iMessages
+- [BFF](https://www.bffapp.me/) — AI friend that's always there for you in your iMessages 
+- [BlueBlox AI Sidebar](https://blueblox.global/) - Free Chrome & Microsoft Edge AI sidebar for side-by-side multi-model chat, page summaries, YouTube Q&A, PDF analysis, and browser automation.
 - [Botify](https://botif.ai/) — Fun chat with your favorite characters
 - [Chai](https://chai.ml/) — Chai is a THE destination for compelling conversations with AI. On Chai, you can build and deploy AI chatbots to thousands of users.
 - [ChatBCG](https://www.chatbcg.com/) — Instantly create slide decks using ChatBA
