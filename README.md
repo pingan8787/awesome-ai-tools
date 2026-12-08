@@ -1908,6 +1908,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [KeepRule](https://keeprule.com/) — AI-powered investment discipline tracking with principles from 26 legendary investors including Buffett, Munger, and Dalio. Features scenario analysis and psychological tests.
 - [AutoCat](https://autocatsol.com/) — Free Solana AI analytics desk with a whale cluster bubble map, bundle and wallet X-Ray, sniper and dev-exit tracking, and a strategy backtester. No wallet connect or sign-up.
 - [AlphaSift](https://github.com/ZhuLinsen/alphasift) — Open-source (Apache-2.0) multi-market AI quantitative stock screening CLI, zero-dependency Web UI workbench, STDIO MCP server (14 tools & 4 resources), and public T+1/T+5/T+10 purged walk-forward empirical radar across 7 equity markets.
+- [GlobalVisions Agent Data](https://globalvisions.it/agent-data/) — Live financial & regulatory data APIs and open-source MCP server (SEC EDGAR filings, Polymarket spreads, DeFiLlama yields/hacks, ECB FX & US Treasury rates) with free preview endpoints and metered access.
 
 <a id="category-29"></a>
 ## 👜 Fashion & Style
