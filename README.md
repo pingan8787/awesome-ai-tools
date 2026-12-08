@@ -784,6 +784,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Unscreen.com](https://www.unscreen.com/) — Remove Video Background, 100% Automatically and Free. With Unscreen you can record your footage anywhere, then simply get rid of the background.
 - [Vidboard AI](https://vidboard.ai/) — Create AI presenter-led videos on the fly
 - [Videomakerai](https://www.videomakerai.com/) — Stylize your videos using the power of AI, with different available styles to choose from!
+- [VideoTranslator AI](https://videotranslatorai.com/) — AI video translator, voice-cloned dubbing studio, and bilingual subtitle editor supporting 18 languages, vocal/BGM separation, side-by-side timeline editing, and 1080p MP4/SRT/VTT export (free 30s preview after sign-up).
 - [Vidyo](https://vidyo.ai/) — Our AI platform helps you convert long form podcasts and videos automatically into shorter shareable clips for TikTok, Reels and Shorts. No CC Required.
 - [Waymark](https://waymark.com/) — Create compelling sample commercials that you can walk into any and every prospect meeting with spec creative.
 - [Wisecut](https://www.wisecut.video/) — Wisecut is an automatic video editor based on voice recognition
