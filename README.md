@@ -584,6 +584,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Refraction](https://www.refraction.dev/) — Generate unit tests, refactor code, create documentation and more for C#, C++, Go, Java, JavaScript, TypeScript, PHP, Python, R Lang, Ruby, and Swift.
 - [Riku.ai](https://riku.ai/) — Empowering you to build AI models without code. Use AI through integrations, API, or public share links. Accessible AI for everyone.
 - [Roundtable](https://github.com/askbudi/roundtable) — Production-ready MCP server for unified AI assistant management across Codex, Claude Code, Cursor, and Gemini with zero-configuration setup.
+- [shipvet](https://bradley0710.github.io/shipvet/) — Zero-dependency local-first AI code security, 7-ecosystem slopsquatting, secret, MCP config, AI context token-budget, and CycloneDX 1.5 SBOM pre-flight scanner CLI & 10-tool read-only stdio MCP server (MIT open core + optional Pro).
 - [Shumai (by Meta)](https://github.com/facebookresearch/shumai/) — Open-source, fast, network-connected, differentiable tensor library for TypeScript (and JavaScript).
 - [SourceAI](https://sourceai.dev/) — SourceAI is an AI-powered tool that can generate code in any programming language from any human language description. It can also simplify, find errors and fix them and debug your code.
 - [Spellbox](https://spellbox.app/) — Create the code you need from simple prompts. Solve your toughest programming problems with AI in seconds!
