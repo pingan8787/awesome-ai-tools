@@ -1217,6 +1217,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Profile Picture](https://profilepicture.me/) — Profile Picture Art
 - [ProPix](https://apps.apple.com/us/app/profileprofile/id1636884362) — Want a stunning profile photo that makes you stand out from the crowd, with unique, trendy, stylish, awesome designs.
 - [ReflectMe](https://reflectme.art/) — See yourself in a way you never have before! Generate your AI avatars, AI photos, AI photographies, profile pictures, LinkedIn professional profile photos, using artificial intelligence! Built on Stable Diffusion and Dreambooth.
+- [RemixAvatar](https://remixavatar.com/) — Turn your photo and any style reference into a profile picture, professional headshot, or stylized avatar that still looks like you—without writing prompts.
 - [Roast Dating](https://roast.dating/photoshoot) — Get professional photos for Tinder, Bumble, Hinge. Directly from your couch, without paying hundreds in photoshoots.
 - [SnapshotAI](https://snapshotai.com/) — Create your own AI-generated images
 - [Tryitonai](https://www.tryitonai.com/) — Get professional studio quality headshots generated in less than 24hrs! Perfect for LinkedIn, social, team and dating photos.
