@@ -625,6 +625,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [DidItReset](https://diditreset.com) — Free web tracker of verified global Codex usage-limit resets and banked resets, with a 24/48-hour forecast and a personal weekly-reset countdown. No sign-up.
 - [Sandscale](https://sandscale.dev/) — Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.
 - [HiAPI](https://hiapi.ai) — Pay-as-you-go API for image, video, audio and text models (GPT Image, Seedance, Kling, Veo, DeepSeek, Claude, Grok, Qwen) behind one key: OpenAI-compatible Responses and Chat Completions for text, async task APIs for media, published per-model pricing, and automatic refunds on failed tasks.
+- [Straitly Token Counter](https://straitly.ai/token-counter) — Free token counter for GPT, Claude, Gemini and other models, with an estimated cost for the text.
 
 <a id="category-4"></a>
 ## 👔 Business
