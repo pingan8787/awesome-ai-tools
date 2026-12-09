@@ -1113,6 +1113,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [RemoteOpenClaw](https://remoteopenclaw.com) — Open marketplace for AI skills and personas built on OpenClaw. Discover, share, and sell AI agent skills and personas.
 - [Keiki](https://onkeiki.com) — Build or connect an AI agent that customers can text over iMessage, with a shared inbox for human takeover.
 - [Quock](https://github.com/matteocelani/quock) — Native iOS client for Ollama Cloud. Sign in with an ollama.com account to chat with cloud-hosted models; chat history stays on the device.
+- [Claudbar](https://claudbar.com) — AI sidebar for Chrome and Firefox with chat, agent and voice.
 
 <a id="category-10"></a>
 ## 📚 Research & Education
