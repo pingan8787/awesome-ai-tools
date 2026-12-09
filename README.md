@@ -1347,6 +1347,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Twitter Bio Generator](https://www.twitterbio.com/) — Generate your next Twitter bio in seconds.
 - [Viral Post Generator](https://viralpostgenerator.taplio.com/) — Go mega-viral on Linkedin | Generate a successful post with the power of AI
 - [Postnod](https://usepostnod.com) — AI agent that plans and schedules posts across Instagram, TikTok, YouTube, X, LinkedIn, Facebook and Threads.
+- [ScrapeAtlas](https://scrapeatlas.com) — Unified social media data API, MCP server and CLI for public data from 60 platforms (TikTok, Instagram, YouTube, X, Reddit, LinkedIn and more), returned as JSON, with 435 documented endpoints.
 
 <a id="category-15"></a>
 ## 🤹‍♀️ Fun, Gifts & Cards
