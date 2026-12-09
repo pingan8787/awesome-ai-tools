@@ -969,6 +969,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Tokkingheads](https://www.tokkingheads.com/) — Animate your photos in seconds with TokkingHeads. Try it now!
 - [Unfake](https://unfakepng.com/) — Don’t you hate it when you find that perfect, supposedly background-less PNG, download it but when you go to use it, the dreaded checkerboard appears? Our AI tool can turn those annoying fake.png into true, unfake.png.
 - [Unpromptedgame](https://www.unpromptedgame.com/) — Guess the words used to create A.I. images.
+- [Upsampler](https://www.upsampler.app/) — Free browser-local AI image and MP4 video upscaler powered by WebGPU and WebCodecs. Runs 2x 4K super-resolution directly on your GPU with 9 Anime4K CNN models—zero uploads, no signup, and no watermarks.
 - [VanceAI Image Upscaler](https://vanceai.com/image-enlarger/) — VanceAI Image Upscaler helps upscale images to 800% and make 4K images in one click. Feel free to try image upscaler online or download image enlarger software!
 - [Waifu XL](https://waifuxl.com/) — High quality image upsampling for anime-style art using state-of-the-art neural networks, directly in your browser. Supports both images and gifs.
 - [Watermark Remover](https://www.watermarkremover.io/) — Remove watermarks from your images using our AI technology. Use our watermark-remover tool and get your images watermark free.
