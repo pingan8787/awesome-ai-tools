@@ -507,6 +507,8 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [AnySlide](https://anyslide.app) — AI slide deck generator with two engines: HTML inline-editable web slides and gpt-image-2 full-image rendering with native Chinese, Japanese, and Korean text support. 38 templates, 8 niche presets, 60 free credits at signup.
 - [AssetFeed AI Detector](https://assetfeed.com/ai-content-detector) — Estimates how much of an English text reads as AI-written, with per-segment scores. Free check in the browser.
 
+- [HumanPen](https://humanpen.net) — Rewrites AI-drafted academic text into natural prose while preserving meaning; credit-based web humanizer for students and writers.
+
 <a id="category-3"></a>
 ## 💻 Dev
 
