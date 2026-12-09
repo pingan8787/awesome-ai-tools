@@ -1657,6 +1657,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [MajorGen](https://www.majorgen.com/) — MajorGen helps you create professional resumes and cover letters in just seconds with the power of AI.
 - [Moly](https://moly.ai/) — The AI Assistant for Recruiters
 - [NetworkAI](https://www.wonsulting.com/networkai) — NetworkAI shows you who to connect with and what to say. Grow your LinkedIn network with speed, quality, and ease. ????
+- [Pamposhun](https://pamposhun.com/) — AI job agent: reads 11,000+ live jobs from 205 companies' own career pages (5,800+ in India), matches them to your resume and fills the company's own application form using only facts from your resume, submitting the jobs you approve. 5 free applications, then from ₹599 ($10) a month.
 - [Paralegal AI](https://www.legalquestions.help/) — AI Powered Legal Research and Summaries.
 - [Proposal Genie](https://chrome.google.com/webstore/detail/proposal-genie/fogoljmljcflnonheindbcbgdkijiahn) — An AI-based Tool that helps freelancers to generate a proposal for a job in Upwork using minimal inputs form user.
 - [Recommendme](https://www.recommendme.to/) — AI powered recommendation, reference and cover letter writer.
