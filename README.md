@@ -1715,6 +1715,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Infinite Drum Machine](https://experiments.withgoogle.com/ai/drum-machine/view/) — The Infinite Drum Machine
 - [LALAL.AI Voice Cleaner](https://www.lalal.ai/) — Split vocal and instrumental tracks quickly and accurately with LALAL.AI. Upload any audio file and receive high-quality extracted tracks in a few seconds.
 - [Moises App](https://moises.ai/) — The best app for practicing music. Remove vocals, separate instruments, master your tracks, and remix songs with the power of AI. Try it today!
+- [Muse AI](https://muse.top/en) — Online AI music generator and 4-stage AI music video (MV) studio for turning prompts, lyrics, or reference audio into vocal songs and storyboarded 9:16/16:9 MVs.
 - [Musenet](https://openai.com/blog/musenet/) — We’ve created Musenet, a deep neural network that can generate 4-minute musical compositions with 10 different instruments and can combine styles from country to Mozart to the Beatles.
 - [Musico](https://www.musi-co.com/) — Musico is an AI-driven software engine that generates music. It can react to gesture, movement, code or other sound.
 - [Orb Producer](https://www.orbplugins.com/orb-producer-suite/) — Orb Producer Suite is a set of 4 unique AI music plugins, computing infinite patterns, chord progressions, melodies , basslines and arpeggios
