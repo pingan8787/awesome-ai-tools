@@ -857,6 +857,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Tattoos AI](https://www.tattoosai.com/) — Create the perfect tattoo design with your personal AI-powered tattoo artist.
 - [TeleportHQ](https://teleporthq.io/ai-website-builder) — AI-Powered website and UI Builder with Vision API
 - [Textomap](https://www.textomap.com/) — Turn text into maps in seconds
+-  [TrueDraft CAD](https://www.truedraftcad.com/) — Open-source (AGPL-3.0) browser 2D/3D floor plan CAD studio with AI sketch/PDF-to-CAD tracing, live 3D walkthroughs, and AutoCAD .DXF / Blueprint PDF / 3D-print .STL export.
 - [Uizard](https://uizard.io/) — Design mobile apps, websites, and UIs in minutes with Uizard, the world's first AI-powered UX/UI design tool! Sign up today.
 - [Visily AI](https://www.visily.ai/) — Quickest way for non-designers to create app wireframes and prototypes. Powered by AI
 - [VisualEyes](https://www.visualeyes.design/) — User Testing insights, with the power of AI
