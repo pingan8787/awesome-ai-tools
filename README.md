@@ -840,6 +840,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Lunacy](https://icons8.com/lunacy) — Free design software that keeps your flow with AI tools and built-in graphics
 - [Magic AI Avatars](https://magicaiavatars.com/) — Get 200+ custom avatars made by artificial intelligence.
 - [Maket](https://www.maket.ai/) — Quickly generate thousands of architectural plans instantly.
+- [Mint Modeler](https://mint.gg/) — Generate and revise static 3D models from text prompts or reference images and download GLB files, with a developer API, remote MCP server, and free CC0 3D library.
 - [Mirageml](https://www.mirageml.com/) — Generate 3D Design, Fast. Simply use text to describe what you want and Mirage's AI powered platform generates 3D meshes and textures.
 - [My AI Painting](https://myaipainting.com/) — Write what you want, choose a style, and we'll turn it into a painting & deliver it to you.
 - [NeuralStudio](https://neural.cam/studio/) — All in one Photo & Art Studio, powered by the latest AI technologies, that empowers creators to reach their creative goals easily.
