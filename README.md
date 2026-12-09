@@ -1673,6 +1673,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [VisaCanvas](https://visacanvas.com/) — AI-powered EB1A and NIW visa eligibility assessment tool that evaluates your profile against all 10 USCIS extraordinary ability criteria with detailed scoring and guidance.
 - [CareerBldr](https://careerbldr.com/) — AI resume builder that tailors your resume to each job post, checks ATS fit and writes cover letters.
 - [Tivrin](https://tivrin.com/) — Global job search and hiring platform with 500,000+ open roles across 34,000+ direct company career sites in 28 global markets, 1-click autofill browser extension, ATS resume tailoring, employer-stated salary benchmarks, and a public MCP server.
+- [CareerBoom](https://careerboom.ai/) — AI job search workspace with global job matching, ATS-optimized resume and cover letter builder, application tracker, dedicated job mailbox, Auto Apply, and a remote MCP server.
 
 <a id="category-18"></a>
 ## 🎓 Notes & Studying
