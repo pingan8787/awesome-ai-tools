@@ -430,6 +430,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [PolitePost.net](https://politepost.net/) — Turn your rambling rants into professional emails suitable for work.
 - [Postaga](https://postaga.com/) — Generate more leads, build relationships, and get backlinks with an effective, easy, cold email and sales outreach platform.
 - [PromptExtend](https://www.promptextend.com/) — Create multiple enhanced art prompts from a seed prompt. Also generates random prompt.
+- [PromptPort](https://useaitools.me/promptport/) — Export ChatGPT, Claude, Gemini, and DeepSeek conversations locally into Obsidian YAML Markdown, LaTeX, or clean paginated PDF with zero telemetry.
 - [ProWritingAid](https://prowritingaid.com/) — Write and learn with us
 - [Quizgecko](https://quizgecko.com/) — Generate quiz questions using AI
 - [Redacta.me](https://www.redacta.me/) — redacta.me te permite crear texto con inteligencia artificial de manera, rápida y sencilla. Pruébala gratis
