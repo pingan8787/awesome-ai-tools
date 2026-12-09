@@ -349,6 +349,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [EffortlessEmail](https://www.effortless-email.com/) — Turn your bullet points into a fully-formulated email - in any language.
 - [Eilla AI](https://eilla.ai/) — AI-powered assistant that generates SEO-friendly content for blogs, Facebook/Google ads, emails and realistic images or art.
 - [EmailMagic AI](https://www.emailmagic.ai/) — AI email assistant that helps you write emails 10x faster.
+- [EndSchool](https://endschool.today) — AI text humanizer with real-time Pangram detection scoring, showing actual detection percentages before and after rewriting.
 - [EssayBar](https://www.essay.bar/) — Revolutionize your essay writing process with our AI-powered essay generator. Get the help you need to write essays quickly and easily with artificial intelligence technology.
 - [Essaybot](https://www.essaybot.com/) — Finish Your Essay Today! EssayBot Suggests Best Contents and Helps You Write. No Plagiarism!
 - [EvelynAI](https://t.me/EvelynxAI) — Built to bring the power of GPT-3 to Telegram. @EvelynAI_bot will help you create tweets, posts, blogs, and more using text prompts while engaging with the members. To use it in your community, DM @ninja_writer21 ????
