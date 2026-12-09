@@ -625,6 +625,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [DidItReset](https://diditreset.com) — Free web tracker of verified global Codex usage-limit resets and banked resets, with a 24/48-hour forecast and a personal weekly-reset countdown. No sign-up.
 - [Sandscale](https://sandscale.dev/) — Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.
 - [HiAPI](https://hiapi.ai) — Pay-as-you-go API for image, video, audio and text models (GPT Image, Seedance, Kling, Veo, DeepSeek, Claude, Grok, Qwen) behind one key: OpenAI-compatible Responses and Chat Completions for text, async task APIs for media, published per-model pricing, and automatic refunds on failed tasks.
+- [Stackoverflow Question Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/stackoverflow-question-research-mcp) — Stack Overflow question search by tag for sourced technical problem research. Local stdio MCP server, powered by OpenAny, The B2A Gateway (https://openany.si).
 
 <a id="category-4"></a>
 ## 👔 Business
