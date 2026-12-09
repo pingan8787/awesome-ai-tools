@@ -747,6 +747,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Gling](https://www.gling.ai/) — Gling saves YouTubers time in editing by automatically identifying and cutting out silences and bad takes.
 - [Hify](https://hify.io/) — Create Bulk videos in Google sheet
 - [Hour One](https://hourone.ai/) — Welcome to Hour One, the world's fastest-growing AI video maker. We turn text into video to make learning & development more fun & effective. Try now!
+- [HyperFrames Studio](https://hyperframes.studio/) — AI video editor by HeyGen: add your footage and say the edit, cut by editing the transcript, and add word-by-word animated captions. Free plan; desktop app for Mac, Windows and Linux, or in the browser.
 - [Instable Story](https://instable-story.theodorhillmann.de/) — Create cringe movies with AI generated storyboards
 - [Lumen5](https://lumen5.com/) — Lumen5 is a video creation platform designed for brands and businesses to produce social video content for driving audience engagements online. The platform is powered by artificial intelligence and enables anyone without training or experience to easily create engaging video content within minutes.
 - [Magic Thumbnails](https://magicthumbnails.com/) — Generate YouTube Thumbnails with AI! Pick your preferred style, or train your own model to match your style
