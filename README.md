@@ -1632,6 +1632,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [toprank](https://github.com/nowork-studio/toprank) — Open-source (MIT) Claude Code plugin with 9 SEO and Google Ads skills. Connects Google Search Console, PageSpeed Insights, and Google Ads API; rewrites meta tags, generates JSON-LD schema markup, and ships fixes directly to WordPress, Strapi, Contentful, or Ghost. 107 stars.
 - [Parse](https://parse.gl/) — AI brand visibility analytics that tracks how your brand appears in ChatGPT and Google AI Overviews. Parse Score benchmarks, citation diagnostics, and 577,000+ brands tracked.
 - [Sitewalk](https://sitewalkseo.com/) — Runs technical SEO audits inside ChatGPT, ranks what to fix first and emails owners when a new serious problem appears.
+- [SensAI GSC](https://sensai.io/gsc/) — SensAI GSC gives AI agents read-only access to Google Search Console via a local MCP server or CLI. List properties, query performance, export CSV, check submitted sitemaps and inspect indexed URLs.
 
 <a id="category-17"></a>
 ## 🧑‍💼 Job & Career
