@@ -761,6 +761,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [PEECH](https://www.peech-ai.com/) — Smart Automatic Video Editing Platform
 - [Perfectly Clear Video](https://eyeq.photos/automatic-ai-video-enhancement/) — Instant, automatic photo corrections & video enhancement.
 - [Picsart](https://picsart.com/) — NEWHOMEDATA_PICSART_IS_THE_LARGEST_ALL-IN-ONE
+- [Plot Party](https://plotparty.ai/) — AI storytelling and microdrama video production studio that turns scripts into structured storyboards, keeps characters and 3D camera angles consistent across shots, renders across Seedance, Kling, and Veo, and localizes videos in 40+ languages.
 - [Project Blink](https://labs.adobe.com/projects/blink/) — A place for us to share some of our explorations into the future of creativity, expression, and communication
 - [QuickVid](https://www.quickvid.ai/) — Generate youtube shorts 10x faster
 - [Rephrase](https://www.rephrase.ai/) — Rephrase's technology enables hyper-personalized video creation at scale that drive engagement and business efficiencies.
