@@ -1323,6 +1323,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [DigiMarkAI](https://www.digimarkai.com/) — DigiMarkAI provided an effective and powerful way to generate social media post through AI
 - [Engage AI](https://filtpod.com/) — Engage AI creates comments for you to engage prospects on LinkedIn at scale. Save hours writing comments to attract your prospects and achieve faster conversions with every added touchpoint.
 - [Extractify](https://extractify.co/) — Extractify lets Youtubers generate Twitter and LinkedIn content from their youtube videos so they can grow on these platforms and find new audience for their content.
+- [FakeComment](https://fakecomment.net/fake-comment-writer) — AI writer that drafts realistic comments in TikTok, Instagram, YouTube or X style from a topic or a TikTok link, for use in comment and live chat mockups.
 - [FederAI - Twitter Growth Tool for Small Accounts](https://federai.co/) — Get more Twitter audience, clients, visibility you want in half the time.
 - [Generator XYZ](https://www.generatorxyz.com/) — AI Generator platfom for bloggers and marketeers
 - [Gigopost](https://www.gigopost.com/home) — Push AI-powered social content to your teams to re-share & leverage their authentic voice to create new opportunities with 1-click.
