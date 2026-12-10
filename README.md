@@ -575,6 +575,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [No Code AI Model Builder](https://no-code-ai-model-builder.com/) — Create fully customised OpenAI models with your own data in under a minute.
 - [No Code AI Model Builder](https://www.no-code-ai-model-builder.com/) — Take a generic OpenAI (GPT-3) model and personalise it with your own data.
 - [NocodeBooth](https://nocodebooth.com/) — NocodeBooth is a Nocode web app template which allows you allows you to launch your own AI Image Generation application with payments and fully responsive design.
+- [OLEG x402 Tools](https://x402.fored.id/) — Remote Streamable HTTP MCP server (727 tools) and 366 pay-per-call Base/Polygon USDC (x402 v2.53) DevSecOps, DNS/TLS, GitHub supply-chain, webhook, SEO, and JSON Schema audit APIs for AI agents.
 - [Pickaxe](https://beta.pickaxeproject.com/) — Pickaxe is a no-code platform for creating, deploying, and managing AI tools with simple ease. Prompts written in Pickaxe can be shared as web apps, embedded into websites, and integrated in spreadsheets with no-code.
 - [Prisms AI](https://prisms.ai/) — The no-code platform for building AI‑powered apps. Make your own AI magic.
 - [Programming Helper](https://www.programming-helper.com/) — Generate code just by typing a text description. AI will create the code for you.
