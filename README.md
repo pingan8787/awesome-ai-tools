@@ -564,6 +564,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [GPT95 - A ChatGPT extension, with a retro look](https://gpt95.com/) — This Visual Studio Code extension allows you to use ChatGPT combined with our Fine-Tuned GPT3 Code Model to generate code or natural language responses to your questions.
 - [Intellimize](https://www.intellimize.com/) — Intellimize is a cookieless, no code, AI-powered programmatic CRO platform that enables companies to get more revenue from their website by converting more of their traffic into results they care about such as leads, subscriptions, and purchases.
 - [Jetbrains IDE Plugin](https://tldrdev.ai/) — TLDR is an IDE plugin that leverages AI to explain code in plain english.
+- [Kliv](https://kliv.dev/) — AI app builder that builds and hosts web apps from a chat, with database, sign-in, payments and email built in
 - [Kodezi](https://kodezi.com/) — Kodezi is the AI developer tool assistant that auto-corrects your code! Improve your code instantly using AI, get all your bugs removed instantly using Kodezi.
 - [Lightning AI](https://lightning.ai/) — Build models and full-stack AI apps, lightning fast.
 - [Lobe](https://www.lobe.ai/) — Train machine learning models with a free, easy-to-use tool.
