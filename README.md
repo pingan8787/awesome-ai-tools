@@ -942,6 +942,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [jpgRM](https://jpgrm.com/) — Using 2022 cutting edged AI model to remove any unwanted bojects from your images, automatically fill the background
 - [Kive](https://www.kive.ai/) — Kive – all your inspiration in one place
 - [Krisp](https://krisp.ai/) — Krisp cancels background noise and reduces echo during your calls. Get started with Krisp today and enjoy effective online meetings.
+- [LayerGrab](https://layergrab.com/) — AI image layer separation tool that splits any flat PNG, JPG, or WebP into up to 16 named transparent layers over an inpainted background, exporting PNG, ZIP, or layered PSD and running inside Adobe Photoshop, Figma, Sketch, Chrome, and MCP agents.
 - [Lensto](https://apps.apple.com/us/app/lensto-background-changer/id1574844033) — Lensto is a photo editor app that lets you edit images including background remover. We use artificial intelligence to cut out, which work as background remover. And overlay your subject over an awesome background.
 - [Magic Eraser](https://magicstudio.com/magiceraser) — Upload, mark the bit you need removed, download. Free to use. No signup required!
 - [Magic Studio by PhotoRoom](https://apps.apple.com/us/app/photoroom-studio-photo-editor/id1455009060) — Effortlessly create, edit, and organize perfect product shots with just a few taps. It’s why thousands of creators and online sellers choose PhotoRoom to get their listings live 3x faster and make more sales.
