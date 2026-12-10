@@ -1161,6 +1161,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [tute.ai](https://www.tute.ai/) — Say goodbye to bad grades; learn anything, anywhere, 24/7.
 - [TutorAI](https://www.tutorai.me/) — Learn about anything, instantly
 - [Tutorly](https://tutorly.ai/) — Homework? We've got this.
+- [Unive AI](https://unive.ai/?utm_source=github&utm_medium=listing&utm_campaign=awesome-ai-tools) — AI admissions tutor for US college applicants. Reviews the whole application, grades essays, estimates admission chances and finds scholarships.
 - [Unschool AI](https://unschoolai.com/) — AI assisted inspiration for interest-based learning for homeschooling
 - [VEG3](https://veg3.ai/) — Join the beta test for the world's first vegan artificial intelligence marketing assistant.
 - [YouTube Summary with ChatGPT](https://glasp.co/youtube-summary) — Social web highlighter that people can highlight and organize quotes and thoughts from the web, and access other like-minded people’s learning.
