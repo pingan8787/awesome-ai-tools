@@ -48,6 +48,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 <a id="category-1"></a>
 ## 📷 Image & Art Generation
 
+- [Muart API](https://muart.ai/) - Unified multimodal AI API gateway and MCP server for image, video, and audio generation.
 - [4AiPaw](https://play.google.com/store/apps/details) — AI art generator to create stunning artworks in seconds
 - [Accomplice](https://accomplice.ai/) — AI-powered design generation, editing and training
 - [Ai Art Generator](https://aiart.limited/) — Ai Art Limited, creates images, videos, music, and article for you using artificial intelligence. With our app, you can become an artist using artificial intelligence.
