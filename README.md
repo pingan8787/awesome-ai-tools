@@ -1271,6 +1271,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Soul Machines](https://www.soulmachines.com/) — Embark on a mesmerizing journey where Soul Machines merges AI, metaverse, and digital celebrities. Witness the extraordinary infusion of GPT
 - [voicetoinstrument.com](https://voicetoinstrument.com) — Convert voice to instrumental tracks using AI
 - [AnveVoice](https://anvevoice.app) — Voice AI agent for websites with agentic DOM actions, MCP support, 50+ languages, <700ms latency. Free tier available.
+- [YTVT](https://ytvt.app) — Chrome & Edge extension for real-time AI voice dubbing and synced bilingual subtitles on any non-DRM tab (YouTube, livestreams, courses, podcasts) with dual isolated AudioContexts, zero `<all_urls>` permissions, and 4 realtime speech translation engines. Free 15-min tier with optional 30-day passes.
 
 <a id="category-13"></a>
 ## 🤝 Team & Work
