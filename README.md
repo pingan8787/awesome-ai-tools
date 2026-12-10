@@ -135,6 +135,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Flying Dog](https://www.flyingdog.de/sd/) — Your editing workflow will never been the same again: with DALL-E 2 and Stable Diffusion
 - [For the Wall](https://forthewall.art/) — AI generated wall art - framed, printed, shipped
 - [Fotor](https://www.fotor.com/features/ai-art-generator/) — Create AI Generated Art in Seconds
+- [FreeAIGenerator.ai](https://freeaigenerator.ai/) — Browser-based AI image generator: no signup to generate one free image every 30 days, Image to Image editing and local MP4 trimming.
 - [Generated Photos](https://generated.photos/humans) — Get super realistic whole-body images. Use them wherever you want and don't worry about legal stuff.
 - [Generative_engine](https://experiments.runwayml.com/generative_engine/) — A storytelling machine that automatically generates synthetic images as you write new words and sentences. Made with RunwayML
 - [Getalpaca](https://www.getalpaca.io/) — alpaca is a Photoshop Plugin for to combine AI image generation power with human skill.
