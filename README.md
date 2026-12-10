@@ -1858,6 +1858,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [GGPredict](https://ggpredict.io/) — We see the world of eSports from an analytical perspective. Analyze. Train. IMPROVE!
 - [Leonardo](https://leonardo.ai/) — Generate production quality assets for your creative projects with AI-driven speed and style-consistency.
 - [LitRPG Adventures](https://www.litrpgadventures.com/) — Get instant access to over 2 dozen fantasy RPG generators powered by GPT-3 from OpenAI.
+- [Modelfy 3D](https://modelfy.art/) — AI image-to-3D and text-to-3D generator creating textured 3D meshes with GLB, OBJ, STL, and USDZ exports for games and 3D printing.
 - [Opus](https://opus.ai/) — Turn text into movies and games.
 - [Playstrict](https://playstrict.com/) — Take your promotion strategy to the next level with Playstrict Gaming Growth platform.
 - [Polymorf](https://polymorf.me/) — Turn yourself into AI Art. Our service creates 100+ of images of you in different styles. You can use them for Linkedin, Twitter, Instagram, TikTok, or Dating Sites/Apps
