@@ -960,6 +960,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Reface](https://hey.reface.ai/) — Create realistic face swap videos, GIFs and memes with just one selfie
 - [ReImage AI](https://apps.apple.com/app/apple-store/id1641365018) — ReImage AI edits and generates images using state of the art artificial intelligence (AI). Cloud based AI servers provide access to the latest AI models, but from the ease of a phone. Edit your own photos using natural language.
 - [Removal.ai](https://removal.ai/) — Remove background online from image using background remover. Create transparent background | Download high-resolution instantly & free.
+- [RemoveDog Metadata Inspector](https://remove.dog/tools/metadata-inspector) — Free zero-upload browser-local inspector for EXIF, GPS, XMP, IPTC, PNG AI prompt chunks, and C2PA container markers in JPEG, PNG, and WebP images (MIT open-source parser + 71-platform AI/C2PA policy tracker).
 - [Rentoor](https://rentoor.vercel.app/) — Enhance Your Photos face photos and keep the memories alive.
 - [RestorePhotos](https://www.restorephotos.io/) — Restore your old face photos and keep the memories alive.
 - [SceneryAI](https://sceneryai.com/) — Generate or update existing images with our AI image editing tool.
