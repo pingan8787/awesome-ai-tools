@@ -804,6 +804,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Recut](https://tryrecut.com) — AI video agent: resize for TikTok/Reels/Shorts, captions, music and long-to-short, from one prompt.
 - [Angry Dance](https://angrydance.com/) — Turn a single portrait, duo photo, or pet photo into watermark-free AI dance, dog dance, and hug videos powered by Kling 2.5 Turbo, Muse Video, and Hailuo 2.3 Fast.
 - [CutVoke](https://github.com/frankShan001/CutVoke) — Open-source (MIT), local-first AI video editor with a built-in MCP server: Claude Code, Codex, Cursor or any MCP client can cut, caption and add effects, then you finish the edit by hand on the same multi-track timeline. Desktop app for Windows, macOS and Linux (preview).
+- [Bonega](https://bonega.ai) — AI video studio for generating and extending videos from text, photos, or clips with automatic model routing, watermark-free exports, web and iOS apps, and 18 languages.
 
 <a id="category-6"></a>
 ## 🎨 Design
