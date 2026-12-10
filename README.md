@@ -742,6 +742,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Elai](https://elai.io/) — Create personalized AI videos with diverse digital avatars from text. Use Elai to make videos in a matter of minutes without a camera, studio, and greenscreen.
 - [FilmForge](https://filmforge.uwu.ai/) — Instantly generate engaging videos. Captions, voiceover, and graphics included.
 - [Flawlessai](https://www.flawlessai.com/) — Flawless is pioneering the generative AI revolution in filmmaking. Empowering the world’s greatest storytellers with magical new tools and emerging technologies.
+- [Ideoy AI](https://ideoy.ai/) — Browser-based AI creative studio for generating short videos, visual concepts, and meme remakes from text prompts and reference images.
 - [Fliki](https://fliki.ai/) — Create videos from scripts or blog posts using realistic voices in 2 minutes!
 - [Flowjin](https://www.flowjin.com/) — Flowjin turns long audio files into short video clips to share on Youtube and TikTok
 - [Gling](https://www.gling.ai/) — Gling saves YouTubers time in editing by automatically identifying and cutting out silences and bad takes.
