@@ -914,6 +914,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 <a id="category-7"></a>
 ## 📷 Image Editing
 
+- [Reletter](https://aiedittextinimage.com/) — Browser-based editor that replaces the text inside screenshots, menus, and product photos. Detects English and Chinese text in PNG/JPEG/WebP, lets you retype each region, and redraws textured backgrounds in Pro. Standard previews are free; clean PNG exports use credits from a $4.99 one-time pack.
 - [Igly](https://igly.ai/) — Free AI image editor for e-commerce and content teams with background removal, image generation, upscale, restore, inpaint, and canvas editing
 - [AI Background Generator by PhotoRoom](https://www.photoroom.com/backgrounds/) — Describe the image you want, and it will magically generate an infinite number of unique backgrounds using stable diffusion that match your exact request
 - [AI Designer](https://imgcreator.zmo.ai/editor) — Create art and images with AI for free. ImgCreator.ai can generate images, art, illustrations, anime, logos, designs from text and images. Our proprietary technology will bring your imagination to life.
