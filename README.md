@@ -1235,6 +1235,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Clip](https://www.clip.audio/) — AI audio search engine
 - [Coqui](https://coqui.ai/) — Coqui, Freeing Speech.
 - [Descript](https://www.descript.com/) — Create a text to speech model of your voice. Try a live demo.
+- [echo99](https://www.echo99.app/) — Free AI call recorder and note taker that transcribes and summarizes meetings on your Mac.
 - [echowin](https://echo.win/) — Automate Incoming Calls With AI.
 - [Emergent Drums](https://audialab.com/) — Generate unique drum samples using artificial intelligence.
 - [Endel](https://endel.io/) — Personalized soundscapes to help you focus, relax, and sleep. Backed by neuroscience.
