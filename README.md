@@ -744,6 +744,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Flawlessai](https://www.flawlessai.com/) — Flawless is pioneering the generative AI revolution in filmmaking. Empowering the world’s greatest storytellers with magical new tools and emerging technologies.
 - [Fliki](https://fliki.ai/) — Create videos from scripts or blog posts using realistic voices in 2 minutes!
 - [Flowjin](https://www.flowjin.com/) — Flowjin turns long audio files into short video clips to share on Youtube and TikTok
+- [GenMagic](https://genmagic.co/) - Pay-as-you-go AI studio, OpenAI-compatible API, and MCP server for 450+ video, image, speech, music, and text models (Veo 3.1, Wan 3.0, HappyWan, Seedance 2.5, Runway Gen-4.5) starting at $5 with no subscription.
 - [Gling](https://www.gling.ai/) — Gling saves YouTubers time in editing by automatically identifying and cutting out silences and bad takes.
 - [Hify](https://hify.io/) — Create Bulk videos in Google sheet
 - [Hour One](https://hourone.ai/) — Welcome to Hour One, the world's fastest-growing AI video maker. We turn text into video to make learning & development more fun & effective. Try now!
