@@ -751,6 +751,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Lumen5](https://lumen5.com/) — Lumen5 is a video creation platform designed for brands and businesses to produce social video content for driving audience engagements online. The platform is powered by artificial intelligence and enables anyone without training or experience to easily create engaging video content within minutes.
 - [Magic Thumbnails](https://magicthumbnails.com/) — Generate YouTube Thumbnails with AI! Pick your preferred style, or train your own model to match your style
 - [Make a Video](https://makeavideo.studio/) — A state-of-the-art AI system generates high-quality videos from text prompts
+- [MartLLM](https://martllm.com/?ref=agent:awesome-ai-tools) — One API key and MCP server for 660 AI models: make videos, pictures, music, speech and text from any app or agent. A video job states the most it can cost before it runs, and a failed video is not billed.
 - [Maverick](https://www.trymaverick.com/) — Boost revenue and LTV for Ecommerce by sending customers personalized videos at scale. Maverick helps ecommerce businesses, online retailers and other brands leverage the power of AI generated video. Connect with us!
 - [Move](https://www.move.ai/) — FREE YOUR MOTION. CAPTURE YOUR IMAGINATION. No more suits, no more restrictions. High fidelity motion capture made easy
 - [Movio](https://www.movio.la/) — Synthetic media that can turn your text to video.
