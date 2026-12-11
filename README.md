@@ -1113,6 +1113,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [RemoteOpenClaw](https://remoteopenclaw.com) — Open marketplace for AI skills and personas built on OpenClaw. Discover, share, and sell AI agent skills and personas.
 - [Keiki](https://onkeiki.com) — Build or connect an AI agent that customers can text over iMessage, with a shared inbox for human takeover.
 - [Quock](https://github.com/matteocelani/quock) — Native iOS client for Ollama Cloud. Sign in with an ollama.com account to chat with cloud-hosted models; chat history stays on the device.
+- [AI Chat Folders](https://chromewebstore.google.com/detail/folders-for-chatgpt-claud/aicnkbagjhkpojhblbhpeonhbcahiebi?utm_source=github_list&utm_medium=listing&utm_campaign=ext-channels) — Chrome extension that organizes ChatGPT, Claude and Gemini conversations in folders, with search and single-chat export. Free for up to 5 folders, with a paid Pro plan.
 
 <a id="category-10"></a>
 ## 📚 Research & Education
