@@ -664,6 +664,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Jinnee](https://jinnee.co/) — Jinnee AI-bot for the 1st line support
 - [Kaizan](https://kaizan.ai/) — Kaizan is a Client Intelligence Platform for Client Success teams to retain and grow revenue
 - [Kore.ai](https://kore.ai/) — Conversational AI-first virtual assistants and process assistants.
+- [Leadsets](https://www.leadsets.ai/) — B2B people and company data for AI agents: search, enrichment and work-email verification over a REST API and a hosted MCP server.
 - [Looti AI](https://app.looti.io/) — Our AI generates ideal customer profiles from your CRM and create lookalike leads for your sales and marketing teams.
 - [MarketingBlocks AI](https://marketingblocks.ai/hey/) — Human-like all-in-one AI marketing assistant that creates landing pages, promo videos, ads, marketing copy, graphics, emails, voiceovers, blog posts, art & more
 - [Maya](https://maya.ai/) — Everyone wins with AI-driven personalization: customers, banks, and merchants.
