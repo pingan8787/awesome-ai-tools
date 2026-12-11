@@ -1017,6 +1017,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Quillbot Paraphraser](https://quillbot.com/) — QuillBot's AI-powered paraphrasing tool helps students and professionals rewrite, edit, and change the tone of their text to improve clarity and comprehension.
 - [Resemble.ai](https://www.resemble.ai/) — AI voice generator with voice cloning for text to speech.
 - [Rythmex](https://rythmex.com/) — Convert Audio to Text with Rythmex Converter Online
+- [Sayframe](https://sayframe.app) — Dictation app for macOS: speak and the text goes into any app, using on-device Whisper, Parakeet or Apple Speech engines. On-device dictation is free; paid plans add meeting capture and cloud transcription.
 - [Scribe](https://vienna.earth/meta/scribe) — Vienna Scribe is a next generation transcription app. It delivers accurate transcripts to your phone in seconds.
 - [Scribebuddy](https://secure.scribebuddy.com/) — Convert Any Audio, Video, Live Speech into Text, Subtitles, Articles, Blog Posts & More
 - [ScribeBuddy](https://scribebuddy.com/) — Automatically Transcribe Any Audio, Video, Zoom Call, Google Meet, Podcast, Live Speech & More in Minutes using A.I.
