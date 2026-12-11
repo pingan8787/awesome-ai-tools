@@ -629,6 +629,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 <a id="category-4"></a>
 ## 👔 Business
 
+- [Adspy](https://www.adspy.sh/) — Ask Claude, ChatGPT or Codex about any brand's public Meta and Google ads and organic TikTok, YouTube and Instagram posts, through an MCP server.
 - [AI Review Reply Assistant](https://www.mara-solutions.com/) — AI review response generator: Reply easier and faster than ever to every customer review with individual answers written by your personal AI assistant. No templates needed.
 - [AIssistify](https://aissistify.com/) — AI-powered Marketing, Sales and RevOps Assistant that saves up to 90% of the time for everyday tasks. Integrates with HubSpot CRM to superpower marketing and sales automation with AI.
 - [Atomic](https://atomiclife.app/) — Atomic: the open source AI calendar assistant for teams. Streamline scheduling, automate tasks, & self-host. Features: - Semantic search - Automated tagging - Time-blocking - AI-based scheduling. Get organized, save time, & focus on what matters with Atomic
