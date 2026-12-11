@@ -1659,6 +1659,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [NetworkAI](https://www.wonsulting.com/networkai) — NetworkAI shows you who to connect with and what to say. Grow your LinkedIn network with speed, quality, and ease. ????
 - [Paralegal AI](https://www.legalquestions.help/) — AI Powered Legal Research and Summaries.
 - [Proposal Genie](https://chrome.google.com/webstore/detail/proposal-genie/fogoljmljcflnonheindbcbgdkijiahn) — An AI-based Tool that helps freelancers to generate a proposal for a job in Upwork using minimal inputs form user.
+- [Ralue](https://ralue.app) — AI-assisted resume and career platform that centralizes profiles from LinkedIn, GitHub, Credly, WordPress, and Jira, supports job-specific resume branching, and includes AI job matching, direct AI document editing, cover letter generation, ATS optimization, and watermark-free PDF/Word export (freemium).
 - [Recommendme](https://www.recommendme.to/) — AI powered recommendation, reference and cover letter writer.
 - [Resign](https://www.resign.ai/) — When it comes to quitting a job, the most important thing you can do is give your employer enough notice so they have time to find a replacement. One way of
 - [ResumAI](https://www.wonsulting.com/resumai) — Stop wasting time on resumes. Automatically create the perfect resume for free with ResumAI, your AI powered resume creator. Backed by career and job finding experts. ????
