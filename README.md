@@ -583,6 +583,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [rankode](https://www.rankode.ai/) — Recruiters, everything you need to know about a candidate's programming skills is in their GitHub. Evaluate them automatically with Rankode to avoid expensive hiring mistakes and superboost your retention.
 - [Raw Query](https://rawquery.com/) — Use natural language to interact with your data.
 - [Refraction](https://www.refraction.dev/) — Generate unit tests, refactor code, create documentation and more for C#, C++, Go, Java, JavaScript, TypeScript, PHP, Python, R Lang, Ruby, and Swift.
+- [RepoForAI](https://repoforai.com/) — Open-source AI GitHub momentum index updated every 6 hours with 24h/7d star velocity, 0–100 Engineering Health Scores, SPDX commercial license verdicts, adaptive Star History README SVG badges, and a zero-key Remote MCP server.
 - [Riku.ai](https://riku.ai/) — Empowering you to build AI models without code. Use AI through integrations, API, or public share links. Accessible AI for everyone.
 - [Roundtable](https://github.com/askbudi/roundtable) — Production-ready MCP server for unified AI assistant management across Codex, Claude Code, Cursor, and Gemini with zero-configuration setup.
 - [Shumai (by Meta)](https://github.com/facebookresearch/shumai/) — Open-source, fast, network-connected, differentiable tensor library for TypeScript (and JavaScript).
