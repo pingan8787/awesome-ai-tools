@@ -1842,6 +1842,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Free Product Photo Visualizer](https://imajinn.ai/product-visualizer) — Imajinn AI is here to help you transform your boring product photos into eCommerce-ready layups, limited only by your imagination. Visualize and share your products with our amazing tool, for FREE!
 - [LeadScripts](https://leadscripts.co/) — Only LeadScripts has Ask OSCAR™ - get any type of copy written for you instantly - blogs, ads, emails, funnel copy... you name, he writes it!
 - [Mokker](https://mokker.ai/) — AI-Powered Photo Generation for E-Commerce
+- [NineE](https://ninee.ai/) — Agentic commerce platform where you create your own AI shopping agent to discover, compare and decide across fashion, beauty, electronics, home and more. Free on web, iOS and Android; you buy directly from each brand's own store.
 - [Plink](https://www.plink.ai/) — AI powered transactions
 - [RegisAI](https://regisai.com/) — Start your 7-day free trial
 - [Reviewgenerator](https://reviewgenerator.app/) — The fastest review generator in the world!
