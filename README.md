@@ -430,6 +430,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [PolitePost.net](https://politepost.net/) — Turn your rambling rants into professional emails suitable for work.
 - [Postaga](https://postaga.com/) — Generate more leads, build relationships, and get backlinks with an effective, easy, cold email and sales outreach platform.
 - [PromptExtend](https://www.promptextend.com/) — Create multiple enhanced art prompts from a seed prompt. Also generates random prompt.
+- [Prosode](https://prosode.dev) — Open-source (MIT) writing-voice LoRA engine and MCP server that trains private pre-RLHF Qwen3.5-9B-Base models in ~3 minutes from 20-200 real samples and renders drafts in your voice with NLI fact verification.
 - [ProWritingAid](https://prowritingaid.com/) — Write and learn with us
 - [Quizgecko](https://quizgecko.com/) — Generate quiz questions using AI
 - [Redacta.me](https://www.redacta.me/) — redacta.me te permite crear texto con inteligencia artificial de manera, rápida y sencilla. Pruébala gratis
