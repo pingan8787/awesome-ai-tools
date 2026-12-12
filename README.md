@@ -1041,6 +1041,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Word Spinner](https://word-spinner.com/) — Word Spinner is the most advanced ai-based Article Rewriter and Paraphrase Tool online, capable of rewriting any words, phrases and sentences!
 - [Writefull Academizer](https://x.writefull.com/academizer) — Change your text from informal to formal and academic with Writefull's Academizer. Enter informal text and Writefull's AI makes it academic.
 - [Vocova](https://vocova.app) — AI transcription tool supporting 100+ languages with speaker diarization, URL import from 1000+ platforms, and bilingual side-by-side export.
+- [Plainsay](https://plainsay.app) — MIT-licensed native Swift/AppKit menu bar dictation app for Apple silicon Macs (macOS 14+) running WhisperKit or FluidAudio Parakeet locally with no account (~12 MB DMG / Homebrew cask; optional Cloud US$4/month or US$40/year, VAT included).
 
 <a id="category-9"></a>
 ## 💬 Chatbots
