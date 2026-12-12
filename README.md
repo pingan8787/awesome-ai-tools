@@ -1031,6 +1031,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [TTSMaker](https://ttsmaker.com/) — TTSMaker is a completely free online text-to-speech tool that supports unlimited usage, including commercial use. With over 200 AI voices and support for multiple languages including English, French, German, Spanish, Arabic, Chinese, Japanese, Korean, Vietnamese, and more, you can choose from a variety of voice styles to read your text and e-books aloud. You can also download the synthesized audio files. No registration or payment is required, you can use it directly online for free forever.
 - [Uberduck](https://uberduck.ai/) — Voice automation, text-to-speech, synthetic media.
 - [VERBATIK](https://verbatik.com/) — AI Voice Generator with 300+ AI voices. Generate realistic Text to Speech voice over online with AI. Convert text to audio ad background sound and download as MP3 & WAV files.
+- [Voicefinder](https://voicefinder.io) — Realistic AI text to speech with 800+ voices in 55+ languages (incl. Catalan, Basque and Galician), emotion tags, free plan.
 - [Voicemaker](https://voicemaker.in/) — Voicemaker® - Text to Speech Converter
 - [Voicera](https://www.voicera.co/) — Voicera | Give voice to your articles and blogs
 - [Voicetapp](https://voicetapp.com/) — Voicetapp | Speech to Text Transcription
