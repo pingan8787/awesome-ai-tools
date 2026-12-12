@@ -296,6 +296,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 ## ✍️ Writing
 
 - [AI Cowriter](https://ai-cowriter.com/) — Write 10x faster with AI-generated autocomplete text suggestions
+- [StoryMellow](https://storymellow.com/) — Create personalized illustrated children's bedtime storybooks
 - [AI Email Creator](https://ai-emailwriter.com/) — Effortless Email Creation with GPT-3. Streamline your email communication with ChatGPT-powered templates.
 - [AI Majic](https://aimajic.com/) — Let AI create content for blogs, articles, websites, social media, marketing material, AI generated images and more all in one place.
 - [AI Social Bio](https://aisocialbio.com/) — Your social media bio, created by artificial intelligence.
@@ -811,6 +812,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Adobe Sensei](https://www.adobe.com/sensei.html) — Power incredible experiences with AI.
 - [AI Reality](https://aireality.tech/) — Create augmented reality prototypes through text from AI. Learn by doing and discover how to empower your AR projects with this technology.
 - [AI Room Planner](https://airoomplanner.com/) — Get hundreds of interior design ideas for your room - free with no limit.
+- [AI Room Design](https://airoomdesign.dev/) — Preview interior room makeovers, layouts, and lighting concepts from room photos
 - [Aida](https://www.bookmark.com/ai-website-builder) — Future proof your website with the power of AI. AiDA eliminates 90 percent of the pain points associated with web design.
 - [AIVatar](https://aivatarapp.com/) — Generate magic avatar art from your photos.
 - [Archistar](https://www.archistar.ai/for-architects) — Design with precision, iterate with AI
