@@ -695,6 +695,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Revive Beta](https://letsrevive.app/) — Analyse Startup Ideas in seconds with AI
 - [SaleWhale](https://salewhale.chat/) — Seashore.AI offers fully automated, human-like sales and customer support chatbots with intuitive analytics. Streamline your sales and support processes and gain valuable insights into customer behaviour and pain points resulting in a 10x ROI, making us the obvious choice for businesses of all sizes.
 - [SheetAI App](https://www.sheetai.app/) — Unlock the Power of AI in your Spreadsheets
+- [Shortlist SaaS](https://shortlistsaas.com/) — Describe what you need and get the SaaS products that fit, ranked by an AI fit score. Free, with no account and no API key.
 - [SocialBu](https://socialbu.com/) — Publish, Respond, Analyze, and Automate - all from within SocialBu.
 - [Somi AI](https://www.asksomi.app/) — Answer all of your workplace questions. Summarize an entire Slack channel or answer a specific question!
 - [Soon Pulse](https://www.soon.works/features/pulse) — Soon Pulse helps you collect and analyze employee feedback with artificial intelligence
