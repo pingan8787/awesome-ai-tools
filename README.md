@@ -910,6 +910,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Image3D](https://image3d.io/) — Convert images into 3D assets with GLB, OBJ, STL, and PLY exports.
 - [Spaceora](https://spaceora.app) — AI-powered interior, exterior, virtual staging, and garden design platform plus a free Before & After Photo Maker. Upload a photo of any room or backyard to generate realistic redesigns in seconds.
 - [Kite](https://kite.new/) — A design tool your AI agents and your team share. Claude, ChatGPT, Cursor or Codex connect through a hosted MCP server and draw real, editable layers (frames, text, components, auto layout) in the same file your team edits live. Copy to Figma or export any frame as HTML, React or Tailwind. Free plan available.
+- [Stlify AI](https://stlify.ai/) — Turn a single photo, drawing, or text prompt into a solid, watertight 3D-printable STL, OBJ, GLB, or multi-color 3MF model sized in millimeters, with free browser STL viewer, splitter, and lithophane tools plus a remote MCP server.
 
 <a id="category-7"></a>
 ## 📷 Image Editing
