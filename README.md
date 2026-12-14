@@ -373,6 +373,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Hpotenuse AI](https://www.hypotenuse.ai/) — Let AI write your content in seconds. Without writer’s block.
 - [HyperWrite](https://hyperwriteai.com/) — Your Personal Writing Assistant
 - [IELTS Podcast](https://essaycheck.ieltspodcast.co/draft) — Submit your essay and get your IELTS Writing Band score for free in 3 seconds.
+- [ImagineYourBook](https://www.imagineyourbook.com/) - Drafts full-length books of roughly 5,000 to 120,000 words with chapters, a title and front cover, with export to Word, EPUB or Markdown.
 - [Instoried](https://instoried.com/) — Experience AI-Powered Writing, backed by Humans.
 - [iQuit.ai](https://iquit.ai/) — Generates your resignation letter or email in seconds.
 - [Jaq n Jil](https://beta.jaqnjil.com/) — Create more amazing content at blazing speeds with Jaq n Jil's AI writing assistant. Try it for free.
