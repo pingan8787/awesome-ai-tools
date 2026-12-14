@@ -1762,6 +1762,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Onesta](https://www.onesta.ai/) — Find the best financial advisor based on client reviews and more. Search by fee-only, fiduciary, robo advisor, cfa, cpa, retirement planning, and more.
 
 <a id="category-21"></a>
+- [ValidReach](https://validreach.dev/) — Developer-first email verification web app and OpenAPI 3.1 REST API checking syntax, DNS MX, disposable domains, role accounts, catch-all status, and mailbox deliverability with free unknown results and non-expiring credits.
 ## ❓ Q & A
 
 - [AI Office Bot](https://aiofficebot.com/) — Generate & Explain formulas with AI on Airtable, Google Sheets, or Excel. Also support AI How Tos for Microsoft Office and Creative Suite
