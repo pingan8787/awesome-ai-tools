@@ -1347,6 +1347,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Twitter Bio Generator](https://www.twitterbio.com/) — Generate your next Twitter bio in seconds.
 - [Viral Post Generator](https://viralpostgenerator.taplio.com/) — Go mega-viral on Linkedin | Generate a successful post with the power of AI
 - [Postnod](https://usepostnod.com) — AI agent that plans and schedules posts across Instagram, TikTok, YouTube, X, LinkedIn, Facebook and Threads.
+- [SeedTopic](https://seedtopic.com/en/home) — Self-serve Reddit marketing platform & OpenAPI 3.1 REST API with free real-time brand diagnosis, subreddit rule pre-checks, scheduled posting, logged-out verification, daily post impression screenshots, and 48h–30d retention refunds.
 
 <a id="category-15"></a>
 ## 🤹‍♀️ Fun, Gifts & Cards
