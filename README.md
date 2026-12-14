@@ -704,6 +704,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Tekst](https://www.tekst.ai/) — Boosting Customer Support with AI
 - [theGist AI](https://www.thegist.ai/) — Summarize Slack thread and channels. Get the gist of it
 - [Tiledesk](https://tiledesk.com/) — Combine Free Live Chat with Open-Source Chatbots to boost ROI. Integrate Chatbots with WhatsApp or other channels to have one inbox for all communications.
+- [TulipFarm](https://tulipfarm.ai/) — Open-source, self-hostable workspace where AI agents handle your team's business operations from shared data tables, files and workflows, with approval steps for the changes you choose. Connects Slack, Google Workspace, GitHub, Atlassian and apps with official MCP servers.
 - [Typewise](https://www.typewise.app/) — Boosting customer service and sales productivity.
 - [User Evaluation](https://userevaluation.com/) — Introducing User Evaluation, the ultimate customer research tool. It's an AI-powered software, designed to revolutionize the way you evaluate and interact with your users! Analyze research, chat with AI to learn from data, and present findings with ease.
 - [Userevaluation](https://www.userevaluation.com/) — Whether you're focused on UI, UX Research, Design, or CX – User Evaluation's AI can answer all your questions. Get started for free!
