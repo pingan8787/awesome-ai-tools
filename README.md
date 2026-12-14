@@ -1133,6 +1133,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Glean](https://www.glean.com/) — Search across all your company's apps to help you find exactly what you need and discover the things you should know.
 - [Goodlookup](https://www.goodlookup.com/) — Smart function for spreadsheet users. It delivers the benefits of AI language models to regular people.
 - [GPT-Prompter](https://gptprompter.com/) — Chrome extension to get fast explanation of the selected text.
+- [Health Vietnam](https://healthvietnam.com/en/tools) — Free evidence-based multilingual health library (>1M pages across 8 languages), 16 browser-private WHO Asia-Pacific clinical calculators (BMI/TDEE, HbA1c, eGFR, FIB-4, SI lab units), and 5 installable clinical Agent Skills with zero-auth Remote MCP ([GitHub](https://github.com/healthvietnam/healthvietnam.com)).
 - [Heyday](https://heyday.xyz/) — Heyday resurfaces content you forgot about with enhanced search results, article overlays, and a knowledge base that fills itself.
 - [jotted](https://jotted.page/public/) — AI study tool that generates flashcards for a given passage of text.
 - [Langotalk](https://www.langotalk.org/) — Have confident conversations in weeks instead of years.
