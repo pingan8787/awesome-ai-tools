@@ -1832,6 +1832,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 <a id="category-24"></a>
 ## 🛍️ eCommerce
 
+- [AdWiz](https://adwiz.app/) — Finds the longest-running winning Meta ads in an ecommerce brand's niche and clones them into new video and image ads for its product.
 - [AI Project Description Generator](https://www.welovenocode.com/ai-project-description-generator) — Need assistance with technical specifications for your project? WeLoveNoCode is here to help! Our AI robot can help you write a clear and concise technical specification for your project and can also recommend the most suitable no-code tools to bring your product to life.
 - [AI-powered Product Photos](https://www.unboundcontent.ai/ai-product-photos) — Upload a single photo and generate endless high definition AI product photos in any background.
 - [Akkio](https://www.akkio.com/) — Use your data to predict the future. Akkio is an easy-to-use, scalable, and affordable no-code AI platform for real-time decision making. Try Akkio Free.
