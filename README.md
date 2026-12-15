@@ -625,7 +625,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [DidItReset](https://diditreset.com) — Free web tracker of verified global Codex usage-limit resets and banked resets, with a 24/48-hour forecast and a personal weekly-reset countdown. No sign-up.
 - [Sandscale](https://sandscale.dev/) — Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.
 - [HiAPI](https://hiapi.ai) — Pay-as-you-go API for image, video, audio and text models (GPT Image, Seedance, Kling, Veo, DeepSeek, Claude, Grok, Qwen) behind one key: OpenAI-compatible Responses and Chat Completions for text, async task APIs for media, published per-model pricing, and automatic refunds on failed tasks.
-- [Grip](https://gripui.com/go/gh-pingan-aitools?to=pricing) — Local browser automation CLI and stdio MCP server for AI coding agents. Drives your own Chrome (CDP) or Firefox (WebDriver BiDi) through structured page state and numbered action refs, with human/agent handoff for logins and CAPTCHAs. Paid commercial license from DOSAYGO: $79/yr Solo Dev, $499/yr Pro Runner, no free tier.
+- [Grip](https://gripui.com/go/gh-pingan-aitools?to=pricing) — Local browser automation CLI and stdio MCP server for AI coding agents. Drives your own Chrome (CDP) or Firefox (WebDriver BiDi) through structured page state and numbered action refs, with human/agent handoff for logins and CAPTCHAs. Paid commercial license from DOSAYGO: $129/yr Solo Dev, $499/yr Pro Runner, no free tier.
 
 <a id="category-4"></a>
 ## 👔 Business
