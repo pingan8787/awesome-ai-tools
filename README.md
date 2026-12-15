@@ -1735,6 +1735,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 <a id="category-20"></a>
 ## 📥 Emails
 
+- [Autotouch AI](https://www.autotouch.ai/) — AI-first B2B sales engagement platform for automated lead enrichment, personalized email sequences, and LinkedIn outreach.
 - [BaruaAI](https://baruaai.com/) — Save time and effort with AI email sequence generation
 - [Begone, Spammer](https://begonespammer.com/) — M64 is home to independent artists, strategists, and tinkerers. We make micro products, produce music, and help companies ship creative ideas that stand out in a crowded online world.
 - [Bestregards](https://bestregards.app/) — An AI that replies to your e-mail and messages.
