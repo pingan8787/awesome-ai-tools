@@ -1085,6 +1085,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Promptheus](https://chrome.google.com/webstore/detail/promptheus-converse-with/eipjdkbchadnamipponehljdnflolfki) — Use your voice to talk to ChatGPT with the spacebar! ????
 - [PromptPal](https://promptpal.net/) — Share and discover the best AI prompts for ChatGPT and other AI tools
 - [Replika](https://replika.com/) — Always here to listen and talk. Always on your side. Join the millions growing with their AI friends now!
+- [ScreenHawk](https://screenhawk.rodneygainous.com/) — Free Chrome extension: drag a box over part of any tab, ask a question, and read the OpenAI answer on the same page. Uses your own OpenAI key.
 - [Speakingclubai](https://speakingclubai.com/) — Improve your language speaking skills by talking to an AI language companion
 - [Stars App](https://apps.apple.com/us/app/hello-text-someone-you-miss/id6444165923) — Star allows you to create a chat with someone you miss. First, upload a photo and then start chatting with them.
 - [Talk to AI Human](https://www.talktoaihuman.com/) — Web site created using create-react-app
