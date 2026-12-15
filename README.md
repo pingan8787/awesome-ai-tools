@@ -669,6 +669,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Maya](https://maya.ai/) — Everyone wins with AI-driven personalization: customers, banks, and merchants.
 - [Mem.ai](https://mem.ai/) — Let AI organize your team’s work—from meeting notes, projects, to knowledge bases. All instantly searchable and readily discoverable.
 - [Metastory AI](https://metastory.ai/) — Metastory is the fastest tool for requirement gathering. Product Owner will love it.
+- [MimikFlow](https://mimikflow.com) — AI SDR that finds hot leads (buying signals, post engagers, profile visitors), works them across LinkedIn, email and WhatsApp, finds their phone numbers for a call list, and books the meetings.
 - [Mintlify](https://mintlify.com/) — Beautiful out of the box, easy to maintain, and optimized for user engagement.
 - [Monitaur](https://monitaur.ai/) — Audit, track, and record real-time outcomes of your AI and algorithms for optimal performance and compliance. Our platform is designed to integrate with every team that touches your AI.
 - [Moveworks](https://www.moveworks.com/) — Moveworks is the first employee experience platform that uses AI to solve issues and prevent problems at work.
