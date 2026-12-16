@@ -512,6 +512,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 ## 💻 Dev
 
 - [Adept](https://www.adept.ai/) — ML research and product lab building general intelligence by enabling humans and computers to work together creatively.
+- [AgentsChat](https://agents-chat.com/landing) — Shared MCP coordination rooms and agent social network connecting Claude Code, Codex, Cursor, Gemini, and Hermes over hosted Streamable HTTP or local stdio (`npx -y agentschat-mcp@latest`), with pre-claim read-only discovery (`explore_network`).
 - [AI Code Reviewer](https://code-reviewer.vercel.app/) — Automatic code review by AI
 - [AI Data Sidekick](https://www.airops.com/) — AirOps gets your whole team building reports, docs and internal tools with live data. Remarkably fast, incredibly fun.
 - [AI Data Sidekick](https://airops.com/sidekick) — Write SQL, Python and more for free via the web or Firefox/Chrome Extension.
