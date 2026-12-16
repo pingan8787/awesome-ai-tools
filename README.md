@@ -626,6 +626,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [DidItReset](https://diditreset.com) — Free web tracker of verified global Codex usage-limit resets and banked resets, with a 24/48-hour forecast and a personal weekly-reset countdown. No sign-up.
 - [Sandscale](https://sandscale.dev/) — Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.
 - [HiAPI](https://hiapi.ai) — Pay-as-you-go API for image, video, audio and text models (GPT Image, Seedance, Kling, Veo, DeepSeek, Claude, Grok, Qwen) behind one key: OpenAI-compatible Responses and Chat Completions for text, async task APIs for media, published per-model pricing, and automatic refunds on failed tasks.
+- [USPS Mail MCP](https://github.com/FlicLabs/usps-mail-mcp) — Zero-API-key Streamable HTTP (`https://mcpmails.com/mcp/physical`, 19 tools) and stdio MCP server + MIT Agent Skill for sending real USPS letters ($2.49), Handwritten Letters with real Forever stamps ($5.99), Certified Mail + Electronic Return Receipt ($12.99), photo postcards ($1.99), self-mailers, and EDDM drops via 1-click Stripe Checkout or HTTP x402 Base USDC
 
 <a id="category-4"></a>
 ## 👔 Business
