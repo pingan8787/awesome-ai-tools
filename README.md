@@ -1135,6 +1135,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Goodlookup](https://www.goodlookup.com/) — Smart function for spreadsheet users. It delivers the benefits of AI language models to regular people.
 - [GPT-Prompter](https://gptprompter.com/) — Chrome extension to get fast explanation of the selected text.
 - [Heyday](https://heyday.xyz/) — Heyday resurfaces content you forgot about with enhanced search results, article overlays, and a knowledge base that fills itself.
+- [HypePaper](https://hypepaper.app/) — Look up state-of-the-art results per benchmark with the paper behind each, read an analysis of each new arXiv paper, and see whether its code is released; also a remote MCP server for Claude, Cursor and other agents. Free to read; paid plans available.
 - [jotted](https://jotted.page/public/) — AI study tool that generates flashcards for a given passage of text.
 - [Langotalk](https://www.langotalk.org/) — Have confident conversations in weeks instead of years.
 - [LanguagePro](https://bot.petit.today/) — Your AI Language Assistant
