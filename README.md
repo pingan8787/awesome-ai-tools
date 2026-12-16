@@ -1079,6 +1079,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [MightyGPT](https://www.mightygpt.com/) — Now enjoy the Most Powerful chatbot directly on WhatsApp
 - [MyAnima AI Companion](https://myanima.ai/) — AI companion that cares. Have a friendly chat, roleplay, grow your communication and relationship skills.
 - [NOLU](https://noluai.com/) — A simple interface for interacting with the GPT-3 AI.
+- [oeYYeo](https://oeyyeo.com/?utm_source=pingan-list&utm_medium=directory&utm_campaign=directories): Chat free with five original anime-style AI characters, no sign up. Voice calls on the $47 a month plan. Every character is AI. Adults 18+ only.
 - [Oracle](https://askoracle.app/) — Get instant answers to all your burning questions with Oracle. Simply ask on Slack and let our AI generate an answer for you. Connect Oracle to Slack, Google Docs, and Confluence with just one click and maximize your productivity.
 - [PeopleAI](https://chatbotkit.com/apps/peopleai) — Boost your personal brand with your very own digital twin. Engage with your audience like never before through personalized conversations. Enhance your online presence and create an unforgettable experience for your followers with the power of DigitalTwin technology.
 - [Pheon](https://apps.apple.com/app/pheon-digital-twins/id1630784346) — Pheon is an app where you can chat with digital twins of real people — their smart realistic digital avatars. Behind every digital twin there is someone who created it.
