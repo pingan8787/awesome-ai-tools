@@ -291,6 +291,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Prompt to Asset](https://github.com/MohamedAbdallah-14/prompt-to-asset) — MCP server that generates production-ready visual assets (app icons, favicons, OG images, logos, wordmarks) by routing requests across 30+ image generation models. Zero API key required for first run.
 - [Punch Needle Generator](https://www.punchneedle.co.il/en) — AI-powered punch needle embroidery pattern generator with color-coded yarn maps. Generates patterns from text prompts or image uploads, exports PDF/PNG/SVG.
 - [Veida AI](https://veida.ai/) — Unlimited free AI image generator. Sign in with Google to make pictures and edit your own photos on Veida AI Image v1 with no limit and no card.
+- [Raphael AI](https://raphael.app/) — Browser-based AI image and video generator supporting 32 languages with background removal, outpainting (uncrop), and image-to-image editing; free standard generation without sign-up.
 
 <a id="category-2"></a>
 ## ✍️ Writing
