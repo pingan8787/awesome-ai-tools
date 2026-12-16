@@ -1892,6 +1892,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Color-anything](https://color-anything.com/) — COLOR anything | colouring pages of absolutely anything for kids or grown ups
 - [Dimensions](https://www.dimensions.ink/) — Imagine being able to create beautiful interior designs with ease – that’s what Dimensions offers.
 - [Drawanything](https://www.drawanything.app/editor) — Draw Anything - Stable Diffusion Playground
+- [ImageToComic](https://imagetocomic.com/) — Turn photos into four-panel comics with editable speech bubbles and export a PNG or print-ready PDF.
 - [Neuralcanvas](https://neuralcanvas.io/) — Express your creativity with the support of AI - Create AI Generated Comic!
 - [Silly Times](https://www.elbo.ai/silly) — Have a fun time drawing and seeing what silly thing we make from your drawing. Let your kids have some fun Creative time after school.
 - [SketchAI](https://apps.apple.com/us/app/sketchai-by-picsart/id1660937634) — Introducing the ultimate tool for hobbyists, small business owners and professionals!
