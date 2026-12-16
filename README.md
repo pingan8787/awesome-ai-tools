@@ -563,6 +563,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Godly](https://godly.ai/) — Godly makes it easy to add your own data to GPT3 for personalized completions.
 - [Gooey.AI](https://gooey.ai/) — With Gooey.AI, every company is an AI company. We make Generative AI radically simple. From idea to product in minutes with no code. Find, tweak and fork AI workflows to your own website or app. All from one billing account to access them all.
 - [GPT95 - A ChatGPT extension, with a retro look](https://gpt95.com/) — This Visual Studio Code extension allows you to use ChatGPT combined with our Fine-Tuned GPT3 Code Model to generate code or natural language responses to your questions.
+- [Inola](https://inola.ai/) — One API for routine decisions, answers backed by source quotes, and prompt injection checks. Permanent free plan, no card.
 - [Intellimize](https://www.intellimize.com/) — Intellimize is a cookieless, no code, AI-powered programmatic CRO platform that enables companies to get more revenue from their website by converting more of their traffic into results they care about such as leads, subscriptions, and purchases.
 - [Jetbrains IDE Plugin](https://tldrdev.ai/) — TLDR is an IDE plugin that leverages AI to explain code in plain english.
 - [Kodezi](https://kodezi.com/) — Kodezi is the AI developer tool assistant that auto-corrects your code! Improve your code instantly using AI, get all your bugs removed instantly using Kodezi.
