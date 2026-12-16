@@ -410,6 +410,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [MetaGenieAI](https://www.metagenieai.com/) — Generate content metadata such as titles, descriptions, tags, and thumbnail ideas.
 - [Monica](https://monica.im/) — Monica is a chrome extension powered by ChatGPT APl, designed to be your personal Al assistant for effortless chatting and copywriting.
 - [Moonbeam](https://www.gomoonbeam.com/) — Moonbeam's AI will give you everything you need to write killer long form content.
+- [MyOC Studio](https://myocstudio.com/) — Free browser-based AI Original Character (OC) creator and 14-field character sheet generator with fandom prompt cards, balanced ability drawbacks, and artist commission prompts across 6 languages.
 - [Myess](https://myess.ai/) — Supercharge your writing with instant, highly detailed feedback from our AI tutor. Real, actionable feedback - not just another Grammarly.
 - [Narrato Workspace](https://narrato.io/) — Empower your content creation to drive results
 - [neuroflash](https://neuroflash.com/) — Better marketing copy, in seconds
