@@ -1308,6 +1308,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Traq.ai](https://www.traq.ai/) — AI that records and transcribes sales calls and takes notes. Informs what buyers care about, the competitors, and obstacles in the way. It helps you win more business.
 - [Versational](https://www.versational.ai/) — Turn conversations into actions with Conversation Intelligence! Compress 1-hour meetings into 6 minutes of insights. Auto-export tasks to CRM, 1-click AI writes emails and summaries in any template. Make coaching easier with the latest behavioral science metrics.
 - [Vowel](https://www.vowel.com/features/automated-meeting-summaries) — Try automated meeting summaries (powered by AI) in Vowel! Cut down on admin time, catch up on missed meetings, and keep everyone on the same page.
+- [Can](https://can.zeeland.studio/) — Local-first infinite canvas for visual notes, images, mind maps, and flowcharts with a built-in MCP server (`can.zeeland.studio/mcp`) and SDK for AI agents.
 
 <a id="category-14"></a>
 ## 📱 Social Media
