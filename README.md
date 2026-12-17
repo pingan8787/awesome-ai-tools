@@ -1328,6 +1328,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Generator XYZ](https://www.generatorxyz.com/) — AI Generator platfom for bloggers and marketeers
 - [Gigopost](https://www.gigopost.com/home) — Push AI-powered social content to your teams to re-share & leverage their authentic voice to create new opportunities with 1-click.
 - [Graham AI](https://www.grahamai.co/) — Graham.AI - Tech Tweet Generator
+- [IntentHound](https://getintenthound.com/) — Buying-intent lead monitoring for public and private Facebook groups, Reddit, and X, with 0-100 AI scoring, brand-voice reply drafts for human approval, real-time Slack/Telegram/Teams/Discord/Email alerts, and a 27-tool hosted MCP server.
 - [Linkedin Posts Generator](https://sid.black/tools/linkedin-post-generator) — Generate Linkedin Posts With Hashtags From An Article, From What Happened Today Or From Random Thoughts
 - [Ocoya](https://www.ocoya.com/) — A platform to create, auto-generate and schedule content quicker.
 - [Post Parrot](https://postparrot.xyz/) — Looking to generate reddit post titles that drive engagement? Checkout out our free digital marketing tool to enhance your post titles for targeted subreddits.
