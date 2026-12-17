@@ -934,6 +934,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [enhanceAI](https://apps.apple.com/us/app/id1524570112) — enhanceAI will vastly improve less-than-ideal images and add incredible detail with our optional Super Resolution. Automatically remove blur and noise, improve images and add up to 8x detail with enhanceAI. Don't worry about the details.
 - [Erase.bg](https://www.erase.bg/) — Make the background transparent for images of humans, animals, or objects. Download images in high resolution for free for e-commerce and personal use. No credit card needed.
 - [ExtendImage](https://www.extendimage.ai/) — ExtendImageAI is a tool that allows you to extend your images with generative AI.
+- [FaceRatioTest](https://faceratiotest.com/) — Free browser-based AI facial symmetry and golden ratio geometry analyzer (local 478-point MediaPipe landmarks, zero upload).
 - [Gigapixel AI](https://www.topazlabs.com/) — Photo and video enhancement software powered by deep learning gets you the best image quality available for noise reduction, sharpening, upscaling, and more.
 - [Green Screen AI](https://greenscreenai.com/) — Green Screen AI is a fun & easy way to transform your pics into generative AI art.
 - [Hama](https://www.hama.app/) — Amazing photo eraser
