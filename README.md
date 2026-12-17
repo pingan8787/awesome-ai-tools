@@ -1197,6 +1197,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [DreamPic](https://dreampic.ai/) — AI Generated Pictures Starring You
 - [EpicAvatar](https://epic-avatar.com/) — Make your own state-of-the-art AI avatar profile pictures
 - [Face-generator](https://generated.photos/face-generator) — Create a face using our AI face generator. Choose age, head pose, skin tone, emotion, sex and generate a baby or adult face online.
+- [Headshot Photo Check](https://github.com/TRW123123/bewerbungsfoto-check-mcp) — Free remote MCP server for ChatGPT, Claude and other AI assistants with technical checks and crop recommendations for professional profile and application photos (resolution, lighting, contrast, blur, background).
 - [imagetocartoon](https://imagetocartoon.com/) — Turning your images into cartoons can be a fun and creative way to express yourself. It can also be a great way to add some personality and humour to your social media posts. Feel free to use imagetocartoon to create unique and eye-catching cartoon avatars for your business or personal brand.
 - [Imagine Me](https://imagineme.app/) — Imagine Me is an AI Art platform that lets you generate stunning AI art of yourself, from a text description.
 - [IMGN - Image Engine](https://imagine-ai.net/) — Imagine AI – Advanced tech made easy to use
