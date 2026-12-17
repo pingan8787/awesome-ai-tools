@@ -1390,6 +1390,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 <a id="category-16"></a>
 ## 🔎 SEO & Searching
 
+- [LLM Monster](https://llmmonster.com/) - AI search visibility and technical GEO audit platform checking 25 AI crawlers, multi-assistant brand citations (ChatGPT, Gemini, Claude, Perplexity, Google AI), daily AI Weather drift, and free WebMCP agent readiness and GSC GenAI tools.
 - [Ai Note - Ai Writing Tool](https://ainote.com.au/) — AiNote is a remarkable AI writing platform that stands out as the finest worldwide. It excels at crafting content that is not only pleasing to the eye but also optimised for search engines like Google.
 - [Swiftbrief](https://www.swiftbrief.com/) — Our tool combines Keyword Clustering, Keyword Data and AI to help your writers create articles that rank. Your writers don't need to know SEO, just follow instructions from your AI-generated briefs!
 - [SEOBox.ai](https://www.seobox.ai/) — SEOBox monitors the internet to find backlink & digital PR opportunities & sends you personalized relevant ones as per the keywords you give or what the AI thinks could be relevant to you. Save your time in daily email checks for free marketing.
