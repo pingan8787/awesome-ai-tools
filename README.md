@@ -628,6 +628,8 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [HiAPI](https://hiapi.ai) — Pay-as-you-go API for image, video, audio and text models (GPT Image, Seedance, Kling, Veo, DeepSeek, Claude, Grok, Qwen) behind one key: OpenAI-compatible Responses and Chat Completions for text, async task APIs for media, published per-model pricing, and automatic refunds on failed tasks.
 
 <a id="category-4"></a>
+- [QCode](https://qcode.cc) — Independent API service providing Anthropic Messages and OpenAI-compatible endpoints for AI coding tools such as Claude Code, Codex CLI, Cursor, and Cline (personal plans from $9 / 30 days; pay-as-you-go from $4 / 7 days).
+
 ## 👔 Business
 
 - [AI Review Reply Assistant](https://www.mara-solutions.com/) — AI review response generator: Reply easier and faster than ever to every customer review with individual answers written by your personal AI assistant. No templates needed.
