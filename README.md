@@ -752,7 +752,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Magic Thumbnails](https://magicthumbnails.com/) — Generate YouTube Thumbnails with AI! Pick your preferred style, or train your own model to match your style
 - [Make a Video](https://makeavideo.studio/) — A state-of-the-art AI system generates high-quality videos from text prompts
 - [Maverick](https://www.trymaverick.com/) — Boost revenue and LTV for Ecommerce by sending customers personalized videos at scale. Maverick helps ecommerce businesses, online retailers and other brands leverage the power of AI generated video. Connect with us!
-- [MindForgeAI](https://mindforgeai.app/) — Multi-model AI video and image platform offering free no-sign-up 5s image-to-video MP4 previews (MiniMax H3) and transparent one-time credit packs for watermark-free HappyWan, Veo 3.1, Kling 4.0, Seedance 2.5, and Wan 2.7 clips.
+- [MindForgeAI](https://mindforgeai.app/) — Multi-model AI video and image platform offering free no-sign-up 5s image-to-video & text-to-video MP4 previews (MiniMax H3, no watermark, native audio) and transparent one-time credit packs for HappyWan, Veo 3.1, Kling 4.0, Seedance 2.5, and Wan 2.7 HD clips.
 - [Move](https://www.move.ai/) — FREE YOUR MOTION. CAPTURE YOUR IMAGINATION. No more suits, no more restrictions. High fidelity motion capture made easy
 - [Movio](https://www.movio.la/) — Synthetic media that can turn your text to video.
 - [Neuralframes](https://www.neuralframes.com/) — Create your own video clips from text prompts with generative AI
