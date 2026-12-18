@@ -513,6 +513,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 
 - [Adept](https://www.adept.ai/) — ML research and product lab building general intelligence by enabling humans and computers to work together creatively.
 - [AI Code Reviewer](https://code-reviewer.vercel.app/) — Automatic code review by AI
+- [AI Context Bundler CLI](https://github.com/my99lover-design/ai-context-bundler-cli) — Bundle a folder or git diff into one clean Markdown context for ChatGPT, Claude, Cursor and Copilot, with API keys masked by default. Zero-dependency Python CLI, MIT, free.
 - [AI Data Sidekick](https://www.airops.com/) — AirOps gets your whole team building reports, docs and internal tools with live data. Remarkably fast, incredibly fun.
 - [AI Data Sidekick](https://airops.com/sidekick) — Write SQL, Python and more for free via the web or Firefox/Chrome Extension.
 - [aiforcode.io](https://aiforcode.io/) — Directory of AI coding tools with detailed feature comparisons and performance scores.
