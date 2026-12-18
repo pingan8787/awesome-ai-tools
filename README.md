@@ -626,6 +626,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [DidItReset](https://diditreset.com) — Free web tracker of verified global Codex usage-limit resets and banked resets, with a 24/48-hour forecast and a personal weekly-reset countdown. No sign-up.
 - [Sandscale](https://sandscale.dev/) — Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.
 - [HiAPI](https://hiapi.ai) — Pay-as-you-go API for image, video, audio and text models (GPT Image, Seedance, Kling, Veo, DeepSeek, Claude, Grok, Qwen) behind one key: OpenAI-compatible Responses and Chat Completions for text, async task APIs for media, published per-model pricing, and automatic refunds on failed tasks.
+- [BlenderAPI](https://blenderapi.com/mcp) - Remote MCP server that lets Claude Code, Cursor, and Codex render Blender `.blend` files with Cycles on cloud NVIDIA GPUs. Quotes are free and every render is hard-capped at its quote; prepaid from $5, from 1 cent per frame.
 
 <a id="category-4"></a>
 ## 👔 Business
