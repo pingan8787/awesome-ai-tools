@@ -1064,6 +1064,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Chatty Cat](https://chattycat.ju.mp/) — Ask any questions, chat with voice messages or request images. Go crazy with your virtual kitten!
 - [ChatWithGPt](https://www.buymeacoffee.com/chatswithcs/e/112532) — Talk to GPT3 directly from your Iphone, Ipad, Mac or Other apple device
 - [ConversAI](https://conversai.co/) — The personal AI chat assistant that helps you respond to anything with just one click.
+- [ConvoExport](https://microsoftedge.microsoft.com/addons/detail/akkapiafnelednmcejjeihoggdccbhle) — Browser extension that exports the ChatGPT, Claude or Gemini conversation in front of you to Markdown, Word or PDF, entirely locally with no account and no network requests. Free for 3 exports a day, with a one-time Pro upgrade. Microsoft Edge only.
 - [Dewey](https://www.withdewey.com/) — Dewey: Your new accountability buddy
 - [Gandhiji](https://www.messengerx.io/gandhiji) — Chat with AI Gandhiji
 - [Goatchat](https://goatchat.ai/chat/elmo) — Elon Mars. How are we going to colonize Mars?
