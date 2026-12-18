@@ -682,6 +682,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [On-Page.ai](https://on-page.ai/) — Rank better on Google with On-page's content optimizer.
 - [Only .coms](https://onlycoms.com/) — Only .coms uses ChatGPT to find original and available .com domain names for your next project
 - [Outplayhq](https://outplayhq.com/) — Multichannel sales engagement platform that helps sales teams close more deals and significantly increase revenue.
+- [PackOpt](https://packopt.xyz/) — Deterministic Rust 3D bin-packing, carrier DIM-weight optimization, pallet Ti-Hi planning, and EU PPWR Article 24 (<=50% empty-space) compliance engine with a zero-signup Remote MCP server for Claude, Cursor, Codex, and e-commerce/3PL workflows.
 - [PersonaCardAI](https://www.personacardai.com/) — Stop spending hours in workshops to try to find your personas. Our AI reveals your top 3 personas profiles within your CRM with 20+ attributes.
 - [Pictorial](https://pictorial.ai/) — The first application of Generative AI that's actually useful for your business.
 - [Piggy Magic](https://piggy.to/magic) — Create an engaging and shareable webpage in seconds. By entering a prompt, the tool generates 7-10 slides in a mobile-friendly format, saving time and ensuring visually appealing content. Ideal for businesses and individuals, Piggy Magic offers a user-friendly, time-saving solution for creating impactful content.
