@@ -1009,6 +1009,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [MacWhisper](https://goodsnooze.gumroad.com/l/macwhisper) — Quickly and easily transcribe audio files into text with OpenAI's state-of-the-art transcription technology Whisper. Whether you're recording a meeting, lecture, or other important audio, MacWhisper quickly and accurately transcribes your audio files into text.
 - [Mount2 Speak](https://mount2speak.com/) — Level up your speaking skills with an AI speaking mentor.
 - [Murf.ai](https://murf.ai/) — AI Voice Generator in 20 languages. 120+ realistic text to speech voices to create the perfect AI voiceover. Go instantly from text to voice with ease.
+- [Narrata](https://kernel-hunter.github.io/narrata/) — Free, open-source read-aloud app. Reads PDFs, EPUBs and web pages aloud with word highlighting, and the voice runs in your browser.
 - [NaturalReader](https://www.naturalreaders.com/) — NaturalReader: Free Text to Speech for Online, Mobile App, Commercial license and Education with AI voices.
 - [Paraphraser](https://paraphrasetool.com/) — Paraphrase Tool with 15 FREE Modes for 100+ Languages - Rephrases Sentences, Rewords Paragraphs, Rewrites Essays, Checks Grammar and Eliminates Plagiarism
 - [Pictory](https://pictory.ai/) — Pictory's powerful AI enables you to create and edit professional quality videos using text, no technical skills required or software to download.
