@@ -1869,6 +1869,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 <a id="category-26"></a>
 ## 🏠 Home & Architecture
 
+- [3D Room Floor Plan AI](https://3droomfloorplan.com/) — Browser-based 2D-to-3D floor plan visualizer converting sketches or room measurements into isometric and top-down 3D cutaway renders, with a free Room Size Converter.
 - [AI Room Planner](https://airoomplanner.com/interiorai/design) — AI Room Planner - Interior Design By AI
 - [AITwo - interior, exterior and fashion design with AI](https://aitwo.co/) — An AI-powered design tool that can be used to design interiors for rooms such as bedrooms, living rooms, kitchens, bathrooms, and dining rooms. It can also be used to design exteriors for homes and buildings.
 - [Architechtures](https://architechtures.com/en/) — AI-Powered Building Design Web tool for the residential sector to help you improve decision making and reduce design time from months to minutes.
