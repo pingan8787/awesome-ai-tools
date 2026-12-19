@@ -1912,6 +1912,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Torto.ai](https://torto.ai/welcome/) — torto.ai is an end-to-end solution for stock market investors, guided by an AI personal assistant that helps in the investment workflow.
 - [TradeUI](https://tradeui.com/) — AI Based trading signals and market sentiment
 - [KeepRule](https://keeprule.com/) — AI-powered investment discipline tracking with principles from 26 legendary investors including Buffett, Munger, and Dalio. Features scenario analysis and psychological tests.
+- [FinHot](https://finhot.wangdada8208.xyz/en) — Free, no-login bilingual (English & Chinese) financial news and market-intelligence web app with daily briefs, story timelines, RSS feeds, REST API v1, and a hosted read-only MCP server across 27 regulatory and wire sources
 - [AutoCat](https://autocatsol.com/) — Free Solana AI analytics desk with a whale cluster bubble map, bundle and wallet X-Ray, sniper and dev-exit tracking, and a strategy backtester. No wallet connect or sign-up.
 - [AlphaSift](https://github.com/ZhuLinsen/alphasift) — Open-source (Apache-2.0) multi-market AI quantitative stock screening CLI, zero-dependency Web UI workbench, STDIO MCP server (14 tools & 4 resources), and public T+1/T+5/T+10 purged walk-forward empirical radar across 7 equity markets.
 - [Ask DeedArc](https://deedarc.com/) — Free public AI chatbot for questions about UK limited-company bridging finance, fees, refinancing, and how to start an application.
