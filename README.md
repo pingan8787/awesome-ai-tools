@@ -1285,6 +1285,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Cogram](https://www.cogram.com/) — Cogram uses artificial intelligence to create high-quality meeting minutes and propose action items
 - [DeepL](https://www.deepl.com/) — Translate texts & full document files instantly. Accurate translations for individuals and Teams. Millions translate with DeepL every day.
 - [Elephas](https://elephas.app/) — Save hours on tedious writing, tailored for busy professionals and marketers.
+- [Enhanciar](https://enhanciar.in/?utm_source=directory&utm_medium=listing&utm_campaign=pingan8787-awesome-ai-tools) — A company brain that answers from your Slack, Gmail, Notion and Drive with the source, then drafts the reply or ticket for you to approve.
 - [Excelformularizer](https://excelformularizer.com/) — Just type in your instructions and receive the generated functions from us in seconds for free
 - [Fireflies](https://fireflies.ai/) — Fireflies.ai helps your team record, transcribe, search, and analyze voice conversations.
 - [Formula Dog](https://formula.dog/) — Transform your text instructions into Excel formulas or VBA Code in seconds with the help of AI.
