@@ -141,6 +141,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Getimg.ai](https://getimg.ai/) — Magical AI art tools. Generate original images, modify existing ones, expand pictures beyond its original borders, and more.
 - [Glitch Image Generator](https://glitchyimage.com/) — Gives you the ability to create images that have a “glitched” look.
 - [Go Charlie](https://gocharlie.ai/) — Create Images, Blogs, Ads, Website Headlines all with the click of a button.
+- [GPTSVG Studio](https://gptsvg.com/) — Generate editable vector logos, icons and stickers from text or images with AI. Free in-browser SVG conversion included.
 - [GradienMood](https://gradienmood.posandu.me/) — GradienMood - Generate a gradient from a mood
 - [Graphic AI](https://www.stork.ai/blog/whatsapp-ai-image-generator) — WhatsApp AI Image Generator. We use artificial intelligence to generate an image directly in WhatsApp.
 - [heyy.ai](https://www.heyy.ai/) — Automate content creation for your small business
