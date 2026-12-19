@@ -339,6 +339,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Cover Letter Kit](https://coverletterkit.com/) — AI-powered custom cover letters in minutes
 - [Cover-letter generator with AI](https://www.carrilagency.com/cover-letter/) — AI-powered solution to create cover letters based on job requirements.
 - [Cowriter](https://cowriter.org/) — Meet your AI copywriter that can create inspiring creative content.
+- [Craftify](https://craftify.korchasa.dev/) — Free iPhone and iPad app that translates, corrects, explains or summarizes selected text from the Share sheet with your own OpenAI, Claude, Mistral or OpenRouter API key.
 - [CreatePost](https://www.createpost.ai/) — CreatePost.AI is a copywriter tool powered by AI. Generate high-quality, persuasive copy in seconds.
 - [Creatext](https://www.creatext.ai/) — Creatext assists you in researching your prospects and writing hyper-personalized emails & LinkedIn messages in no time.
 - [Creator AI](https://www.creaitor.ai/) — The AI writing tool that will help you take your writing to the next level!
