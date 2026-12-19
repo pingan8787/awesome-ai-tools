@@ -766,6 +766,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [QuickVid](https://www.quickvid.ai/) — Generate youtube shorts 10x faster
 - [Rephrase](https://www.rephrase.ai/) — Rephrase's technology enables hyper-personalized video creation at scale that drive engagement and business efficiencies.
 - [Shortzoo](https://www.shortzoo.com/) — Shortzoo allows subtitling and adding bottom videos to short videos with a few clicks using AI transcription tools. It is a forever free service!
+- [ShowOmni](https://showomni.com/) — Online AI video effects and cinematic camera movement studio featuring preset trajectories (Orbit Shot, Bullet Time, Spiral Rise, and Aerial Camera Movement) for e-commerce product ads and short clips.
 - [Shuffll](https://shuffll.com/) — Shuffll is a cutting-edge video production platform that uses AI technology to streamline the video production process. Our platform allows businesses to easily create high-quality, personalized video content in a fraction of the time it would take using traditional methods. If you are asking: "How can I create video content for my businesses?" - You arrived at the right place
 - [Solidpoint](https://www.solidpoint.ai/) — SolidPoint helps you save time by quickly condensing long videos into concise and informative summaries. With the click of a button, you can extract the key ideas and stay focused on the most important points
 - [Steve AI](https://www.steve.ai/) — Steve.AI is an online Video making software that helps anyone to create Videos and animations in seconds.
