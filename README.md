@@ -628,6 +628,8 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [HiAPI](https://hiapi.ai) — Pay-as-you-go API for image, video, audio and text models (GPT Image, Seedance, Kling, Veo, DeepSeek, Claude, Grok, Qwen) behind one key: OpenAI-compatible Responses and Chat Completions for text, async task APIs for media, published per-model pricing, and automatic refunds on failed tasks.
 
 <a id="category-4"></a>
+- [AI算力站 TokenFind](https://www.tokenfind.cn/) — Directory comparing free quotas and API prices across 330+ AI platforms, with tutorials and direct links to official sites to claim credits.
+
 ## 👔 Business
 
 - [AI Review Reply Assistant](https://www.mara-solutions.com/) — AI review response generator: Reply easier and faster than ever to every customer review with individual answers written by your personal AI assistant. No templates needed.
