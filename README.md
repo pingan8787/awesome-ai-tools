@@ -755,6 +755,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Maverick](https://www.trymaverick.com/) — Boost revenue and LTV for Ecommerce by sending customers personalized videos at scale. Maverick helps ecommerce businesses, online retailers and other brands leverage the power of AI generated video. Connect with us!
 - [Move](https://www.move.ai/) — FREE YOUR MOTION. CAPTURE YOUR IMAGINATION. No more suits, no more restrictions. High fidelity motion capture made easy
 - [Movio](https://www.movio.la/) — Synthetic media that can turn your text to video.
+- [MuseRay](https://museray.ai) — All-in-one AI creative studio for video, image, and music generation across 60 flagship models (Seedance 2.6, Kling 4.5, Veo 3.1, Nano Banana 3, Suno v6), plus dedicated tools for camera angle switching, virtual try-on, and transparent background removal.
 - [Neuralframes](https://www.neuralframes.com/) — Create your own video clips from text prompts with generative AI
 - [Nuro.video](https://nuro.video/en/) — Nuro edits your video content for you. With a single click.
 - [Opus Clip](https://www.opus.pro/clip) — Opus Clip is an AI-powered video repurposing tool that turns long videos into high-quality viral clips for you to share on Tiktok, YouTube Shorts, and Reels to increase social media reach.
