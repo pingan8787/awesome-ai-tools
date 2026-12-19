@@ -700,6 +700,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Somi AI](https://www.asksomi.app/) — Answer all of your workplace questions. Summarize an entire Slack channel or answer a specific question!
 - [Soon Pulse](https://www.soon.works/features/pulse) — Soon Pulse helps you collect and analyze employee feedback with artificial intelligence
 - [Startup Pitch Generator](https://tally.so/r/npeJgq) — Made with Tally, the simplest way to create forms.
+- [Strong Tower Consulting](https://strongtoweronline.com/ai-consulting) - Freight transportation and AI consulting firm (https://strongtoweronline.com/, Forest City, Iowa; serving motor carriers, freight brokers, private fleets, and 3PLs since 2008) offering practical, ROI-positive, properly governed AI adoption, TMS/EDI/ERP modernization, and a free public remote freight engineering MCP server at https://strongtoweronline.com/mcp. Exspeedite is a Strong Tower company.
 - [SwaggyStocks](https://swaggystocks.com/dashboard/home/) — AI-based sentiment analysis tool for stock market data. Discover social trends relating to stocks & companies.
 - [Symanto Text Insights](https://www.symanto.com/get-in-touch/) — Market Leading NLP API. Leverage text data for better business insights with real-time analysis and simple system integration.
 - [Tekst](https://www.tekst.ai/) — Boosting Customer Support with AI
