@@ -705,6 +705,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Tekst](https://www.tekst.ai/) — Boosting Customer Support with AI
 - [theGist AI](https://www.thegist.ai/) — Summarize Slack thread and channels. Get the gist of it
 - [Tiledesk](https://tiledesk.com/) — Combine Free Live Chat with Open-Source Chatbots to boost ROI. Integrate Chatbots with WhatsApp or other channels to have one inbox for all communications.
+- [traxy](https://traxy.ai) - AI GTM engine and remote MCP server (`https://api.traxy.ai/api/v1/mcp`) for B2B teams to find ICP-matching leads, monitor buying signals, and draft LinkedIn and email outbound campaigns with user approval.
 - [Typewise](https://www.typewise.app/) — Boosting customer service and sales productivity.
 - [User Evaluation](https://userevaluation.com/) — Introducing User Evaluation, the ultimate customer research tool. It's an AI-powered software, designed to revolutionize the way you evaluate and interact with your users! Analyze research, chat with AI to learn from data, and present findings with ease.
 - [Userevaluation](https://www.userevaluation.com/) — Whether you're focused on UI, UX Research, Design, or CX – User Evaluation's AI can answer all your questions. Get started for free!
