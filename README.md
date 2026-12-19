@@ -658,6 +658,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [ExactBuyer Search](https://www.exactbuyer.com/) — ExactBuyer Search enables sales, recruiting, and marketing teams to find their perfect customers, ideal hires, partners, or acquisition targets by searching the way they speak.
 - [Excel Formula Bot](https://excelformulabot.com/) — Transform your text instructions into Excel formulas in seconds with the help of AI.
 - [Ferret](https://www.ferret.ai/) — Search engines and social networks are not designed for due diligence. Ferret’s unparalleled AI platform combined with world class information provides you with exclusive relationship intelligence that can help you avoid high-risk individuals and spot promising opportunities.
+- [FirstSales](https://firstsales.io/) — AI cold email platform that finds and verifies B2B leads, drafts one email per prospect for review, and sends from warmed mailboxes.
 - [GoalsGPT](https://www.tability.io/integrations/openai) — Build your strategy and OKRs in Tability and connect it instantly to your favorite AI apps.
 - [Harvey](https://hiverhq.com/harvey-ai-customer-support/) — The AI Sidekick that makes teams more productive
 - [Hubble](https://www.hubble.team/) — Hubble helps to create world class products by gathering high quality contextual feedback. Use Hubble to start collecting in-product UX insights from your own targeted users.
