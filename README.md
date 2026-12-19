@@ -533,6 +533,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Buildt](https://www.buildt.ai/) — Buildt is an AI tool to help developers quickly search and understand large codebases
 - [Channel](https://www.usechannel.com/) — Connect your database, ask a question, get an answer.
 - [Cheat Layer](https://cheatlayer.com/) — No-Code Business Automation. Cheat layer solves impossible business automation problems using a combination of no-code tools and machine learning to function as your personal software engineer.
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) — Open-source (Apache-2.0), self-hosted MCP server acting as a shared context plane (memory, indexed codebase, docs, decisions, and stale-memory detection) for coding agents including Claude Code, Codex, Cursor, and Gemini CLI.
 - [Clippy AI](https://marketplace.visualstudio.com/items) — Extension for Visual Studio Code - OpenAI Codex client
 - [Cmd J – ChatGPT for Chrome](https://install.cmdj.app/) — Use ChatGPT on any tab without the hassle of copy-pasting. It's like Notion AI, but for any product.
 - [Coadfiller AI](https://coadfiller.biz/) — AI code fixer | Coadfiller
