@@ -1848,6 +1848,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Reviewgenerator](https://reviewgenerator.app/) — The fastest review generator in the world!
 - [Reviewz](https://www.reviewz.ai/) — Discover all the top things recommended by AI.
 - [Seenapse](https://seenapse.ai/) — Search and navigate through mental associations from diverse people all over the world. Get hundreds of ideas in minutes, inspired by humans and generated with artificial intelligence.
+- [SellVivid](https://sellvivid.com) — AI product photography, video, and listing toolkit with free browser-based marketplace compliance checkers for Amazon, Etsy, eBay, and more.
 - [Valideo](https://www.valideo.xyz/) — So if you're looking for expert advice on Amazon products, be sure to check out our platform. With our user-friendly interface, Artificiel Interligence. it's the perfect choice for anyone looking to get the most out of their Amazon shopping experience.
 
 <a id="category-25"></a>
