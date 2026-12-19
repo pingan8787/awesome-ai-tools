@@ -1118,6 +1118,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 <a id="category-10"></a>
 ## 📚 Research & Education
 
+- [Alfred Scholar](https://www.alfredscholar.com/) — AI academic research and LaTeX manuscript workspace that searches Semantic Scholar, Crossref, and arXiv, answers questions across uploaded papers with cited sources, and checks every BibTeX reference before insertion.
 - [Andi](https://andisearch.com/) — Instead of just links, Andi gives you answers - like talking with a smart friend.
 - [Bookclub](https://www.bookclub.ai/) — Bookclub.ai | Meet your next book
 - [ChatMind](https://www.chatmind.tech/) — Generating and Modifying Mind Maps through AI Dialogue
