@@ -1051,6 +1051,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Anya by Astria](https://anya.withastria.com/) — Get Ayna - the ultimate personal assistant for busy professionals. Available 24/7 and more affordable than ever. Try it out now and experience the power of advanced AI technology!
 - [Ask Poppy](https://www.poppylist.com/askpoppy) — If Google search & your OB-GYN had a baby, you’d get me! Ask me anything — I always text back!
 - [Ask RBG](https://ask-rbg.ai/) — An AI experiment: Ask Justice Ruth Bader Ginsburg to make a decision about any question your heart desires. The first AI Drop from AI21 Labs.
+- [AskingFate](https://askingfate.com/) — Multilingual AI fortune teller and astrology platform backed by deterministic NASA JPL DE440s ephemeris math across Western, Vedic, Chinese BaZi (true solar time), Thai Suriyayat, and 78-card Rider-Waite tarot.
 - [Askrobi](https://www.askrobi.com/) — Robi is a powerful AI companion that lives in your contact list and can be talked to through WhatsApp, he can help you write an essay or generate original images!
 - [Bahasa](https://www.bahasa.ai/) — Automation that helps your business serves millions of happy customers fastly—powered by AI specially built for Bahasa Indonesia.
 - [BFF](https://www.bffapp.me/) — AI friend that's always there for you in your iMessages
