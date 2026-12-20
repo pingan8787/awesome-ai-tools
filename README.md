@@ -1248,6 +1248,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Podcast.ai](https://podcast.ai/) — The AI-generated podcast.
 - [Podcastle](https://podcastle.ai/) — Podcastle is the simplest way to create professional-quality podcasts. Record, edit, transcribe, and export your content with the power of AI, in an intuitive web-based platform.
 - [Podsqueeze](https://podsqueeze.com/) — Podsqueeze is an AI-powered tool that enables you to effortlessly repurpose your podcast content. With just a single click, it generates shownotes, newsletter, catchy titles, engaging tweets, social media posts and more.
+- [PTALK](https://en.ptalkai.com/) — AI voice hardware OEM/ODM platform and smart devices across nine languages, including interactive AI toys, audio guides, the Wi-Fi PTALKALLRUN AI Photo Frame, and the Yibobo 4G AI Pocket Translator.
 - [Replica](https://replicastudios.com/) — Synthesize AI voice for your creative projects. Create naturally expressive voice performances with a Replica Voice.
 - [Replicastudios](https://www.replicastudios.com/) — Create naturally expressive voice performances with a Replica Voice.
 - [Snipd Podcast Summaries](https://www.snipd.com/ai-podcast-summaries) — Read or listen to key insights from a podcast episode with AI-generated summaries in audio and text form, created by the Snipd app.
