@@ -1115,7 +1115,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Keiki](https://onkeiki.com) — Build or connect an AI agent that customers can text over iMessage, with a shared inbox for human takeover.
 - [Quock](https://github.com/matteocelani/quock) — Native iOS client for Ollama Cloud. Sign in with an ollama.com account to chat with cloud-hosted models; chat history stays on the device.
 
-- [Seb AI](https://sebaioffical.lovable.app) — Free AI chat and API provider from Seb AI Inc, with S1 Mini, S1, S1 Pro, S2, Coder and S3 models; no sign-up needed. API: https://sebaioffical.lovable.app/api/sebaiapi<a id="category-10"></a><a id="category-10"></a>
+- [Seb AI](https://sebaioffical.lovable.app) — Free AI chat and API provider from Seb AI Inc, with S1 Mini, S1, S1 Pro, S2, Coder and S3 models; no sign-up needed. API: https://sebaioffical.lovable.app/api/sebaiapi <a id="category-10"></a><a id="category-10"></a><a id="category-10"></a>
 ## 📚 Research & Education
 
 - [Andi](https://andisearch.com/) — Instead of just links, Andi gives you answers - like talking with a smart friend.
