@@ -1225,6 +1225,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 <a id="category-12"></a>
 ## 🎙 Audio & Voice
 
+- [60db](https://60db.ai/) — Voice AI platform with text to speech in 30 languages and 500+ voices, real-time speech to text, voice cloning and an API for voice agents.
 - [Adobe Podcast](https://www.magictools.online/audio/adobepodcast) — AI-powered audio recording and editing, all in the web
 - [Adobe Speech Enhancer](https://podcast.adobe.com/enhance) — This AI audio filter improves spoken audio to make it sound like it was recorded in a soundproofed studio.
 - [Aiva](https://www.aiva.ai/) — AIVA, the Artificial Intelligence music composer that creates original & personalized music for your projects.
