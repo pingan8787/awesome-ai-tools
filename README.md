@@ -1907,6 +1907,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Finalle.ai](https://finalle.ai/) — Your GPT Powered Wall Street Analyst
 - [FinseaAI](https://finsea.ai/) — Search the Stock Market, Crypto and everything Finance powered by AI
 - [Gorilla AI](https://gorillaterminal.com/ai-landing) — Use bleeding-edge AI to analyze stocks
+- [QuantDinger](https://quantdinger.com/) — Research markets with AI, backtest Python strategies and track paper trades in a self-hosted workspace.
 - [Rupt](https://apps.apple.com/us/app/rupt-stock-analysis-automated/id1583073539) — Rupt is an AI that finds you better stocks. Beat the market with algorithms that do all the analysis for you.
 - [Stocknews AI](https://stocknewsai.com/) — AI picked stock news
 - [Torto.ai](https://torto.ai/welcome/) — torto.ai is an end-to-end solution for stock market investors, guided by an AI personal assistant that helps in the investment workflow.
