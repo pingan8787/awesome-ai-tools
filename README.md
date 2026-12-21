@@ -676,6 +676,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Mutiny](https://www.mutinyhq.com/) — No-code AI platform that helps marketers convert their top of funnel demand into revenue, without engineers.
 - [My Pitch Deck](https://mypitchdeck.com/) — Get a custom pitch deck template for your startup. Tailored to you. Powered by AI. Save time, get inspired, and kickstart your funding journey now!
 - [Namelix](https://namelix.com/) — Generate a short, brandable business name using artificial intelligence.
+- [Nmmms](https://nmmms.com/) — Business name ideas with available domains, each checked with its registry.
 - [Noty.ai](https://noty.ai/) — Meeting transcription software for Google Meet and Zoom meetings
 - [Olvy Feedback Widgets](https://olvy.co/feedback-widget) — A Feedback Widget that goes beyond the classic text input Olvy leverages AI and GPT-3 to give you actionable insights
 - [Omneky](https://www.omneky.com/) — Omnichannel Creative Orchestration
