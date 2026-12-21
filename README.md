@@ -1172,6 +1172,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Acadwrite](https://acadwrite.cn/en) — Evidence-grounded AI research workspace combining verifiable DOI literature search, citation-backed reviews, SCI English manuscript polishing, academic slides, and NSFC grant proposal scoping.
 - [PaperFlow](https://paperflow.one/) — Turn research PDFs with selectable text into a translated reading view, method and limitation summaries, and Markdown notes for source checking.
 - [Frank AI Researcher](https://www.hifrank.ai) — AI-moderated voice interviews with your own customers in 50+ languages: create studies, run them, and read the transcripts.
+- [LearnX](https://learnx.pro) — AI exam prep and quiz generator that turns PDFs, lecture slides, and class notes into exam-style practice quizzes with spaced repetition review (free to start).
 
 <a id="category-11"></a>
 ## 🧑 Avatars & Profile Pics
