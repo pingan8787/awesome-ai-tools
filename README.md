@@ -745,6 +745,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Flawlessai](https://www.flawlessai.com/) — Flawless is pioneering the generative AI revolution in filmmaking. Empowering the world’s greatest storytellers with magical new tools and emerging technologies.
 - [Fliki](https://fliki.ai/) — Create videos from scripts or blog posts using realistic voices in 2 minutes!
 - [Flowjin](https://www.flowjin.com/) — Flowjin turns long audio files into short video clips to share on Youtube and TikTok
+- [FruClip](https://fruclip.com/) — Turns one written sentence into a vertical 9:16 talking-fruit or character episode with a script, a recurring cast, separate AI voices and burned-in word-timed captions; writing the script is free without sign-up, renders are paid and exported without watermarks.
 - [Gling](https://www.gling.ai/) — Gling saves YouTubers time in editing by automatically identifying and cutting out silences and bad takes.
 - [Hify](https://hify.io/) — Create Bulk videos in Google sheet
 - [Hour One](https://hourone.ai/) — Welcome to Hour One, the world's fastest-growing AI video maker. We turn text into video to make learning & development more fun & effective. Try now!
