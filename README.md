@@ -1808,6 +1808,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [StoriesbyAI](https://storiesby.ai/) — Unique tales written, illustrated, and narrated with AI. Click to read Stories by AI, a Substack publication with thousands of readers.
 - [Storya](https://www.storya.app/) — Create and Enhance Your Story with Artificial Intelligence. Discover AI tools for Narration and Smart Translation. Design with our incredible AI Art Generator.
 - [Storywizard](https://www.storywizard.ai/) — Storywizard uses AI to help you generate astonishing stories for children with vivid images and beautiful plots.
+- [TalePie](https://talepie.com/) — Turns one photo of your child into a personalized 12-page illustrated storybook in 6 art styles and 5 languages, delivered as a 300 DPI print-ready PDF, a shareable flipbook and read-aloud narration; free cover preview, then $12.99 one-time with no subscription.
 - [Talestime](https://talestime.io/) — Create your customized bedtime story on TalesTime. The only boundry is your imagination!
 - [We Made a Story](https://www.wemadeastory.com/) — 'We Made a Story' uses AI to create stories for children with stunning illustrations
 - [What on earth?](https://www.whatonearth.xyz/) — Search the internet on WhatOnEarth!
