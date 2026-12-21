@@ -1241,6 +1241,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Endel](https://endel.io/) — Personalized soundscapes to help you focus, relax, and sleep. Backed by neuroscience.
 - [GetSound.ai](https://www.getsound.ai/) — Create infinite and non-repeating ambient & soundscape music in real-time based on your surroundings, weather, location, and time of day help you Improve your wellness and relaxation, focus, or set a tone for any space.
 - [Harmonai](https://www.harmonai.org/) — Open-source generative audio tools to make music production more accessible and fun for everyone
+- [Kalino](https://heykalino.com/) — Ask your computer to move a group of photos, then tell it which ones to leave out while it works. Available on macOS and Linux X11.
 - [Melville](https://usemelville.com/) — Save time and money by letting Melville write everything you need for your podcast episodes.
 - [MetaVoice Studio](https://studio.themetavoice.xyz/) — Studio quality voice overs with AI in one-click. Create multiple characters & enhance your videos with voices optimised for maximum engagement.
 - [Mubert](https://mubert.com/) — Royalty-free music ecosystem for content creators, brands and developers.
