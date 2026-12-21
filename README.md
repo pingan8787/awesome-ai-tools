@@ -1608,6 +1608,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [SheetAI.app](https://sheetai.app/?via=toolify) — Available for Google Sheets. Use AI to transform your text instructions into a Google Sheet formula quickly. Has use cases in generating programmatic SEO content, personalized emails and many more.
 - [AIcontentfy](https://aicontentfy.com/) — Revolutionize your content creation process with our advanced AI with a fraction of your old content budget. High-quality articles generated automatically.
 - [Anypod](https://www.anypod.ai/) — A website made with Typedream.
+- [SupaSEO](https://supaseo.dev) — SEO ranking tracker, Google Maps local visibility, technical site audit, and 12-engine AI citation & GEO tracker with 7-day free trial.
 - [AtOnce](https://atonce.com/) — AtOnce is the best AI writer, AI content generator & CRM. Save 90% of your time with AtOnce's AI. Write blog posts, ads, AI images & emails in minutes.
 - [Bladerunner](https://www.bladerunner.ai/) — Browser extension that highlights GPT-generated text on the page. Great for seeing fake product reviews, comments, articles, etc.
 - [ChatGPT for Search Engines](https://chatonai.org/) — Display ChatGPT response alongside Google, Bing, DuckDuckGo Search results
