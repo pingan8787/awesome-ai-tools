@@ -628,6 +628,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [HiAPI](https://hiapi.ai) — Pay-as-you-go API for image, video, audio and text models (GPT Image, Seedance, Kling, Veo, DeepSeek, Claude, Grok, Qwen) behind one key: OpenAI-compatible Responses and Chat Completions for text, async task APIs for media, published per-model pricing, and automatic refunds on failed tasks.
 
 <a id="category-4"></a>
+- [databrokers1](https://isgudtek.github.io/databrokers1/) — Free AI data valuation calculator: estimates what your company's operational data, code and CAD files are worth to AI labs, plus an honest comparison of 5 data licensing programs (micro1, BizBuyData, Polyshares, SourceX, Pangea) with payout bands, eligibility and privacy handling.
 ## 👔 Business
 
 - [AI Review Reply Assistant](https://www.mara-solutions.com/) — AI review response generator: Reply easier and faster than ever to every customer review with individual answers written by your personal AI assistant. No templates needed.
