@@ -836,6 +836,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [HeroPack](https://www.heropack.me/) — Become a Hero with AI generated avatars inspired by your favorite video games.
 - [InteriorAI](https://interiorai.com/) — Get interior design ideas using Artificial Intelligence and virtually stage interiors for real estate listings with different interior styles.
 - [Khroma](http://khroma.co/) — The AI color tool for designers
+- [LandscapeRedo](https://landscaperedo.com/) — Upload a photo of your yard, patio, or garden to generate realistic landscaping redesigns paired with climate-zone plant recommendations.
 - [Let’s Enhance](https://letsenhance.io/) — Automatic AI editor to increase image resolution without losing quality.
 - [Lexica](https://lexica.art/) — The Stable Diffusion search engine.
 - [Lunacy](https://icons8.com/lunacy) — Free design software that keeps your flow with AI tools and built-in graphics
