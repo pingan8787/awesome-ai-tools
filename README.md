@@ -596,6 +596,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Tabnine](https://www.tabnine.com/) — Tabnine will help you write code faster – all in your favorite IDE.
 - [Testkit](https://testkit.app/) — Create and run end-to-end, integration, and visual regression tests without any code, with Testkit automagically taking care of fixing broken tests
 - [Text2SQL.AI](https://www.text2sql.ai/) — Generate SQL queries with AI in seconds!
+- [Veselo](https://veselo.ai) — Unified OpenAI/Anthropic-compatible AI API gateway and remote Streamable HTTP MCP server (`https://veselo.ai/mcp`, OAuth 2.1 + API key) with 200+ text, image, video, TTS, STT, music, embedding, and rerank models, 83 free tools, and a zero-dependency Node CLI (`veselo-ai`).
 - [Vivid](https://www.vivid.lol/) — Make CSS styling a breeze with Vivid's in-browser visual editor that automatically updates your code.
 - [WhatTheDiff](https://whatthediff.ai/) — Your AI-powered code review assistant. Save costly developer time by automating pull request summaries.
 - [WidgetsAI](https://widgetsai.com/) — WidgetsAI is a no-Code white-label platform that offers monetizable and embeddable AI Widgets. With WidgetsAI, you get access to a diverse range of AI widgets, including blog posts and Twitter tweet generators, as well as customizable chatbots.
