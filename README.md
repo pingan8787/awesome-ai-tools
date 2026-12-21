@@ -1635,6 +1635,8 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Sitewalk](https://sitewalkseo.com/) — Runs technical SEO audits inside ChatGPT, ranks what to fix first and emails owners when a new serious problem appears.
 
 <a id="category-17"></a>
+- [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp) — Free open-source (MIT) GEO/SEO technical audit MCP server (`npx -y supaseo-mcp`) for Claude Code, Codex, and Cursor: checks 16 AI crawlers in `robots.txt`, `/llms.txt`, XML sitemaps, and SSR meta/JSON-LD/HTML structure locally with zero API key, plus optional SupaSEO cloud GEO tools.
+
 ## 🧑‍💼 Job & Career
 
 - [AI Dev Jobs](https://aidevboard.com/) — Curated board of 8,400+ AI/ML engineering jobs from 480+ companies, with a free public REST API and MCP server for agents to search roles by skill, location, and salary.
