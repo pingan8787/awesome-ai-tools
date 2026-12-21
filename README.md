@@ -631,6 +631,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 ## 👔 Business
 
 - [AI Review Reply Assistant](https://www.mara-solutions.com/) — AI review response generator: Reply easier and faster than ever to every customer review with individual answers written by your personal AI assistant. No templates needed.
+- [AIreceptionists.cc](https://aireceptionists.cc/) - Free, independent comparison of 184 AI phone receptionists and answering services by monthly cost at your call volume, HIPAA BAA status, 2am emergency call handling, and CRM/field-service integrations, with an open CC BY 4.0 dataset and missed-call ROI calculator.
 - [AIssistify](https://aissistify.com/) — AI-powered Marketing, Sales and RevOps Assistant that saves up to 90% of the time for everyday tasks. Integrates with HubSpot CRM to superpower marketing and sales automation with AI.
 - [Atomic](https://atomiclife.app/) — Atomic: the open source AI calendar assistant for teams. Streamline scheduling, automate tasks, & self-host. Features: - Semantic search - Automated tagging - Time-blocking - AI-based scheduling. Get organized, save time, & focus on what matters with Atomic
 - [Avanty](https://avanty.app/) — AI-powered data query + Business Intelligence tool that allows everybody to get insights from data quicker and at less cost.
