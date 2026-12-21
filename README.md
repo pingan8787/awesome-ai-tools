@@ -1875,6 +1875,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Decorous: AI Home Makeovers](https://apps.apple.com/us/app/decorous-ai-home-makeovers/id1664988827) — Transform your home with the power of AI. Decorous is the ultimate tool for interior design enthusiasts, giving you the power to create the home of your dreams with just a few taps.
 - [Fabrie AI](https://www.fabrie.com/) — AI powered design tool built on Fabrie's whiteboard. It helps industrial designer, fashion designers and interior designers to quickly generate photorealistic rendering with sketch in seconds. It is currently in beta and welcomes designers to signup and try it.
 - [Getfloorplan](https://getfloorplan.com/) — Download a 2d floor plan to get great 3d renderings with furniture and a virtual tour
+- [Hang a Masterpiece](https://hangamasterpiece.com/your-room) — AI wall-art assistant that reads a photo of your room, maps the free wall space and suggests public-domain paintings, sizes, frames and gallery-wall layouts to scale.
 - [Interior Computer](https://image.computer/interior-design) — Re-imagine your interior with AI
 - [Mobel](https://mobel.app/) — Create customized interior design variations and transform your room with artificial intelligence.
 - [Oda Studio](https://stager.odastudio.ai/) — Pick your style and color to customize your home in seconds with AI
