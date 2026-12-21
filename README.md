@@ -231,6 +231,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Scrapbook](https://scrapbook.gg/) — Find and generate assets for yout website
 - [Scum](https://scum.co/) — Fresh /// SCUM - Miami AI Art Scene
 - [SD Telegram bot](https://t.me/stable_diffusion_bot) — This is an unofficial Stable Diffusion bot.
+- [Seele AI](https://www.seeles.ai/3d-generator) — Turn concept art into a textured 3D character or prop for a game.
 - [Simulai](https://www.simulai.co/) — machine generated art and stock photos
 - [Sinkin](https://sinkin.ai/) — We host custom Stable Diffusion models on state-of-art infra and help model creators get paid.
 - [Sivi AI](https://sivi.ai/) — A generative ai that turns text content into visual designs.
