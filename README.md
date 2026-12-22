@@ -1175,6 +1175,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 
 <a id="category-11"></a>
 ## 🧑 Avatars & Profile Pics
+- [Image to Excel Online OCR](https://imagetoexcel.io/online-ocr) - Browser-based AI Online OCR converting scanned PDFs, invoices, and screenshots into structured Excel (`.xlsx`) and CSV tables.
 
 - [AI Photos](https://aiphotos.ai/) — Get 150+ AI generated photos in 50+ styles for her, him, and couples.
 - [AI Profile Pic - Avatar Maker](https://apps.apple.com/app/id6444115082) — Create stunning avatars completely made by A.I.; The results are guaranteed to blow your mind! Get 100+ avatars of you in different, stunning styles.
