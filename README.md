@@ -704,6 +704,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Symanto Text Insights](https://www.symanto.com/get-in-touch/) — Market Leading NLP API. Leverage text data for better business insights with real-time analysis and simple system integration.
 - [Tekst](https://www.tekst.ai/) — Boosting Customer Support with AI
 - [theGist AI](https://www.thegist.ai/) — Summarize Slack thread and channels. Get the gist of it
+- [Tieronomy](https://lowkeyship.github.io/tieronomy-demo/) — Browser-based pricing and unit-economics lab for AI SaaS: calculates per-plan token costs (input, cached, output), churn, CAC, LTV and a 12-month projection. Runs offline, no signup; free core (MIT), Pro $19 one-time.
 - [Tiledesk](https://tiledesk.com/) — Combine Free Live Chat with Open-Source Chatbots to boost ROI. Integrate Chatbots with WhatsApp or other channels to have one inbox for all communications.
 - [Typewise](https://www.typewise.app/) — Boosting customer service and sales productivity.
 - [User Evaluation](https://userevaluation.com/) — Introducing User Evaluation, the ultimate customer research tool. It's an AI-powered software, designed to revolutionize the way you evaluate and interact with your users! Analyze research, chat with AI to learn from data, and present findings with ease.
