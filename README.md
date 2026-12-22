@@ -507,6 +507,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Humanizer PRO](https://texthumanizer.pro) — Humanizer PRO is an AI text humanizer that transforms AI-generated content into natural, human-sounding text that bypasses AI detectors. Features stealth, academic, and SEO modes. Available as web app and MCP server for ChatGPT, Claude, Cursor.
 - [AnySlide](https://anyslide.app) — AI slide deck generator with two engines: HTML inline-editable web slides and gpt-image-2 full-image rendering with native Chinese, Japanese, and Korean text support. 38 templates, 8 niche presets, 60 free credits at signup.
 - [AssetFeed AI Detector](https://assetfeed.com/ai-content-detector) — Estimates how much of an English text reads as AI-written, with per-segment scores. Free check in the browser.
+- [Stealthified](https://stealthified.com/) — AI text humanizer with built-in independent GPTZero verification on every rewrite, 25 free daily AI detector scans, 13 languages, and REST API/MCP.
 
 <a id="category-3"></a>
 ## 💻 Dev
