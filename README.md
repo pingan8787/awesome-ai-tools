@@ -1294,6 +1294,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Ipso AI](https://ipso.ai/) — AI-powered calendar management
 - [Jamie](https://www.meetjamie.ai/) — jamie is an AI assistant that creates summaries of meetings in business-writing quality within seconds. Try now and convince yourself of the magic experience.
 - [Levity](https://levity.ai/) — Train your own AI on documents, images, or text data to perform daily, repetitive tasks so your team can reach the next level of productivity. No code required.
+- [Lodol](https://www.lodol.com/) — Workflow automation for teams: mention @Lodol in Slack, Teams or Discord, or ask Claude or ChatGPT, and it builds a workflow for the job and runs it on a schedule or when something happens in another app.
 - [Mem](https://get.mem.ai/) — Let AI organize your team’s work—from meeting notes, projects, to knowledge bases. All instantly searchable and readily discoverable.
 - [Neural Formula](https://www.neuralformula.com/) — Spreadsheet formula AI generator for Excel and Google Sheets. Generate excel sheet formulas in seconds with the help of AI.
 - [Relayed](https://relayed.ai/) — Relayed helps teams conquer remote work, busy schedules and meeting fatigue.
