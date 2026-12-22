@@ -1658,6 +1658,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [MajorGen](https://www.majorgen.com/) — MajorGen helps you create professional resumes and cover letters in just seconds with the power of AI.
 - [Moly](https://moly.ai/) — The AI Assistant for Recruiters
 - [NetworkAI](https://www.wonsulting.com/networkai) — NetworkAI shows you who to connect with and what to say. Grow your LinkedIn network with speed, quality, and ease. ????
+- [OpeningsFirst](https://openingsfirst.com/) — Job search agent for ChatGPT and Claude: new jobs straight from 150,000+ company career pages in the US and India, the day they are posted, with no job-board or agency reposts. Search by role, level, city and pay, and check which employers sponsor visas. Job lists are free to browse; apply links need a membership.
 - [Paralegal AI](https://www.legalquestions.help/) — AI Powered Legal Research and Summaries.
 - [Proposal Genie](https://chrome.google.com/webstore/detail/proposal-genie/fogoljmljcflnonheindbcbgdkijiahn) — An AI-based Tool that helps freelancers to generate a proposal for a job in Upwork using minimal inputs form user.
 - [Recommendme](https://www.recommendme.to/) — AI powered recommendation, reference and cover letter writer.
