@@ -558,6 +558,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [ExplainDev](https://explain.dev/) — ExplainDev helps you to be more confident and independent with others' code. Get code explanations and direct answers to your questions via Chrome and VS Code extensions powered by AI.
 - [Fig AI](https://fig.io/user-manual/ai/) — A seamless add-on to your existing terminal, Fig integrates with the most popular terminals, shells & IDEs.
 - [Figstack](https://www.figstack.com/) — Reading and writing code is hard! Figstack helps you interpret the details so you can focus on building what matters
+- [Firecrawl](https://firecrawl.dev) - Search, Scrape, Parse, Crawl, Map, Interact, Agent, and Monitor for AI agents turning web pages into clean Markdown or structured data, plus SEO, company, and market data providers in [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/marketing) through one API, MCP, or CLI.
 - [Ghostwriter](https://replit.com/site/ghostwriter) — An AI pair programmer that helps you write better code, faster.
 - [git18n](https://git18n.com/) — Supercharge App Development with AI-Powered Copywriting and Translation
 - [Godly](https://godly.ai/) — Godly makes it easy to add your own data to GPT3 for personalized completions.
