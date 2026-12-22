@@ -432,6 +432,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Postaga](https://postaga.com/) — Generate more leads, build relationships, and get backlinks with an effective, easy, cold email and sales outreach platform.
 - [PromptExtend](https://www.promptextend.com/) — Create multiple enhanced art prompts from a seed prompt. Also generates random prompt.
 - [ProWritingAid](https://prowritingaid.com/) — Write and learn with us
+- [Quarry](https://thestoryshack.com/writer/ai-assisted-writing/) — Compare a draft with linked character and location notes using a connected AI assistant.
 - [Quizgecko](https://quizgecko.com/) — Generate quiz questions using AI
 - [Redacta.me](https://www.redacta.me/) — redacta.me te permite crear texto con inteligencia artificial de manera, rápida y sencilla. Pruébala gratis
 - [Regie](https://www.regie.ai/) — Regie helps sales, marketing, and success teams write engaging content faster using AI
