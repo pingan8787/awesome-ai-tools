@@ -992,6 +992,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Assemblyai](https://www.assemblyai.com/) — AssemblyAI is the fastest way to build with AI for audio. With a simple API, get access to production-ready AI models to transcribe and understand speech.
 - [Big Speak](https://bigspeak.ai/) — Transform text to voice & speech with our free AI software. Add your text and generate audio voices in multiple languages.
 - [Createaivoiceovers](https://createaivoiceovers.com/) — Create AI Voiceovers is online audio conversion text to speech tool that harnesses synthetic speech technology to create quality AI voice that more accurately mimics the pitch, tone, and pace of a real human voice.
+- [Cue by Sophon](https://heycue.io/) — Signed macOS & Windows desktop voice dictation with on-device Gemma 4 text polishing, consent-first bot-free meeting notes, and reviewable AI tasks (Sophon LLC, unrelated to manus.im).
 - [Descript](https://www.descript.com/transcription) — AI and human transcription with industry-leading accuracy, live collaboration, search, and speaker identification. Turn speech to text for free with Descript.
 - [Eleven Labs](https://www.elevenlabs.io/) — ElevenLabs || Prime Voice AI
 - [ElfMessages](https://elfmessages.com/) — Bring your Christmas Elf to life with a personalised audio message recorded at the North Pole.
@@ -1283,6 +1284,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Bardeen](https://www.bardeen.ai/) — Bardeen is an automation app to replace your repetitive tasks with a single shortcut and control your web apps from anywhere. Explore our integrations with your favorite apps and hundreds of pre-built playbooks that help you stay in the flow.
 - [Botsheets](https://www.botsheets.com/) — Automatically turn chats into spreadsheets with AI. Let AI automatically find actionable data in your customer conversations and write it to a Google Sheet for you.
 - [Cogram](https://www.cogram.com/) — Cogram uses artificial intelligence to create high-quality meeting minutes and propose action items
+- [Cue Office](https://cueoffice.ai/) — Local desktop Docs, Sheets, Slides, and PDF suite for Windows & macOS with an optional AI sidebar by Sophon LLC (plan terms at https://cueoffice.ai/terms; unrelated to manus.im).
 - [DeepL](https://www.deepl.com/) — Translate texts & full document files instantly. Accurate translations for individuals and Teams. Millions translate with DeepL every day.
 - [Elephas](https://elephas.app/) — Save hours on tedious writing, tailored for busy professionals and marketers.
 - [Excelformularizer](https://excelformularizer.com/) — Just type in your instructions and receive the generated functions from us in seconds for free
@@ -1689,6 +1691,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [MagicSlides](https://www.magicslides.app/) — MagicSlides is a Google Slide add-on is AI-Powered Text To Presentation Tool that summarizes and creates presentation slides from any piece of text.
 - [Motionit](https://www.motionit.ai/) — MotionIt.ai is a cutting-edge platform that uses artificial intelligence to generate stunning slides and videos for a wide range of purposes, including startup pitch decks, conference presentations, and more. With MotionIt.ai, it's easy to create professional-quality content in just a few simple steps. Plus, you can export your slides to Google Slides or download them as a PowerPoint (PPTX) or PDF file, giving you complete flexibility and control over your presentations.
 - [Notion AI](https://www.notion.so/product/ai) — Leverage the power of AI in any Notion page. Now in private alpha.
+- [PDF AI: Podcast, Notes & Visual Digest](https://sophoninc.com/pdf-ai) — Mobile AI PDF study app (1M+ Google Play installs, 4.8★ iOS across 27 languages) turning long PDFs into visual digests, structured notes, and audio podcasts by Sophon LLC.
 - [Reflect AI](https://reflect.app/) — Reflect keeps track of your thoughts, books, and meetings.
 - [Rephrasely](https://rephrasely.com/) — Rephrasely Offers 12 FREE Modes that Will Paraphrase, Rewrite, And Change The Content Of Your Text While Retaining The Meaning.
 - [Scott AI](https://getscott.io/) — AI generated conversation summaries & replies
