@@ -788,6 +788,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Vidboard AI](https://vidboard.ai/) — Create AI presenter-led videos on the fly
 - [Videomakerai](https://www.videomakerai.com/) — Stylize your videos using the power of AI, with different available styles to choose from!
 - [Vidyo](https://vidyo.ai/) — Our AI platform helps you convert long form podcasts and videos automatically into shorter shareable clips for TikTok, Reels and Shorts. No CC Required.
+- [Vireeli](https://vireeli.com/) — Turns a talking-head video into a vertical short with word-by-word captions, pauses cut and zooms added. Paid, with a separate free caption tool.
 - [Waymark](https://waymark.com/) — Create compelling sample commercials that you can walk into any and every prospect meeting with spec creative.
 - [Wisecut](https://www.wisecut.video/) — Wisecut is an automatic video editor based on voice recognition
 - [WowTo](https://wowto.ai/) — Build a professional video help center for your company, product, or service with just a few clicks.
