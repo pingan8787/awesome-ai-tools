@@ -1274,6 +1274,8 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [AnveVoice](https://anvevoice.app) — Voice AI agent for websites with agentic DOM actions, MCP support, 50+ languages, <700ms latency. Free tier available.
 
 <a id="category-13"></a>
+- [VocalSpark](https://vocalspark.app/?utm_source=github&utm_medium=awesome&utm_campaign=awesome_ai_tools) — Browser-local AI vocal coach & singing toolkit with free 30s vocal range test, ±1¢ YIN pitch detector, and 3D guided vocal warm-ups in 6 languages.
+
 ## 🤝 Team & Work
 
 - [AI Lawyer](https://ailawyer.pro/) — Say goodbye to expensive consultations, long waits for appointments, and confusing legal texts. With the AI-lawyer platform, you can get expert legal advice and document creation/summarizing/comparison tools anytime, anywhere. Our user-friendly interface speaks plain language, so you don't have to be a legal expert to understand your rights and obligations.
