@@ -591,6 +591,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Spellbox](https://spellbox.app/) — Create the code you need from simple prompts. Solve your toughest programming problems with AI in seconds!
 - [SQLgenius](https://sqlgenius.app/) — Turn English into SQL queries using AI
 - [Stenography](https://stenography.dev/) — Finally. Automatic Documentation.
+- [Superagent](https://github.com/pungme/superagent-desktop) — Free, MIT-licensed desktop app (macOS; Windows in beta) that runs Claude Code, Codex and Antigravity agents in parallel, each on its own git worktree, with one Conductor chat that splits a job across them and a built-in browser the agents drive. iOS Simulator pane on macOS; iPhone/iPad companion app over an end-to-end encrypted relay.
 - [SuperAI](https://rapidapi.com/guyskk/api/superai1) — SuperAI GPT-3 chat API, help you implement a chatGPT-like conversation app.
 - [Sutro](https://withsutro.com/) — Build and ship your own app in 5 minutes. Sutro enables entrepreneurs to focus on product ideas, and not on the tech.
 - [Tabnine](https://www.tabnine.com/) — Tabnine will help you write code faster – all in your favorite IDE.
