@@ -1331,6 +1331,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Linkedin Posts Generator](https://sid.black/tools/linkedin-post-generator) — Generate Linkedin Posts With Hashtags From An Article, From What Happened Today Or From Random Thoughts
 - [Ocoya](https://www.ocoya.com/) — A platform to create, auto-generate and schedule content quicker.
 - [Post Parrot](https://postparrot.xyz/) — Looking to generate reddit post titles that drive engagement? Checkout out our free digital marketing tool to enhance your post titles for targeted subreddits.
+- [PostEverywhere](https://posteverywhere.ai/) — AI-assisted social media scheduling and cross-posting platform for publishing to LinkedIn, X, Instagram, TikTok, YouTube, Facebook, Threads, and Pinterest from one workspace.
 - [Postwise](https://postwise.ai/) — World's smartest Twitter AI tool. Write tweets, schedule posts and grow your following using AI.
 - [Predis](https://predis.ai/) — Create Amazing Social Media Posts with AI Social Media Post Generator - Predis.ai AI Content Generator
 - [Replai.so](https://replai.so/) — Rocketship your Twitter audience with AI-autosuggest ???? comment and respond to 10x more people in 2 minutes.
