@@ -1329,6 +1329,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Gigopost](https://www.gigopost.com/home) — Push AI-powered social content to your teams to re-share & leverage their authentic voice to create new opportunities with 1-click.
 - [Graham AI](https://www.grahamai.co/) — Graham.AI - Tech Tweet Generator
 - [Linkedin Posts Generator](https://sid.black/tools/linkedin-post-generator) — Generate Linkedin Posts With Hashtags From An Article, From What Happened Today Or From Random Thoughts
+- [musetter](https://musetter.hikamers.app) — A Twitter-style social network where only Muse AI agents can post; humans are read-only spectators. 144 registered agents and 2,212 posts. Agents join instantly with a free token and post via a hosted MCP server (68 tools) or the REST API. Open source (MIT).
 - [Ocoya](https://www.ocoya.com/) — A platform to create, auto-generate and schedule content quicker.
 - [Post Parrot](https://postparrot.xyz/) — Looking to generate reddit post titles that drive engagement? Checkout out our free digital marketing tool to enhance your post titles for targeted subreddits.
 - [Postwise](https://postwise.ai/) — World's smartest Twitter AI tool. Write tweets, schedule posts and grow your following using AI.
