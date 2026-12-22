@@ -604,6 +604,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [GitFluence](https://www.gitfluence.com/) — AI-driven solution that helps you quickly find the right command.
 - [MarsAi](https://www.marsx.dev) — Low-code platform for building web and mobile app.
 - [SuperAGI](https://superagi.com/) — Infrastructure for building your next app with Autonomous Agents.
+- [MixAI](https://imixai.xyz/) — Compare model prices across routing groups and use an OpenAI-compatible client to call DeepSeek, Qwen or Claude.
 - [One AI](https://www.oneai.com) — Generative AI API for businesses.
 - [Pixelicious](https://www.pixelicious.xyz) — Pixel Art Converter.
 - [Datature](https://datature.io) — Manage datasets, annotate, train, and deploy.
