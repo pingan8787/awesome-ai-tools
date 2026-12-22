@@ -1680,6 +1680,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 
 - [AI Paraphrasing Tool](https://contentbot.ai/paraphrasing-tool) — Use the world's most advanced artificial intelligence to paraphrase content on the fly. From full articles to product descriptions, our paraphrasing tool will rewrite any content you like with AI!
 - [chatGPT save history to Notion](https://chrome.google.com/webstore/detail/chatgpt-save-history-to-n/ddjioimofpjakfcpimdlbicbljlmfbac) — A chrome extension that saves chatGPT conversation to notion by converting html to markdown and then markdown to notion blocks.
+- [Conspecto](https://conspecto.org/) — AI-assisted study notes, written-reasoning grading, interactive whiteboard tutor (Arny), and FSRS-6 spaced repetition from your own PDFs, YouTube lectures, and EPUBs.
 - [MindMap AI](https://mindmapai.app/text-summarizer) — Convert PDFs, videos, text into structured mind maps with AI Copilot
 - [DetangleAI](https://detangle.ai/) — Summarize any video, audio or text using AI
 - [Gimme Summary AI](https://gimmesummary.ai/) — Free chrome extension to summarize articles on the web using ChatGPT AI
