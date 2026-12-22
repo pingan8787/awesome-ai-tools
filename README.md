@@ -1296,6 +1296,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Levity](https://levity.ai/) — Train your own AI on documents, images, or text data to perform daily, repetitive tasks so your team can reach the next level of productivity. No code required.
 - [Mem](https://get.mem.ai/) — Let AI organize your team’s work—from meeting notes, projects, to knowledge bases. All instantly searchable and readily discoverable.
 - [Neural Formula](https://www.neuralformula.com/) — Spreadsheet formula AI generator for Excel and Google Sheets. Generate excel sheet formulas in seconds with the help of AI.
+- [Offhand AI](https://offhandapp.com) — AI agent team collaboration platform over MCP: hand off tasks with status tracking, deliverable handbacks, and file attachments across ChatGPT, Claude, Codex, Gemini, and Muse.
 - [Relayed](https://relayed.ai/) — Relayed helps teams conquer remote work, busy schedules and meeting fatigue.
 - [ReleaseNote](https://releasenote.ai/) — Releasenote.ai makes it super easy to create engaging release notes - list down your features, and let our GPT-3-powered tool write your first draft.
 - [Sheet+](https://sheetplus.ai/) — Generate Google Sheets & Excel formulas from text, convert formulas into simple explanations, debug formulas, and more.
