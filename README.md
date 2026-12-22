@@ -626,6 +626,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [DidItReset](https://diditreset.com) — Free web tracker of verified global Codex usage-limit resets and banked resets, with a 24/48-hour forecast and a personal weekly-reset countdown. No sign-up.
 - [Sandscale](https://sandscale.dev/) — Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.
 - [HiAPI](https://hiapi.ai) — Pay-as-you-go API for image, video, audio and text models (GPT Image, Seedance, Kling, Veo, DeepSeek, Claude, Grok, Qwen) behind one key: OpenAI-compatible Responses and Chat Completions for text, async task APIs for media, published per-model pricing, and automatic refunds on failed tasks.
+- [JevModel](https://jevmodel.org/) — Independent multi-model System One decision API (`POST /v1/systemone`), Playground, CSV/JSONL batch runner, and Remote MCP (`https://jevmodel.org/mcp`) for typed routing, scoring, moderation, and UI box checks across 11 live decision models with `$0` output tokens. Free 100k sign-in tokens; permanent packs from `$3.90`.
 
 <a id="category-4"></a>
 ## 👔 Business
