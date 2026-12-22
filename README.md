@@ -1118,6 +1118,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 <a id="category-10"></a>
 ## 📚 Research & Education
 
+- [AI K-Stock Data (aikstockdata)](https://aikstockdata.com/en) — Free Korean listed-company dataset (KOSPI, KOSDAQ, KONEX — 2,773 stocks) with FSC settled closing prices, DART regulatory filings, public JSON/CSV files, and a 12-tool remote MCP server with no API key required. Non-commercial use with attribution; commercial redistribution is not permitted.
 - [Andi](https://andisearch.com/) — Instead of just links, Andi gives you answers - like talking with a smart friend.
 - [Bookclub](https://www.bookclub.ai/) — Bookclub.ai | Meet your next book
 - [ChatMind](https://www.chatmind.tech/) — Generating and Modifying Mind Maps through AI Dialogue
