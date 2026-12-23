@@ -753,6 +753,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Magic Thumbnails](https://magicthumbnails.com/) — Generate YouTube Thumbnails with AI! Pick your preferred style, or train your own model to match your style
 - [Make a Video](https://makeavideo.studio/) — A state-of-the-art AI system generates high-quality videos from text prompts
 - [Maverick](https://www.trymaverick.com/) — Boost revenue and LTV for Ecommerce by sending customers personalized videos at scale. Maverick helps ecommerce businesses, online retailers and other brands leverage the power of AI generated video. Connect with us!
+- [ModelVid](https://modelvid.com/) — Generate video and images in a paid studio or use a paid video API with per-clip pricing. Video-to-Prompt has a free quota.
 - [Move](https://www.move.ai/) — FREE YOUR MOTION. CAPTURE YOUR IMAGINATION. No more suits, no more restrictions. High fidelity motion capture made easy
 - [Movio](https://www.movio.la/) — Synthetic media that can turn your text to video.
 - [Neuralframes](https://www.neuralframes.com/) — Create your own video clips from text prompts with generative AI
