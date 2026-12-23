@@ -1272,6 +1272,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Soul Machines](https://www.soulmachines.com/) — Embark on a mesmerizing journey where Soul Machines merges AI, metaverse, and digital celebrities. Witness the extraordinary infusion of GPT
 - [voicetoinstrument.com](https://voicetoinstrument.com) — Convert voice to instrumental tracks using AI
 - [AnveVoice](https://anvevoice.app) — Voice AI agent for websites with agentic DOM actions, MCP support, 50+ languages, <700ms latency. Free tier available.
+- [RemoveSilenceFromAudio](https://removesilencefromaudio.com/) — Browser-local Web Audio toolkit that trims dead air with manual waveform overrides, extracts MP3/WAV audio from MP4/MOV/WebM videos, normalizes to -16/-14 LUFS, and exports Premiere/DaVinci EDL timelines.
 
 <a id="category-13"></a>
 ## 🤝 Team & Work
