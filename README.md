@@ -1915,6 +1915,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [AutoCat](https://autocatsol.com/) — Free Solana AI analytics desk with a whale cluster bubble map, bundle and wallet X-Ray, sniper and dev-exit tracking, and a strategy backtester. No wallet connect or sign-up.
 - [AlphaSift](https://github.com/ZhuLinsen/alphasift) — Open-source (Apache-2.0) multi-market AI quantitative stock screening CLI, zero-dependency Web UI workbench, STDIO MCP server (14 tools & 4 resources), and public T+1/T+5/T+10 purged walk-forward empirical radar across 7 equity markets.
 - [Ask DeedArc](https://deedarc.com/) — Free public AI chatbot for questions about UK limited-company bridging finance, fees, refinancing, and how to start an application.
+- [Mooncatcher Wire](https://www.mooncatcherwire.com/) — Free live crypto news wire ranked by market impact, with search, topic pages, daily AI digest, trading Signals, and a keyless MCP server.
 
 <a id="category-29"></a>
 ## 👜 Fashion & Style
