@@ -626,6 +626,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [DidItReset](https://diditreset.com) — Free web tracker of verified global Codex usage-limit resets and banked resets, with a 24/48-hour forecast and a personal weekly-reset countdown. No sign-up.
 - [Sandscale](https://sandscale.dev/) — Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.
 - [HiAPI](https://hiapi.ai) — Pay-as-you-go API for image, video, audio and text models (GPT Image, Seedance, Kling, Veo, DeepSeek, Claude, Grok, Qwen) behind one key: OpenAI-compatible Responses and Chat Completions for text, async task APIs for media, published per-model pricing, and automatic refunds on failed tasks.
+- [CraftCamp Apify MCP Servers](https://craftcamp1.github.io/apify-mcp-servers/) — Hosted remote Streamable HTTP MCP servers on Apify for ATS career jobs, B2B domain & DNS enrichment, Shopify store intelligence, technical SEO & llms.txt audits, and iOS/Android app store data.
 
 <a id="category-4"></a>
 ## 👔 Business
