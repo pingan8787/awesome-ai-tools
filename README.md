@@ -834,6 +834,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Fronty](https://fronty.com/) — Get the HTML CSS code of your project in no time! AI-Powered tool to create a website in few minutes.
 - [GetResponse](https://www.getresponse.com/features/website-builder) — With GetResponse's simple free website builder, you can design a professional website without any previous experience using free website builder templates.
 - [HeroPack](https://www.heropack.me/) — Become a Hero with AI generated avatars inspired by your favorite video games.
+- [InstantSite](https://tryinstantsite.com/) — AI-assisted website builder for US small businesses. Free preview, no card. Publishing costs $19 a month or $97 a year.
 - [InteriorAI](https://interiorai.com/) — Get interior design ideas using Artificial Intelligence and virtually stage interiors for real estate listings with different interior styles.
 - [Khroma](http://khroma.co/) — The AI color tool for designers
 - [Let’s Enhance](https://letsenhance.io/) — Automatic AI editor to increase image resolution without losing quality.
