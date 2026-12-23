@@ -515,6 +515,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [AI Code Reviewer](https://code-reviewer.vercel.app/) — Automatic code review by AI
 - [AI Data Sidekick](https://www.airops.com/) — AirOps gets your whole team building reports, docs and internal tools with live data. Remarkably fast, incredibly fun.
 - [AI Data Sidekick](https://airops.com/sidekick) — Write SQL, Python and more for free via the web or Firefox/Chrome Extension.
+- [AI Fusion One](https://theaiworldnetwork.com) — Pay-per-call data, verification and public-data API and remote MCP server for AI agents.
 - [aiforcode.io](https://aiforcode.io/) — Directory of AI coding tools with detailed feature comparisons and performance scores.
 - [AI Query](https://www.aiquery.co/) — AI Query helps you generate complex SQL queries in seconds. Use simple English prompts to generate SQL queries. AI Query uses state of the art GPT-3 AI model to give you the best results.
 - [AI Query](https://aiquery.co/) — With AI Query anyone can create efficient SQL queries, without even knowing a thing about it.
@@ -522,6 +523,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [AI2sql](https://www.ai2sql.io/) — Write SQL in seconds
 - [Aigur Client](https://client.aigur.dev/) — A free and opensource client to compose and invoke fully typed generative AI pipelines.
 - [Airtest](https://www.airtest.dev/) — Generate unit tests and refactor code using AI for C#, C++, Dart, Go, Java, JavaScript, Kotlin, PHP, Python, R Lang, Ruby, Rust, Swift, and TypeScript code.
+- [All AI Data API](https://allai-api.allaihq.workers.dev/) — REST API and remote MCP server for PDF and Word documents, invoices, filled templates and calculators.
 - [Ask Command](https://askcommand.com/) — A tiny app to remind you about those commands you always forget. Powered by AI.
 - [AskAI](https://no-code-ai-model-builder.com/ask-ai) — Build your own AI Q&A, with any content in minutes, with no-code, then share it anywhere on the web, embed it or access via API. Uses OpenAIs embeddings.
 - [BatchGPT](https://batchgpt.com/) — Use GPT to run tasks in your dataset
@@ -632,6 +634,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 
 - [AI Review Reply Assistant](https://www.mara-solutions.com/) — AI review response generator: Reply easier and faster than ever to every customer review with individual answers written by your personal AI assistant. No templates needed.
 - [AIssistify](https://aissistify.com/) — AI-powered Marketing, Sales and RevOps Assistant that saves up to 90% of the time for everyday tasks. Integrates with HubSpot CRM to superpower marketing and sales automation with AI.
+- [ALL AI FORMS](https://allaiforms.com) — Blank state and federal forms, contract templates, letters and workflow guides sold as instant PDF downloads.
 - [Atomic](https://atomiclife.app/) — Atomic: the open source AI calendar assistant for teams. Streamline scheduling, automate tasks, & self-host. Features: - Semantic search - Automated tagging - Time-blocking - AI-based scheduling. Get organized, save time, & focus on what matters with Atomic
 - [Avanty](https://avanty.app/) — AI-powered data query + Business Intelligence tool that allows everybody to get insights from data quicker and at less cost.
 - [Bardeen AI](https://bardeen.ai/) — Breakthrough AI to automate manual workflows, save you time, and empower your creativity.
@@ -659,6 +662,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Excel Formula Bot](https://excelformulabot.com/) — Transform your text instructions into Excel formulas in seconds with the help of AI.
 - [Ferret](https://www.ferret.ai/) — Search engines and social networks are not designed for due diligence. Ferret’s unparalleled AI platform combined with world class information provides you with exclusive relationship intelligence that can help you avoid high-risk individuals and spot promising opportunities.
 - [GoalsGPT](https://www.tability.io/integrations/openai) — Build your strategy and OKRs in Tability and connect it instantly to your favorite AI apps.
+- [Grok Cards](https://allaiforms.com/grok-cards/) — Ready-to-paste AI task cards for small-business jobs, from $0.99.
 - [Harvey](https://hiverhq.com/harvey-ai-customer-support/) — The AI Sidekick that makes teams more productive
 - [Hubble](https://www.hubble.team/) — Hubble helps to create world class products by gathering high quality contextual feedback. Use Hubble to start collecting in-product UX insights from your own targeted users.
 - [Jackrabbit Ops](https://www.jackrabbitops.com/) — Our A.I. will automatically generate full process documentation for you in 24 hours
