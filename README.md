@@ -1881,6 +1881,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [PropertyPen](https://try.magictools.ai/) — Create professional real estate listings in no time with our advanced AI technology.
 - [REimagine Home](https://www.reimaginehome.ai/) — Generative AI to redesign any space in seconds.
 - [Room Meadow](https://roommeadow.com/ai-room-redesign) — AI room redesign previews from a photo, plus a separate floor planner for placing furniture to scale.
+- [AI Room Visualizer](https://airoomvisualizer.com/) — Preview room paint colors instantly in the browser or generate 2K AI redesigns from a photo, paired with a 500-color Sherwin-Williams/Benjamin Moore/Behr LRV lookup and paint gallon calculator.
 
 <a id="category-27"></a>
 ## ✏️ Drawing & Cartoons
