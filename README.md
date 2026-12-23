@@ -291,6 +291,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Prompt to Asset](https://github.com/MohamedAbdallah-14/prompt-to-asset) — MCP server that generates production-ready visual assets (app icons, favicons, OG images, logos, wordmarks) by routing requests across 30+ image generation models. Zero API key required for first run.
 - [Punch Needle Generator](https://www.punchneedle.co.il/en) — AI-powered punch needle embroidery pattern generator with color-coded yarn maps. Generates patterns from text prompts or image uploads, exports PDF/PNG/SVG.
 - [Veida AI](https://veida.ai/) — Unlimited free AI image generator. Sign in with Google to make pictures and edit your own photos on Veida AI Image v1 with no limit and no card.
+- [Raphael AI](https://raphael.app/) — Browser-based AI image and video generator supporting 32 languages with background removal, outpainting (uncrop), and image-to-image editing; free standard generation without sign-up.
 
 <a id="category-2"></a>
 ## ✍️ Writing
@@ -349,6 +350,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [EffortlessEmail](https://www.effortless-email.com/) — Turn your bullet points into a fully-formulated email - in any language.
 - [Eilla AI](https://eilla.ai/) — AI-powered assistant that generates SEO-friendly content for blogs, Facebook/Google ads, emails and realistic images or art.
 - [EmailMagic AI](https://www.emailmagic.ai/) — AI email assistant that helps you write emails 10x faster.
+- [EndSchool](https://endschool.today) — AI text humanizer with real-time Pangram detection scoring, showing actual detection percentages before and after rewriting.
 - [EssayBar](https://www.essay.bar/) — Revolutionize your essay writing process with our AI-powered essay generator. Get the help you need to write essays quickly and easily with artificial intelligence technology.
 - [Essaybot](https://www.essaybot.com/) — Finish Your Essay Today! EssayBot Suggests Best Contents and Helps You Write. No Plagiarism!
 - [EvelynAI](https://t.me/EvelynxAI) — Built to bring the power of GPT-3 to Telegram. @EvelynAI_bot will help you create tweets, posts, blogs, and more using text prompts while engaging with the members. To use it in your community, DM @ninja_writer21 ????
@@ -709,6 +711,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Userpersona](https://userpersona.dev/) — Create detailed user personas quickly and easily with UserPersona.dev! Our platform uses a short description of your product or service to generate ideal customer profiles that will help you target the right audiences, drive conversions, and get better results from your marketing efforts.
 - [Usetwain](https://www.usetwain.com/) — World-class selling skills at your fingertips. Use Twain for free to see what your sales pitch is missing.
 - [Validly](https://www.validly.app/) — Product teams use Validly to gain deep insights from continuous user interviews 10x faster. The tool automates recruitment and scheduling, generates discussion guides, facilitates video interviews, and uses AI to extract insights from call transcripts. With Validly, product teams can quickly uncover user needs, and build products that delight their customers.
+- [Variafy](https://www.variafy.com/) — Ask ChatGPT or Claude which Meta, Google and Amazon ads bring paying customers, using payments from your CRM.
 - [Xembly](https://www.xembly.com/) — An automated chief of staff to handle the tasks that slow you down. Work through the mundane. Focus on the meaning.
 - [Twig](https://www.twig.so/) — Twig is an AI assistant that resolves customer issues instantly, supporting both users and support agents 24/7.
 - [Overloop CLI](https://github.com/sortlist/overloop-cli) — AI-powered outbound engine. Source 450M+ contacts, launch email + LinkedIn campaigns, manage conversations. JSON output, agent-native. `npm i -g overloop-cli`
@@ -838,6 +841,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Lunacy](https://icons8.com/lunacy) — Free design software that keeps your flow with AI tools and built-in graphics
 - [Magic AI Avatars](https://magicaiavatars.com/) — Get 200+ custom avatars made by artificial intelligence.
 - [Maket](https://www.maket.ai/) — Quickly generate thousands of architectural plans instantly.
+- [Mint Modeler](https://mint.gg/) — Generate and revise static 3D models from text prompts or reference images and download GLB files, with a developer API, remote MCP server, and free CC0 3D library.
 - [Mirageml](https://www.mirageml.com/) — Generate 3D Design, Fast. Simply use text to describe what you want and Mirage's AI powered platform generates 3D meshes and textures.
 - [My AI Painting](https://myaipainting.com/) — Write what you want, choose a style, and we'll turn it into a painting & deliver it to you.
 - [NeuralStudio](https://neural.cam/studio/) — All in one Photo & Art Studio, powered by the latest AI technologies, that empowers creators to reach their creative goals easily.
@@ -968,6 +972,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Tokkingheads](https://www.tokkingheads.com/) — Animate your photos in seconds with TokkingHeads. Try it now!
 - [Unfake](https://unfakepng.com/) — Don’t you hate it when you find that perfect, supposedly background-less PNG, download it but when you go to use it, the dreaded checkerboard appears? Our AI tool can turn those annoying fake.png into true, unfake.png.
 - [Unpromptedgame](https://www.unpromptedgame.com/) — Guess the words used to create A.I. images.
+- [Upsampler](https://www.upsampler.app/) — Free browser-local AI image and MP4 video upscaler powered by WebGPU and WebCodecs. Runs 2x 4K super-resolution directly on your GPU with 9 Anime4K CNN models—zero uploads, no signup, and no watermarks.
 - [VanceAI Image Upscaler](https://vanceai.com/image-enlarger/) — VanceAI Image Upscaler helps upscale images to 800% and make 4K images in one click. Feel free to try image upscaler online or download image enlarger software!
 - [Waifu XL](https://waifuxl.com/) — High quality image upsampling for anime-style art using state-of-the-art neural networks, directly in your browser. Supports both images and gifs.
 - [Watermark Remover](https://www.watermarkremover.io/) — Remove watermarks from your images using our AI technology. Use our watermark-remover tool and get your images watermark free.
@@ -1669,6 +1674,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Extend](https://www.extend.app/) — AI-Powered workflows for unstructured data.
 - [VisaCanvas](https://visacanvas.com/) — AI-powered EB1A and NIW visa eligibility assessment tool that evaluates your profile against all 10 USCIS extraordinary ability criteria with detailed scoring and guidance.
 - [CareerBldr](https://careerbldr.com/) — AI resume builder that tailors your resume to each job post, checks ATS fit and writes cover letters.
+- [Tivrin](https://tivrin.com/) — Global job search and hiring platform with 500,000+ open roles across 34,000+ direct company career sites in 28 global markets, 1-click autofill browser extension, ATS resume tailoring, employer-stated salary benchmarks, and a public MCP server.
 
 <a id="category-18"></a>
 ## 🎓 Notes & Studying
@@ -1909,6 +1915,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [KeepRule](https://keeprule.com/) — AI-powered investment discipline tracking with principles from 26 legendary investors including Buffett, Munger, and Dalio. Features scenario analysis and psychological tests.
 - [AutoCat](https://autocatsol.com/) — Free Solana AI analytics desk with a whale cluster bubble map, bundle and wallet X-Ray, sniper and dev-exit tracking, and a strategy backtester. No wallet connect or sign-up.
 - [AlphaSift](https://github.com/ZhuLinsen/alphasift) — Open-source (Apache-2.0) multi-market AI quantitative stock screening CLI, zero-dependency Web UI workbench, STDIO MCP server (14 tools & 4 resources), and public T+1/T+5/T+10 purged walk-forward empirical radar across 7 equity markets.
+- [Ask DeedArc](https://deedarc.com/) — Free public AI chatbot for questions about UK limited-company bridging finance, fees, refinancing, and how to start an application.
 
 <a id="category-29"></a>
 ## 👜 Fashion & Style
