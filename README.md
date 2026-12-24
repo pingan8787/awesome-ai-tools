@@ -570,6 +570,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Lobe](https://www.lobe.ai/) — Train machine learning models with a free, easy-to-use tool.
 - [Mason](https://mason.app/) — AI-powered data analytics for teams building software.
 - [Maya AI](https://meetmaya.world/) — Meet Maya, an AI human that helps to find answers within data faster, better, and more accurately.
+- [Memory Cloud](https://www.memcloud.app) — Shared cloud memory layer for coding Agents such as Claude Code, Codex and Cursor, so a decision or preference saved in one Agent can be recalled in another.
 - [Mixpeek](https://mixpeek.com/) — Help your users understand their files. Adds full-text file search to your software in a single line of code. Free forever.
 - [Mutable](https://mutable.ai/) — Build fast with production quality using AI.
 - [My AskAI](https://www.myaskai.com/) — Your own custom AI Q&A, powered by ChatGPT, with only your content, in under 3 mins. Share it anywhere via URL, embed or API.
