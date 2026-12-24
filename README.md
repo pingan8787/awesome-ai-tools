@@ -1114,6 +1114,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [RemoteOpenClaw](https://remoteopenclaw.com) — Open marketplace for AI skills and personas built on OpenClaw. Discover, share, and sell AI agent skills and personas.
 - [Keiki](https://onkeiki.com) — Build or connect an AI agent that customers can text over iMessage, with a shared inbox for human takeover.
 - [Quock](https://github.com/matteocelani/quock) — Native iOS client for Ollama Cloud. Sign in with an ollama.com account to chat with cloud-hosted models; chat history stays on the device.
+- [RAMen](https://getramenai.com/) — One memory for ChatGPT, Claude, Gemini, Copilot and Grok: what you tell one of them is there in the others, and a chat that got too long goes on in a new one. Chrome add-on and connector, free plan.
 
 <a id="category-10"></a>
 ## 📚 Research & Education
