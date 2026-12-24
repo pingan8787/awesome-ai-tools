@@ -762,6 +762,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [PEECH](https://www.peech-ai.com/) — Smart Automatic Video Editing Platform
 - [Perfectly Clear Video](https://eyeq.photos/automatic-ai-video-enhancement/) — Instant, automatic photo corrections & video enhancement.
 - [Picsart](https://picsart.com/) — NEWHOMEDATA_PICSART_IS_THE_LARGEST_ALL-IN-ONE
+- [Pireel](https://pireel.com) — Local-first Video Editing Agent for Mac and Windows. Connect Claude Code, Codex, Antigravity, or Gemini to script, search local footage, edit multi-track timelines, and export watermark-free 4K.
 - [Project Blink](https://labs.adobe.com/projects/blink/) — A place for us to share some of our explorations into the future of creativity, expression, and communication
 - [QuickVid](https://www.quickvid.ai/) — Generate youtube shorts 10x faster
 - [Rephrase](https://www.rephrase.ai/) — Rephrase's technology enables hyper-personalized video creation at scale that drive engagement and business efficiencies.
