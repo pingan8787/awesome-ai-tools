@@ -520,6 +520,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [AI Query](https://aiquery.co/) — With AI Query anyone can create efficient SQL queries, without even knowing a thing about it.
 - [AI SQL BOT](https://aihelperbot.com/) — Free Trial, super easy to use, and guaranteed accuracy for generated SQL queries. Generate SQL queries using AI and with next to no effort.
 - [AI2sql](https://www.ai2sql.io/) — Write SQL in seconds
+- [AIduoduo](https://aiduoduo.cc/official-prices) — Compare AI subscription regional list prices across 49 countries for ChatGPT, Claude, Google AI, and Grok, estimate monthly subscription vs. API break-even cost, and run an open-source MIT HTTP/SSE inspector CLI.
 - [Aigur Client](https://client.aigur.dev/) — A free and opensource client to compose and invoke fully typed generative AI pipelines.
 - [Airtest](https://www.airtest.dev/) — Generate unit tests and refactor code using AI for C#, C++, Dart, Go, Java, JavaScript, Kotlin, PHP, Python, R Lang, Ruby, Rust, Swift, and TypeScript code.
 - [Ask Command](https://askcommand.com/) — A tiny app to remind you about those commands you always forget. Powered by AI.
