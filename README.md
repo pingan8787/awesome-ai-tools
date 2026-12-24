@@ -23,6 +23,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [📷 Image Editing](#category-7)
 - [🗣️ Text & Speech](#category-8)
 - [💬 Chatbots](#category-9)
+- [TaoTalk AI](https://taoapex.com/en/products/talk/) — AI companion chat app for iOS with long-term conversation memory.
 - [📚 Research & Education](#category-10)
 - [🧑 Avatars & Profile Pics](#category-11)
 - [🎙 Audio & Voice](#category-12)
