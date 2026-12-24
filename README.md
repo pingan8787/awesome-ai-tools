@@ -805,6 +805,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Recut](https://tryrecut.com) — AI video agent: resize for TikTok/Reels/Shorts, captions, music and long-to-short, from one prompt.
 - [Angry Dance](https://angrydance.com/) — Turn a single portrait, duo photo, or pet photo into watermark-free AI dance, dog dance, and hug videos powered by Kling 2.5 Turbo, Muse Video, and Hailuo 2.3 Fast.
 - [CutVoke](https://github.com/frankShan001/CutVoke) — Open-source (MIT), local-first AI video editor with a built-in MCP server: Claude Code, Codex, Cursor or any MCP client can cut, caption and add effects, then you finish the edit by hand on the same multi-track timeline. Desktop app for Windows, macOS and Linux (preview).
+- [LiveGen](https://livegen.ai/) — Browser-based real-time AI video studio for live face swap, outfit swap, style morph, and viewer-triggered live stream transformations. Runs in the cloud with no local GPU or install and outputs a clean window for OBS, Twitch, Kick, and YouTube streams. Free trial credits available on signup; one-time pass and monthly plans.
 
 <a id="category-6"></a>
 ## 🎨 Design
