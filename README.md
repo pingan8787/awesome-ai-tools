@@ -935,6 +935,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Erase.bg](https://www.erase.bg/) — Make the background transparent for images of humans, animals, or objects. Download images in high resolution for free for e-commerce and personal use. No credit card needed.
 - [ExtendImage](https://www.extendimage.ai/) — ExtendImageAI is a tool that allows you to extend your images with generative AI.
 - [Gigapixel AI](https://www.topazlabs.com/) — Photo and video enhancement software powered by deep learning gets you the best image quality available for noise reduction, sharpening, upscaling, and more.
+- [GlareRemoval](https://glareremoval.com/) — Browser-based AI tool for removing eyeglass glare and lens reflections from portraits using local 4K feathered compositing to preserve surrounding skin and eye details.
 - [Green Screen AI](https://greenscreenai.com/) — Green Screen AI is a fun & easy way to transform your pics into generative AI art.
 - [Hama](https://www.hama.app/) — Amazing photo eraser
 - [Holovolo](https://holovolo.tv/) — holovolo - immersive volumetric VR180 videos and photos, and 3D stable diffusion, for Quest and WebVR
