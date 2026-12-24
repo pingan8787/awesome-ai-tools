@@ -1324,6 +1324,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [DigiMarkAI](https://www.digimarkai.com/) — DigiMarkAI provided an effective and powerful way to generate social media post through AI
 - [Engage AI](https://filtpod.com/) — Engage AI creates comments for you to engage prospects on LinkedIn at scale. Save hours writing comments to attract your prospects and achieve faster conversions with every added touchpoint.
 - [Extractify](https://extractify.co/) — Extractify lets Youtubers generate Twitter and LinkedIn content from their youtube videos so they can grow on these platforms and find new audience for their content.
+- [Eyepatch](https://eyepatchads.com/swipe) — Mobile-first daily feed of e-commerce and DTC static Meta ads: 40 fresh static ads a day curated by creative strategists, with a [remote MCP server](https://eyepatchads.com/mcp) so AI assistants can work with the curated ads.
 - [FederAI - Twitter Growth Tool for Small Accounts](https://federai.co/) — Get more Twitter audience, clients, visibility you want in half the time.
 - [Generator XYZ](https://www.generatorxyz.com/) — AI Generator platfom for bloggers and marketeers
 - [Gigopost](https://www.gigopost.com/home) — Push AI-powered social content to your teams to re-share & leverage their authentic voice to create new opportunities with 1-click.
