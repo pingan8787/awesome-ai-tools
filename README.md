@@ -1946,3 +1946,4 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Ravyn](https://ravyn.app/) — Ravyn is the world's first, ultra-fast AI sales tool for capturing insights to grow your revenue and deepen your relationships.
 - [AI Dating Simulator](https://boredhumans.com/dating.php) — Practice going on dates. Free, no signup needed.
 - [DatingAI.pro](https://datingai.pro/) — DatingAI.pro is an AI Dating assistant to help you up your dating game by helping you write an AI-generated impressive bio, impress your dates with amazing pickup lines, and get smart replies to their messages.
+- [LynxFlow](https://www.lynxflow.co/) — 人工精选 410 款中英双语 AI 工具导航（20 个分类、每日巡检、开放 JSON API、零付费墙），配套双语技术博客 [blog.lynxflow.co](https://blog.lynxflow.co/)。
