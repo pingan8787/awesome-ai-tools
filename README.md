@@ -721,6 +721,8 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [OnCrew](https://oncrew.ai/) — 24/7 AI phone receptionist and emergency dispatch assistant for home-service contractors (HVAC, plumbing, electrical, roofing, and 10 adjacent trades). Answers in your company's name, runs safety-first intake, live-transfers urgent calls, texts/emails summaries with recordings, and connects with Google/Outlook Calendar, Housecall Pro, Workiz, FieldEdge, and Service Fusion (14-day free trial, plans $49–$349/mo).
 
 <a id="category-5"></a>
+- [Tenderline.uk](https://tenderline.uk/ai-assistant) - UK public procurement intelligence and hosted read-only OAuth 2.1 MCP server (`https://mcp.tenderline.uk/mcp`) for searching Find a Tender and Contracts Finder notices, buyer and winning supplier profiles, CPV codes, and lot-level competition.
+
 ## 🎥 Video
 
 - [AI Screenwriter](https://aiscreenwriter.com/) — AIScreenwriter is a state-of-the-art tool designed to streamline the screenwriting process, allowing writers to create compelling stories with ease. Our tool uses cutting-edge AI technology to analyze your writing and suggest improvements to make your script more engaging and entertaining.
