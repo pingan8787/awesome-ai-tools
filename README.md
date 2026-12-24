@@ -511,6 +511,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 <a id="category-3"></a>
 ## 💻 Dev
 
+- [MartLLM](https://martllm.com/llm-api-pricing) — Marketplace API over 1,462 text, image, video and audio models with a price quote before every call
 - [Adept](https://www.adept.ai/) — ML research and product lab building general intelligence by enabling humans and computers to work together creatively.
 - [AI Code Reviewer](https://code-reviewer.vercel.app/) — Automatic code review by AI
 - [AI Data Sidekick](https://www.airops.com/) — AirOps gets your whole team building reports, docs and internal tools with live data. Remarkably fast, incredibly fun.
