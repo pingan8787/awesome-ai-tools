@@ -982,7 +982,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [ArtImageHub](https://artimagehub.com/old-photo-restoration) — AI-powered old photo restoration. Fixes scratches, fading, blur, and water damage on old family photos. One-time $4.99, no subscription.
 - [TinyTools](https://tinytools-smoky.vercel.app/) — Free browser-based AI background remover that runs fully on-device via WebAssembly — no upload, no signup. Also includes OG image generator, favicon generator, color palette generator, SEO meta tag generator, AI cost calculator, and AI robots.txt generator. Open source.
 - [TinyMast](https://tinymast.com/image-compress/) — Free image compressor that hits a target KB size per file (20/50/100 KB or any value), up to 100 JPG/PNG/WebP/GIF images per batch with ZIP download; the same site compresses, merges, splits and OCRs PDFs. No signup, and uploaded files are deleted within 24 hours.
-- - [NeuLume OCR](https://ocr.neulume.ai/en/developers/) — OCR for images (PNG/JPG/WebP) and videos (MP4/MOV/M4V) that extracts on-screen text into TXT/SRT/VTT; available as a web app, API and MCP server. 300-credit free trial, credit packs from $4.99.
+- [NeuLume OCR](https://ocr.neulume.ai/en/developers/) — OCR for images (PNG/JPG/WebP) and videos (MP4/MOV/M4V) that extracts on-screen text into TXT/SRT/VTT; available as a web app, API and MCP server. 300-credit free trial, credit packs from $4.99.
 
 <a id="category-8"></a>
 ## 🗣️ Text & Speech
