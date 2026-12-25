@@ -294,6 +294,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Raphael AI](https://raphael.app/) — Browser-based AI image and video generator supporting 32 languages with background removal, outpainting (uncrop), and image-to-image editing; free standard generation without sign-up.
 
 <a id="category-2"></a>
+- [Sculta Studio](https://sculta.org/) - Browser-based pure-Rust WebAssembly 3D CAD workbench, local STL/STEP/3MF/GLB exporter, and remote Cloud MCP (`https://sculta.org/mcp`).
 ## ✍️ Writing
 
 - [AI Cowriter](https://ai-cowriter.com/) — Write 10x faster with AI-generated autocomplete text suggestions
