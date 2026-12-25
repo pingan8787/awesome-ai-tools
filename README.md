@@ -1946,3 +1946,4 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Ravyn](https://ravyn.app/) — Ravyn is the world's first, ultra-fast AI sales tool for capturing insights to grow your revenue and deepen your relationships.
 - [AI Dating Simulator](https://boredhumans.com/dating.php) — Practice going on dates. Free, no signup needed.
 - [DatingAI.pro](https://datingai.pro/) — DatingAI.pro is an AI Dating assistant to help you up your dating game by helping you write an AI-generated impressive bio, impress your dates with amazing pickup lines, and get smart replies to their messages.
+- [ChatFate](https://chatfate.life/) — AI relationship timing, compatibility, and life-crossroads advisor combining Zi Wei Dou Shu, BaZi, and Destiny Matrix with True Solar Time correction and past-event verification. Free opening reading plus 3 free follow-ups, no signup required.
