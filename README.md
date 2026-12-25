@@ -152,6 +152,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Image AI App](https://imageai.app/) — Unleash your imagination with AI-powered images.
 - [Imagen](https://www.imagen-ai.com/) — The fastest way to edit photos
 - [Imaginator](https://imaginator.developer-service.io/) — Imagine being able to see your thoughts come alive in front of you. No longer just a thought, an image now becomes the reality.
+- [ImagineArt](https://imagine.art/) — AI image and video generation platform with an API and hosted MCP server for developers and agents
 - [IMGCreator](https://imgcreator.zmo.ai/) — Create art and images with AI for free. ImgCreator.ai can generate images, art, illustrations, anime, logos, designs from text and images. Our proprietary technology will bring your imagination to life.
 - [Inpainter](https://inpainter.vercel.app/paint) — Inpainting with Stable Diffusion & Replicate
 - [InstantArt](https://instantart.io/) — Create original, free and unlimited art in seconds with the power of stable diffusion AI on InstantArt. Over 25 fine-tuned models, generate anything you can imagine for free. Unleash your creativity with our state-of-the-art tools.
