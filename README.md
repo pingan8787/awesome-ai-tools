@@ -804,6 +804,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Dawnwood](https://dawnwood.ai/) — Hosted studio for AI vertical short drama series: turn a novel, a script or an idea into finished episodes with a cast locked once, storyboarded shot groups, voices and music. Episodes can be dubbed into 16 languages. Free tier with 250 credits.
 - [Recut](https://tryrecut.com) — AI video agent: resize for TikTok/Reels/Shorts, captions, music and long-to-short, from one prompt.
 - [Angry Dance](https://angrydance.com/) — Turn a single portrait, duo photo, or pet photo into watermark-free AI dance, dog dance, and hug videos powered by Kling 2.5 Turbo, Muse Video, and Hailuo 2.3 Fast.
+- [MemeTape](https://memetape.com) — Multi-person AI video template studio for TikTok, Reels & Shorts. Upload 1–5 photos of friends or pets, preview first, and export watermark-free 9:16 MP4 clips with one-time credit packs from $8.90 (no subscription required). Also provides a Remote MCP Server (`https://memetape.com/mcp`).
 - [CutVoke](https://github.com/frankShan001/CutVoke) — Open-source (MIT), local-first AI video editor with a built-in MCP server: Claude Code, Codex, Cursor or any MCP client can cut, caption and add effects, then you finish the edit by hand on the same multi-track timeline. Desktop app for Windows, macOS and Linux (preview).
 
 <a id="category-6"></a>
