@@ -1272,6 +1272,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Soul Machines](https://www.soulmachines.com/) — Embark on a mesmerizing journey where Soul Machines merges AI, metaverse, and digital celebrities. Witness the extraordinary infusion of GPT
 - [voicetoinstrument.com](https://voicetoinstrument.com) — Convert voice to instrumental tracks using AI
 - [AnveVoice](https://anvevoice.app) — Voice AI agent for websites with agentic DOM actions, MCP support, 50+ languages, <700ms latency. Free tier available.
+- [PureKit](https://purekittools.com/) — Browser-based audio and video transcription utility that extracts audio locally on desktop from 4 GB+ MP4/MOV/MKV/WebM files (0 bytes raw video uploaded), exports SRT/DOCX/TXT, auto-deletes temporary storage in 48 hours, and uses one-time prepaid hour packs with zero subscription.
 
 <a id="category-13"></a>
 ## 🤝 Team & Work
