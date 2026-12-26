@@ -806,6 +806,8 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Angry Dance](https://angrydance.com/) — Turn a single portrait, duo photo, or pet photo into watermark-free AI dance, dog dance, and hug videos powered by Kling 2.5 Turbo, Muse Video, and Hailuo 2.3 Fast.
 - [CutVoke](https://github.com/frankShan001/CutVoke) — Open-source (MIT), local-first AI video editor with a built-in MCP server: Claude Code, Codex, Cursor or any MCP client can cut, caption and add effects, then you finish the edit by hand on the same multi-track timeline. Desktop app for Windows, macOS and Linux (preview).
 
+- [Plykit (Seedance 2.6 Flash)](https://plykit.ai/seedance-2-6-flash) — Multi-model AI creative studio uniting Seedance 2.6 Flash (4–30s, 720p/1080p, native audio, T2V/I2V/First-Last Frame), HappyWan, Kling 4.5, and image/print workflows in one transparent USD credit wallet.
+
 <a id="category-6"></a>
 ## 🎨 Design
 
