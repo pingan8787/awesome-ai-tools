@@ -741,6 +741,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [EasySub - Auto Subtitle Generator](https://easyssub.com/) — Simply upload videos and automatically get the most accurate transcription subtitles and support 150+ free language translations. Easy Video Editing Online.Free video clips, add watermark, modify background color, resolution, video export and download.
 - [Eightify](https://www.eightify.app/) — Generate summaries of YouTube videos quickly and easily with Eightify AI ChatGPT. Our Chrome extension lets you access a summary of YouTube videos and quickly find main points. Try it now and get the most out of your YouTube videos.
 - [Elai](https://elai.io/) — Create personalized AI videos with diverse digital avatars from text. Use Elai to make videos in a matter of minutes without a camera, studio, and greenscreen.
+- [Everpop](https://everpop.app) — Flat per-video AI clipping for long videos and podcasts into captioned YouTube Shorts, Reels, and TikTok drafts with Premiere/Resolve/FCP timeline exports and YouTube Analytics receipts.
 - [FilmForge](https://filmforge.uwu.ai/) — Instantly generate engaging videos. Captions, voiceover, and graphics included.
 - [Flawlessai](https://www.flawlessai.com/) — Flawless is pioneering the generative AI revolution in filmmaking. Empowering the world’s greatest storytellers with magical new tools and emerging technologies.
 - [Fliki](https://fliki.ai/) — Create videos from scripts or blog posts using realistic voices in 2 minutes!
