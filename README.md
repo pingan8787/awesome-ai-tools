@@ -515,6 +515,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [AI Code Reviewer](https://code-reviewer.vercel.app/) — Automatic code review by AI
 - [AI Data Sidekick](https://www.airops.com/) — AirOps gets your whole team building reports, docs and internal tools with live data. Remarkably fast, incredibly fun.
 - [AI Data Sidekick](https://airops.com/sidekick) — Write SQL, Python and more for free via the web or Firefox/Chrome Extension.
+- [AI Error Codes Reference](https://github.com/suzhe-ai/ai-error-codes-reference) — Open-source (CC BY 4.0) diagnostic reference of HTTP 400, 429, 529, Cloudflare 1020, and CLI/API error codes across OpenAI, Anthropic Claude, Google Gemini, Cursor, and DeepSeek with reproducible troubleshooting steps.
 - [aiforcode.io](https://aiforcode.io/) — Directory of AI coding tools with detailed feature comparisons and performance scores.
 - [AI Query](https://www.aiquery.co/) — AI Query helps you generate complex SQL queries in seconds. Use simple English prompts to generate SQL queries. AI Query uses state of the art GPT-3 AI model to give you the best results.
 - [AI Query](https://aiquery.co/) — With AI Query anyone can create efficient SQL queries, without even knowing a thing about it.
