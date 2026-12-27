@@ -633,6 +633,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [AI Review Reply Assistant](https://www.mara-solutions.com/) — AI review response generator: Reply easier and faster than ever to every customer review with individual answers written by your personal AI assistant. No templates needed.
 - [AIssistify](https://aissistify.com/) — AI-powered Marketing, Sales and RevOps Assistant that saves up to 90% of the time for everyday tasks. Integrates with HubSpot CRM to superpower marketing and sales automation with AI.
 - [Atomic](https://atomiclife.app/) — Atomic: the open source AI calendar assistant for teams. Streamline scheduling, automate tasks, & self-host. Features: - Semantic search - Automated tagging - Time-blocking - AI-based scheduling. Get organized, save time, & focus on what matters with Atomic
+- [SocialAgentAPI](https://socialagentapi.com) — Remote MCP Server (`https://socialagentapi.com/mcp`) and unified REST API giving AI agents structured JSON access to 242+ live public endpoints across 18 global & Chinese social media platforms and Meta/Google Ad Libraries. 50 free credits on signup (no card), 0 credits charged on failed calls.
 - [Avanty](https://avanty.app/) — AI-powered data query + Business Intelligence tool that allows everybody to get insights from data quicker and at less cost.
 - [Bardeen AI](https://bardeen.ai/) — Breakthrough AI to automate manual workflows, save you time, and empower your creativity.
 - [BlockSurvey](https://blocksurvey.io/ai-surveys/) — Create surveys using AI in seconds.
