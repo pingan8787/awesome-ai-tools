@@ -1713,6 +1713,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Daft Art](https://www.daftart.ai/) — Daft allows you to create an amazing, high quality artwork for your album cover within a few minutes, powered by AI.
 - [Ecrett Music](https://ecrettmusic.com/) — Easy way to create royalty free music.
 - [Evoke Music](https://evokemusic.ai/) — Evoke Music is a royalty-free music library made with AI.
+- [HookReel](https://hookreel.io/) — 100% browser-local audio visualizer, synced lyric video maker, MP3-to-MP4 converter, and Spotify Canvas studio with Auto-Hook Finder and unlimited free 720p exports (zero uploads).
 - [Infinite Drum Machine](https://experiments.withgoogle.com/ai/drum-machine/view/) — The Infinite Drum Machine
 - [LALAL.AI Voice Cleaner](https://www.lalal.ai/) — Split vocal and instrumental tracks quickly and accurately with LALAL.AI. Upload any audio file and receive high-quality extracted tracks in a few seconds.
 - [Moises App](https://moises.ai/) — The best app for practicing music. Remove vocals, separate instruments, master your tracks, and remix songs with the power of AI. Try it today!
