@@ -628,6 +628,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [HiAPI](https://hiapi.ai) — Pay-as-you-go API for image, video, audio and text models (GPT Image, Seedance, Kling, Veo, DeepSeek, Claude, Grok, Qwen) behind one key: OpenAI-compatible Responses and Chat Completions for text, async task APIs for media, published per-model pricing, and automatic refunds on failed tasks.
 
 <a id="category-4"></a>
+- [AgentTraceLab](https://github.com/Maffiay/agent-tracelab) — Zero-dependency MIT Node.js v24 AI agent observability harness and deterministic benchmark reproducing 5 silent production failure modes (retry loops, context overflow, malformed tool JSON, orphaned spans, prompt-injection hijacks) with Sentry `gen_ai.*` / OpenTelemetry OTLP traces, 5 runtime guards, and an interactive browser trace waterfall.
 ## 👔 Business
 
 - [AI Review Reply Assistant](https://www.mara-solutions.com/) — AI review response generator: Reply easier and faster than ever to every customer review with individual answers written by your personal AI assistant. No templates needed.
