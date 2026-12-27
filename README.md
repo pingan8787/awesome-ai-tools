@@ -1761,6 +1761,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Robin](https://www.hellorobin.ai/) — With Robin AI, you can easily and effectively reach out to leads, conduct research, and handle initial outreach - all without the need for a human sales associate.
 - [superReply](https://superreply.co/) — The Email Response Hack You've Been Waiting For | Easily send effective replies with tailored responses without writing from scratch.
 - [Onesta](https://www.onesta.ai/) — Find the best financial advisor based on client reviews and more. Search by fee-only, fiduciary, robo advisor, cfa, cpa, retirement planning, and more.
+- [Stripo](https://stripo.email) — Email design platform with an AI assistant that drafts email copy, subject lines and alt text inside the editor.
 
 <a id="category-21"></a>
 ## ❓ Q & A
