@@ -1348,6 +1348,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Twitter Bio Generator](https://www.twitterbio.com/) — Generate your next Twitter bio in seconds.
 - [Viral Post Generator](https://viralpostgenerator.taplio.com/) — Go mega-viral on Linkedin | Generate a successful post with the power of AI
 - [Postnod](https://usepostnod.com) — AI agent that plans and schedules posts across Instagram, TikTok, YouTube, X, LinkedIn, Facebook and Threads.
+- [ZHITONG Content Distributor](https://app.xingyuzhitong.com/) — Multi-platform social publishing and scheduling platform with an official remote MCP server for AI agents (Claude, Codex, Cursor, OpenClaw) to publish videos, images, and articles across 15+ official social APIs.
 
 <a id="category-15"></a>
 ## 🤹‍♀️ Fun, Gifts & Cards
