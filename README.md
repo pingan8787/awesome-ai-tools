@@ -677,6 +677,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [My Pitch Deck](https://mypitchdeck.com/) — Get a custom pitch deck template for your startup. Tailored to you. Powered by AI. Save time, get inspired, and kickstart your funding journey now!
 - [Namelix](https://namelix.com/) — Generate a short, brandable business name using artificial intelligence.
 - [Noty.ai](https://noty.ai/) — Meeting transcription software for Google Meet and Zoom meetings
+- [Oachong ChatGPT Subscription Calculator](https://oachong.com/tools/subscription-calculator/) — Free calculator comparing ChatGPT Plus (¥139/mo) and Pro (¥699/1499/3799/mo) plans, expiry dates, daily cost and Codex points (¥75/149/299/799), by 欧安AI充值 (oachong.com). Contact: support@oachong.com, WeChat upup4949
 - [Olvy Feedback Widgets](https://olvy.co/feedback-widget) — A Feedback Widget that goes beyond the classic text input Olvy leverages AI and GPT-3 to give you actionable insights
 - [Omneky](https://www.omneky.com/) — Omnichannel Creative Orchestration
 - [On-Page.ai](https://on-page.ai/) — Rank better on Google with On-page's content optimizer.
