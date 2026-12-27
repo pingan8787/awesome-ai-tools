@@ -1750,6 +1750,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [InboxPro](https://inboxpro.io/) — InboxPro is a suite of tools for gmail: AI-powered email assistant, Calendar scheduling, Email Tracking, Templates, Auto-Followups, Email analytics.
 - [Infomail.AI](https://www.infomail.ai/) — Email marketing tool using AI to generate content for all types of use: newsletters, landing pages, blogs, social networks, summaries, reworkings, translations, etc.. Numerous available templates. Free trial.
 - [Octie.ai](https://octie.ai/) — Write emails, product descriptions, and more, with A.I. Created by Octane AI.
+- [Outreach2day](https://outreach2day.com/) — Cold email mailboxes, warmup and an email and LinkedIn sequencer that AI agents can run through an MCP server.
 - [Politepost](https://www.politepost.net/) — Make sure your emails are professional and suitable for the workplace. Write your draft with all your slang and expletives, and our AI bot will rewrite and clean up the text. Professional emails in seconds.
 - [Quicklines](https://www.quicklines.ai/) — Quicklines is your new AI powered cold outreach assistant. We help you scale your cold email campaigns with our in-depth social scraping and natural language first-line writing platform.
 - [Rapidreply](https://rapidreply.ai/) — Save 30 minutes a day writing emails
