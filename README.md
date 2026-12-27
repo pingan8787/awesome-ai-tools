@@ -626,7 +626,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [DidItReset](https://diditreset.com) — Free web tracker of verified global Codex usage-limit resets and banked resets, with a 24/48-hour forecast and a personal weekly-reset countdown. No sign-up.
 - [Sandscale](https://sandscale.dev/) — Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.
 - [HiAPI](https://hiapi.ai) — Pay-as-you-go API for image, video, audio and text models (GPT Image, Seedance, Kling, Veo, DeepSeek, Claude, Grok, Qwen) behind one key: OpenAI-compatible Responses and Chat Completions for text, async task APIs for media, published per-model pricing, and automatic refunds on failed tasks.
-- [vimplement MCP Toolkit](https://vimplement-tools.pages.dev/x402/) - Hosted Streamable HTTP MCP server (`https://vimplement-tools.pages.dev/api/mcp`, 16 zero-auth tools) and Base USDC x402 APIs (`https://vimplement-tools.pages.dev/api/x402/mcp`) for live SEC EDGAR, US Federal Register, OpenFDA shortages and recalls, CISA KEV/NVD, OFAC SDN sanctions, SAM.gov, EU TED tenders, Norway Brreg, ATS jobs, and prediction markets. MIT client repo on [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit).
+- [vimplement MCP Toolkit](https://vimplement-tools.pages.dev/mcp-server/) — Zero-auth hosted Streamable HTTP MCP server (`https://vimplement-tools.pages.dev/api/mcp`, 15 official public-data tools: SEC EDGAR, CISA KEV, OFAC SDN, SAM.gov, EU TED, Federal Register, OpenFDA, ClinicalTrials, Norway Brreg), 9 MIT local stdio MCP servers, and 22 free browser lookup tools ([GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit)).
 
 <a id="category-4"></a>
 ## 👔 Business
