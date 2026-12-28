@@ -1064,6 +1064,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Chatty Cat](https://chattycat.ju.mp/) — Ask any questions, chat with voice messages or request images. Go crazy with your virtual kitten!
 - [ChatWithGPt](https://www.buymeacoffee.com/chatswithcs/e/112532) — Talk to GPT3 directly from your Iphone, Ipad, Mac or Other apple device
 - [ConversAI](https://conversai.co/) — The personal AI chat assistant that helps you respond to anything with just one click.
+- [DailyFate](https://dahdaw213.github.io/dailyfate-site/) — Bilingual, local-first morning companion circle and mental strength web app with 4 adaptive voices, 2-minute atomic habits, 7-day guided journeys, and watercolor reflection cards. Free to use with no sign-up.
 - [Dewey](https://www.withdewey.com/) — Dewey: Your new accountability buddy
 - [Gandhiji](https://www.messengerx.io/gandhiji) — Chat with AI Gandhiji
 - [Goatchat](https://goatchat.ai/chat/elmo) — Elon Mars. How are we going to colonize Mars?
