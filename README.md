@@ -1232,7 +1232,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Audio Strip](https://www.audiostrip.co.uk/) — Remove or isolate vocals from any song for free using AI and Deep Learning
 - [audyo.ai](https://www.audyo.ai/) — Create audio like writing a doc. Edit words not waveforms, switch speakers, and tweak pronunciations with phonetics. No mic, no studio, just human-quality audio in minutes that's ready to download, upload, and share anywhere and everywhere. Get started today for free.
 - [Boomy](https://boomy.com/) — Create original songs in seconds, even if you've never made music before.
-- [CleanVideoSound](https://cleanvideosound.com/) — Remove background music, noise, or named sounds from MP4 and MOV videos with browser-local FFmpeg.wasm audio extraction and lossless MP4 remux.
+- [CleanVideoSound](https://cleanvideosound.com/) - Reduce background music while keeping dialogue. The preview runs locally. Full jobs process the audio online and rebuild the MP4 in the browser.
 - [Cleanvoice AI](https://cleanvoice.ai/) — Removes filler sounds (uh’s, um’s), mouth sounds (Ex. Lip-smacking) and stuttering from your podcast or audio recording.
 - [Clip](https://www.clip.audio/) — AI audio search engine
 - [Coqui](https://coqui.ai/) — Coqui, Freeing Speech.
