@@ -1135,7 +1135,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Goodlookup](https://www.goodlookup.com/) — Smart function for spreadsheet users. It delivers the benefits of AI language models to regular people.
 - [GPT-Prompter](https://gptprompter.com/) — Chrome extension to get fast explanation of the selected text.
 - [Heyday](https://heyday.xyz/) — Heyday resurfaces content you forgot about with enhanced search results, article overlays, and a knowledge base that fills itself.
-- [IPtorch](https://iptorch.com/) - Mechanical prior-art patent search and element-by-element claim-chart tool across 7.2M US grants (1976+) and EP publications (Dec 1978+), with a free no-key MCP server and pay-per-run exports.
+- [IPtorch](https://iptorch.com/) - Mechanical prior-art patent search and element-by-element claim-chart tool across 6.2M US grants (1976+) and EP publications (Dec 1978+), with a free no-key MCP server and pay-per-run exports.
 - [jotted](https://jotted.page/public/) — AI study tool that generates flashcards for a given passage of text.
 - [Langotalk](https://www.langotalk.org/) — Have confident conversations in weeks instead of years.
 - [LanguagePro](https://bot.petit.today/) — Your AI Language Assistant
