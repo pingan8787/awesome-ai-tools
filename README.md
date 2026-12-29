@@ -638,6 +638,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [BlockSurvey](https://blocksurvey.io/ai-surveys/) — Create surveys using AI in seconds.
 - [Briefly](https://www.trybriefly.com/) — Marketing briefs that get to the best creative work. Improve your marketing effectiveness and reduce the cost of badly written briefs.
 - [Character AI](https://beta.character.ai/) — Where intelligent agents live!
+- [CMSHands](https://cmshands.com/ai-assistant-for-wp) — AI assistant that looks after your WordPress site. Ask for a change, see it first, press OK.
 - [Coach Marlee](https://www.fingerprintforsuccess.com/for-individuals/) — All-in-one people analytics and coaching suite that provides real-time developmental coaching using AI
 - [Cody](https://meetcody.ai/) — The magic of ChatGPT meets the expertise of a custom-made AI assistant trained on your specific business
 - [Cody](https://meedcody.ai/) — The magic of ChatGPT but trained on your business.
