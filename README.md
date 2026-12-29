@@ -237,6 +237,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [SlashDreamer](https://slashdreamer.com/) — We introduce a new command called slash dream to generated images with stable diffusion and directly integration in Notion.
 - [Snowpixel](https://snowpixel.app/) — Experience a new way to create content with the power of Machine Learning. Create and Edit Content using only words.
 - [Soreal.AI Studio](https://www.soreal.ai/) — SOREAL.AI Stable Diffusion Service | AI Image Generator | Stable Diffusion Online Studio | Dreambooth finetuning & training | Text-to-image AI image generation
+- [SpriteAI.io](https://spriteai.io) — Generate successive poses for a 2D game character and export a sprite sheet with per-frame timing.
 - [Spyne](https://www.spyne.ai/) — Transforming Automotive Digital Retailing with AI
 - [Stable Diffusion](https://stability.ai/) — AI for Humanity. Stability AI is a solution studio dedicated to innovating ideas. By using collective intelligence principles and augmented technology we design and implement feasible solutions to seemingly intractable problems.
 - [Stableboost](https://stableboost.ai/) — A suite of magical AI tools at your fingertips
