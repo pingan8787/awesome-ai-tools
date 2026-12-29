@@ -522,6 +522,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [AI2sql](https://www.ai2sql.io/) — Write SQL in seconds
 - [Aigur Client](https://client.aigur.dev/) — A free and opensource client to compose and invoke fully typed generative AI pipelines.
 - [Airtest](https://www.airtest.dev/) — Generate unit tests and refactor code using AI for C#, C++, Dart, Go, Java, JavaScript, Kotlin, PHP, Python, R Lang, Ruby, Rust, Swift, and TypeScript code.
+- [ApiRuna](https://apiruna.ai/) — Unified pay-as-you-go AI model API platform for Russian developers supporting 47 models, OpenAI and Anthropic protocols, Claude Code and Codex, with Russian SBP top-ups and no monthly subscription.
 - [Ask Command](https://askcommand.com/) — A tiny app to remind you about those commands you always forget. Powered by AI.
 - [AskAI](https://no-code-ai-model-builder.com/ask-ai) — Build your own AI Q&A, with any content in minutes, with no-code, then share it anywhere on the web, embed it or access via API. Uses OpenAIs embeddings.
 - [BatchGPT](https://batchgpt.com/) — Use GPT to run tasks in your dataset
