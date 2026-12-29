@@ -1283,6 +1283,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Bardeen](https://www.bardeen.ai/) — Bardeen is an automation app to replace your repetitive tasks with a single shortcut and control your web apps from anywhere. Explore our integrations with your favorite apps and hundreds of pre-built playbooks that help you stay in the flow.
 - [Botsheets](https://www.botsheets.com/) — Automatically turn chats into spreadsheets with AI. Let AI automatically find actionable data in your customer conversations and write it to a Google Sheet for you.
 - [Cogram](https://www.cogram.com/) — Cogram uses artificial intelligence to create high-quality meeting minutes and propose action items
+- [Cotton for Meeting Notes](https://www.heycotton.app/meeting-notes) — Takes the meeting notes, then gives each person a page with what they promised, to tick off. No bot joins the call. Free to start.
 - [DeepL](https://www.deepl.com/) — Translate texts & full document files instantly. Accurate translations for individuals and Teams. Millions translate with DeepL every day.
 - [Elephas](https://elephas.app/) — Save hours on tedious writing, tailored for busy professionals and marketers.
 - [Excelformularizer](https://excelformularizer.com/) — Just type in your instructions and receive the generated functions from us in seconds for free
