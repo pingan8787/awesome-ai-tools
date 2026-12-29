@@ -990,6 +990,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Article Rewriter](https://aiseo.ai/tools/article-rewriter.html) — This free article Rewriter tool will rewrite a complete article for you using advanced AI engines. In this way, you will get an original and well-written articles in no time.
 - [Article.Audio](https://article.audio/) — Instantly convert your articles into high-quality audio. You can choose from over 140 languages and natural-sounding human voices.
 - [Assemblyai](https://www.assemblyai.com/) — AssemblyAI is the fastest way to build with AI for audio. With a simple API, get access to production-ready AI models to transcribe and understand speech.
+- [AudioTranslator](https://audiotranslator.org/) — Transcribe and translate interviews, podcasts and lectures. Read each line in two languages, then export subtitles, Word or text.
 - [Big Speak](https://bigspeak.ai/) — Transform text to voice & speech with our free AI software. Add your text and generate audio voices in multiple languages.
 - [Createaivoiceovers](https://createaivoiceovers.com/) — Create AI Voiceovers is online audio conversion text to speech tool that harnesses synthetic speech technology to create quality AI voice that more accurately mimics the pitch, tone, and pace of a real human voice.
 - [Descript](https://www.descript.com/transcription) — AI and human transcription with industry-leading accuracy, live collaboration, search, and speaker identification. Turn speech to text for free with Descript.
