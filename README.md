@@ -781,6 +781,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Tavus](https://www.tavus.io/) — Record once and discover the power of Tavus as our AI automatically generates personalized videos for audiences large and small.
 - [Topaz Video AI](https://www.topazlabs.com/topaz-video-ai) — Production-grade neural networks for video upscaling, deinterlacing, motion interpolation, and shake stabilization - all optimized for your local workstation.
 - [ToWords](https://www.towords.io/) — ToWords: Youtube to words
+- [TranscriptFeed](https://transcriptfeed.com) — YouTube Transcript API and hosted MCP server (`io.github.transcriptfeed/transcriptfeed-mcp`) returning JSON, Markdown, SRT, text, and chapter-aware RAG chunks with batching, comments, search, and 0-credit RSS polling. Live on [Dify Marketplace](https://marketplace.dify.ai/plugin/transcriptfeed/transcriptfeed).
 - [Translate video](https://www.translate.video/) — Translate.video helps in videos translation, captioning, subtitle translation, dubbing, AI voice-over, recording, and transcript generation using AI to 75+ languages with just 1-click.
 - [Twelve Labs](https://twelvelabs.io/) — Twelve Labs helps developers make programs that can see, listen, and understand the world as we do by giving them the most powerful video search API
 - [Typestudio](https://www.typestudio.co/tool/video-to-text) — Transform your video into written text automatically. Type Studio helps you to transcribe your video into text with one click. Everything online.
