@@ -1848,6 +1848,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Reviewgenerator](https://reviewgenerator.app/) — The fastest review generator in the world!
 - [Reviewz](https://www.reviewz.ai/) — Discover all the top things recommended by AI.
 - [Seenapse](https://seenapse.ai/) — Search and navigate through mental associations from diverse people all over the world. Get hundreds of ideas in minutes, inspired by humans and generated with artificial intelligence.
+- [Shopify & WooCommerce Store Leads](https://apify.com/daftipul_studio/shopify-woocommerce-store-leads-live) — Finds Shopify and WooCommerce stores and checks them live, returning public contact details, installed marketing tools such as Klaviyo, and catalog data for ecommerce prospecting. Paid Apify Actor, charged per live store.
 - [Valideo](https://www.valideo.xyz/) — So if you're looking for expert advice on Amazon products, be sure to check out our platform. With our user-friendly interface, Artificiel Interligence. it's the perfect choice for anyone looking to get the most out of their Amazon shopping experience.
 
 <a id="category-25"></a>
