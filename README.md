@@ -1691,6 +1691,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Notion AI](https://www.notion.so/product/ai) — Leverage the power of AI in any Notion page. Now in private alpha.
 - [Reflect AI](https://reflect.app/) — Reflect keeps track of your thoughts, books, and meetings.
 - [Rephrasely](https://rephrasely.com/) — Rephrasely Offers 12 FREE Modes that Will Paraphrase, Rewrite, And Change The Content Of Your Text While Retaining The Meaning.
+- [Retenu](https://retenu.app/en/) — iPhone app that turns the Instagram, TikTok and Facebook videos you share to it into structured, searchable notes, filed by theme.
 - [Scott AI](https://getscott.io/) — AI generated conversation summaries & replies
 - [SkimIt](https://www.skimit.ai/) — Email your article to our SkimIt.ai app, and we'll send you back an ai-generated summary of your article.
 - [Slidesai](https://www.slidesai.io/) — SlidesAI is an AI-Powered Text To Presentation Tool that summarizes and creates presentation slides from any piece of text.
