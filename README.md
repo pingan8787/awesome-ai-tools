@@ -805,6 +805,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Recut](https://tryrecut.com) — AI video agent: resize for TikTok/Reels/Shorts, captions, music and long-to-short, from one prompt.
 - [Angry Dance](https://angrydance.com/) — Turn a single portrait, duo photo, or pet photo into watermark-free AI dance, dog dance, and hug videos powered by Kling 2.5 Turbo, Muse Video, and Hailuo 2.3 Fast.
 - [CutVoke](https://github.com/frankShan001/CutVoke) — Open-source (MIT), local-first AI video editor with a built-in MCP server: Claude Code, Codex, Cursor or any MCP client can cut, caption and add effects, then you finish the edit by hand on the same multi-track timeline. Desktop app for Windows, macOS and Linux (preview).
+- [FastFaceSwap](https://fastfaceswap.live/) — Real-time webcam face swap, anime/3D restyle and outfit try-on on cloud GPUs, so no local GPU is needed. Works in the browser, as a Chrome extension, or as a Windows app with a 1080p virtual camera for Zoom, Discord and OBS. New accounts get 18 free credits (about 60 seconds); credit packs from $9.90 never expire.
 
 <a id="category-6"></a>
 ## 🎨 Design
