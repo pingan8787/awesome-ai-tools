@@ -592,6 +592,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [SQLgenius](https://sqlgenius.app/) — Turn English into SQL queries using AI
 - [Stenography](https://stenography.dev/) — Finally. Automatic Documentation.
 - [SuperAI](https://rapidapi.com/guyskk/api/superai1) — SuperAI GPT-3 chat API, help you implement a chatGPT-like conversation app.
+- [SuperToken](https://supertoken.id/models/) — Prepaid OpenAI- and Anthropic-compatible AI API gateway routing 20 paid models through a single endpoint
 - [Sutro](https://withsutro.com/) — Build and ship your own app in 5 minutes. Sutro enables entrepreneurs to focus on product ideas, and not on the tech.
 - [Tabnine](https://www.tabnine.com/) — Tabnine will help you write code faster – all in your favorite IDE.
 - [Testkit](https://testkit.app/) — Create and run end-to-end, integration, and visual regression tests without any code, with Testkit automagically taking care of fixing broken tests
