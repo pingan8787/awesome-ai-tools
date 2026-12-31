@@ -1144,6 +1144,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Lorro](https://lorro.io/) — Practice speaking English with our GPT-powerd AI bot
 - [Mental Models with AI](https://learnmentalmodels.co/) — Easily understand mental models with AI Navigate the complexities of life with greater clarity and purpose. Upgrade your understanding with mental models.
 - [MindSmith](https://www.mindsmith.ai/) — Experience the future of learning with our generative AI microlearning tool. Our cutting-edge technology creates beautiful lessons to help you train and teach more efficiently. Try it now and see the difference.
+- [OmniDoc](https://omnidoc.top/) — Free layout-preserving document translator & AI office suite supporting 22 formats (PDF, Word, PowerPoint, Excel, LaTeX, EPUB, OFD) across 259 languages with unlimited monthly free web pages, no watermark, and local MCP integration.
 - [Paperade Startup Idea Generator](https://www.paperade.co/) — Insights on academic papers to help you find your next big idea.
 - [PrepAI](https://www.prepai.in/us/) — PrepAI is a one stop solution for all your assessment needs and question papers with it’s most advanced AI capabilities.
 - [Scholarcy](https://www.scholarcy.com/) — Scholarcy™ is an online summarizing tool that generates and converts long articles into summary flashcards. Sign up free & start summarizing
