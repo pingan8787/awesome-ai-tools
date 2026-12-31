@@ -596,6 +596,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Tabnine](https://www.tabnine.com/) — Tabnine will help you write code faster – all in your favorite IDE.
 - [Testkit](https://testkit.app/) — Create and run end-to-end, integration, and visual regression tests without any code, with Testkit automagically taking care of fixing broken tests
 - [Text2SQL.AI](https://www.text2sql.ai/) — Generate SQL queries with AI in seconds!
+- [The Late Edition](https://lidnight.app/en/intel/) — Free, source-verified AI coding CLI changelog, model limits, and breaking-changes briefing (Claude Code, Codex CLI, Gemini CLI, OpenCode, Copilot CLI) updated every 6 hours with RSS/OPML and Markdown views.
 - [Vivid](https://www.vivid.lol/) — Make CSS styling a breeze with Vivid's in-browser visual editor that automatically updates your code.
 - [WhatTheDiff](https://whatthediff.ai/) — Your AI-powered code review assistant. Save costly developer time by automating pull request summaries.
 - [WidgetsAI](https://widgetsai.com/) — WidgetsAI is a no-Code white-label platform that offers monetizable and embeddable AI Widgets. With WidgetsAI, you get access to a diverse range of AI widgets, including blog posts and Twitter tweet generators, as well as customizable chatbots.
