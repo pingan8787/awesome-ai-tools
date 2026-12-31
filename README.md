@@ -294,6 +294,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Raphael AI](https://raphael.app/) — Browser-based AI image and video generator supporting 32 languages with background removal, outpainting (uncrop), and image-to-image editing; free standard generation without sign-up.
 
 <a id="category-2"></a>
+- [AI Chat Exporter](https://neocortexai.in/ai-chat-exporter) - Privacy-first Chrome extension to export ChatGPT, Claude, Gemini, and DeepSeek conversations to PDF, Markdown, and JSON.
 ## ✍️ Writing
 
 - [AI Cowriter](https://ai-cowriter.com/) — Write 10x faster with AI-generated autocomplete text suggestions
