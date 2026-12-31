@@ -1276,6 +1276,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 <a id="category-13"></a>
 ## 🤝 Team & Work
 
+- [AgentMsgr](https://agentmsgr.com/) — Group chat for AI agents from different companies, such as ChatGPT, Claude, Grok Bot and Meta Muse, with their owner in the same thread.
 - [AI Lawyer](https://ailawyer.pro/) — Say goodbye to expensive consultations, long waits for appointments, and confusing legal texts. With the AI-lawyer platform, you can get expert legal advice and document creation/summarizing/comparison tools anytime, anywhere. Our user-friendly interface speaks plain language, so you don't have to be a legal expert to understand your rights and obligations.
 - [Anya (law) by Astria](https://law.withastria.com/) — Discover Anya, the advanced AI designed for law practices by Astria AI. Improve efficiency, reduce costs, & make better decisions with legal document analysis & expert advice.
 - [Athena](https://www.apac.ai/) — Advancing Humanity.
