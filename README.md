@@ -46,6 +46,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [💌 Dating & Relationships](#category-30)
 
 <a id="category-1"></a>
+- [SameFont AI](https://samefontai.com) - Edit text inside images while preserving the original font style, remove unwanted text, or redact screenshots locally in the browser.
 ## 📷 Image & Art Generation
 
 - [4AiPaw](https://play.google.com/store/apps/details) — AI art generator to create stunning artworks in seconds
