@@ -982,6 +982,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [ArtImageHub](https://artimagehub.com/old-photo-restoration) — AI-powered old photo restoration. Fixes scratches, fading, blur, and water damage on old family photos. One-time $4.99, no subscription.
 - [TinyTools](https://tinytools-smoky.vercel.app/) — Free browser-based AI background remover that runs fully on-device via WebAssembly — no upload, no signup. Also includes OG image generator, favicon generator, color palette generator, SEO meta tag generator, AI cost calculator, and AI robots.txt generator. Open source.
 - [TinyMast](https://tinymast.com/image-compress/) — Free image compressor that hits a target KB size per file (20/50/100 KB or any value), up to 100 JPG/PNG/WebP/GIF images per batch with ZIP download; the same site compresses, merges, splits and OCRs PDFs. No signup, and uploaded files are deleted within 24 hours.
+- [WOBverse](https://wobverse.com/en/) — Free browser photo editor and animator that processes images on-device without uploads or signup; includes background cutout, object removal, upscaling up to 4096 px, black-and-white colorization, 59 styles, and GIF/WebM/MP4/APNG export.
 
 <a id="category-8"></a>
 ## 🗣️ Text & Speech
