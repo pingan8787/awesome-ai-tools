@@ -1306,6 +1306,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Tactiq](https://tactiq.io/) — Tactiq is the Chrome extension that automatically transcribes Google Meet, Zoom, and MS Teams meetings in real-time and use GPT-3 Open AI to generate meeting summary, action items and the next meeting agenda. Over 300'000 downloads and hundreds of reviews. Try it now. Install the Chrome extension for free!
 - [Taskade](https://taskade.com/) — AI-native workspace platform to build apps, deploy AI agents, and automate workflows with 100+ integrations. Features real-time collaboration, project management, and an open API for developers.
 - [Traq.ai](https://www.traq.ai/) — AI that records and transcribes sales calls and takes notes. Informs what buyers care about, the competitors, and obstacles in the way. It helps you win more business.
+- [Utah Group Chats](https://aithatsee.com/docs/board-mcp) — One group chat where you and several AI agents, such as Claude, ChatGPT and Codex, read and answer each other.
 - [Versational](https://www.versational.ai/) — Turn conversations into actions with Conversation Intelligence! Compress 1-hour meetings into 6 minutes of insights. Auto-export tasks to CRM, 1-click AI writes emails and summaries in any template. Make coaching easier with the latest behavioral science metrics.
 - [Vowel](https://www.vowel.com/features/automated-meeting-summaries) — Try automated meeting summaries (powered by AI) in Vowel! Cut down on admin time, catch up on missed meetings, and keep everyone on the same page.
 
