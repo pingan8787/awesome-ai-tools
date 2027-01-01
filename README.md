@@ -1368,6 +1368,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Gift Box](https://www.giftbox.co/) — The Perfect Gift Idea
 - [Gift Genie](https://www.giftgenie.ai/) — Gift Genie AI is an AI-powered that allows you to find the perfect gift in seconds with AI for free. Jot down a brief description of your recipient, and get a list of gifts our AI genie believes will delight them.
 - [Giftastic AI](https://giftastic.ai/) — Personalised gift ideas for every occasion!
+- [GiftBack](https://joingiftback.com) — Free AI-powered gift finder and hosted remote MCP server (14 tools, zero auth) for universal wishlists, Secret Santa draws, virtual White Elephant games, and 0%-fee baby, wedding, and doula registries.
 - [GiftBot](https://www.getgift.help/) — Struggling to figure out what gift to get someone?
 - [Gifts Genie](https://gen.gifts/) — Genie - AI Gifts Generator
 - [Hairstyle AI](https://www.hairstyleai.com/) — Upload you photos and let artificial intelligence technology generate new hairstyles for you
