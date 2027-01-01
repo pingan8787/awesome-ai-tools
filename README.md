@@ -1077,6 +1077,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Kanye Tweet Generator](https://www.kanyegenerator.com/) — Generate Kanye Tweets using AI. Built by Ryan Doyle.
 - [Magic Mate](https://www.getmagicmate.com/) — Smart AI assistant for WhatsApp - Chat GPT, Dalle, Instruct Pix2Pix and more
 - [MightyGPT](https://www.mightygpt.com/) — Now enjoy the Most Powerful chatbot directly on WhatsApp
+- [Mujib](https://aimujib.com) - Self-serve AI customer support agents for WhatsApp, Instagram, Messenger, web chat and voice calls, in many languages and local dialects.
 - [MyAnima AI Companion](https://myanima.ai/) — AI companion that cares. Have a friendly chat, roleplay, grow your communication and relationship skills.
 - [NOLU](https://noluai.com/) — A simple interface for interacting with the GPT-3 AI.
 - [Oracle](https://askoracle.app/) — Get instant answers to all your burning questions with Oracle. Simply ask on Slack and let our AI generate an answer for you. Connect Oracle to Slack, Google Docs, and Confluence with just one click and maximize your productivity.
