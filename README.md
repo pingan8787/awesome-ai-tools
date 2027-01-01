@@ -1666,6 +1666,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Resume Check](https://resumecheck.net/) — Correct your Resume with GPT3 🤖 Use AI to make your Resume stand out and be without grammar mistakes.
 - [Resume Studio](https://resumestudio.careers/) — Looking for a resume builder? Check out Resume studio - it's simple and easy to use! With our AI-powered functionalities, you can create a resume in minutes !
 - [Resume Worded](https://resumeworded.com/index.php) — Our online resume and LinkedIn grader instantly scores your resume and LinkedIn profile and gives you detailed feedback on how to get more opportunities and interviews.
+- [Road to Offer](https://www.roadtooffer.com/ai-case-interview-simulator) - AI voice and guided mock case interview simulator for consulting prep with exhibits, structured drills, and scored feedback.
 - [Writemeacoverletter](https://writemeacoverletter.com/) — Generate a cover letter in seconds using AI. Just upload your CV, share a link to the job you want, and we'll do the rest.
 - [Your Cover Letter](https://yourcoverletter.com/) — Apply for your dream jobs using our AI Cover Letter builder. Add your Resume and the Job Description to generate a Cover Letter in seconds.
 - [SweetSpot](https://www.sweetspot.so/) — Government contract bidding made easy.
