@@ -1701,6 +1701,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Upword](https://www.upword.ai/) — Capture the key takeaways with Upword’s AI, create personalized summary docs and manage your knowledge. Upword transforms content into knowledge.
 - [Wordfixerbot](https://www.wordfixerbot.com/) — WordfixerBot's Paraphrasing Tool is the perfect tool to help you quickly and accurately rephrase any texts, sentences, articles, paragraphs, papers, or documents. Get started now and make your writing stand out!
 - [Wordtune Read](https://www.wordtune.com/read) — Wordtune Read is an AI reader that summarizes long documents so you can understand more, faster.
+- [DailyVox](https://getdailyvox.com/?utm_source=pingan8787-awesome-ai-tools&utm_medium=listing) — Free voice journal for iPhone and Android. You talk, the phone transcribes it. No account, no server, and you can seal entries until next year.
 
 <a id="category-19"></a>
 ## 🎹 Music & Lyrics
