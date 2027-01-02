@@ -1113,7 +1113,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Opera Aria](https://blogs.opera.com/desktop/2023/05/opera-unveils-integrated-browser-ai-aria/) — Aria is an AI chatbot developed by Opera, integrated directly into their web browser sidebar. It acts as a virtual assistant, providing users with various features and capabilities.
 - [RemoteOpenClaw](https://remoteopenclaw.com) — Open marketplace for AI skills and personas built on OpenClaw. Discover, share, and sell AI agent skills and personas.
 - [Keiki](https://onkeiki.com) — Build or connect an AI agent that customers can text over iMessage, with a shared inbox for human takeover.
-- [Quock](https://github.com/matteocelani/quock) — Native iOS client for Ollama Cloud. Sign in with an ollama.com account to chat with cloud-hosted models; chat history stays on the device.
+- [Quock](https://github.com/matteocelani/quock) — Privacy-first, open-source Ollama app for iPhone, iPad and Mac. Small models run on the device, offline and with no account; Ollama Cloud is there for bigger ones. Chat history stays on the device.
 
 <a id="category-10"></a>
 ## 📚 Research & Education
