@@ -550,6 +550,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Datamaker](https://www.datamaker.dev/) — If you are a Webflow Designer or Webflow Developer then you need to see these tools. Use AI to create code and copy to solve your Webflow problems.
 - [Debuild](https://debuild.app/) — Build web apps lightning fast.
 - [Double](https://www.usedouble.com/) — Double is an internet-capable GPT bot that can automate repetitive tasks, like scraping websites, cleaning data, and searching Google in bulk.
+- [DSH Explore](https://dshapp.ai/templates?lang=en) — AI coding prompts with hands-on checks for browser games, 3D scenes and interactive diagrams.
 - [Duino Code Generator](https://www.duinocodegenerator.com/) — Automatically generate code for any Arduino compatible board with a single click. Let AI do the hard work so you can spend more time tinkering!
 - [Dust](https://dust.tt/) — Design and Deploy Large Language Model Apps. Prompt engineering, re-imagined.
 - [Dystr](https://dystr.com/) — Dystr is an AI powered engineering environment designed to help technical teams automate tasks, run analysis with visualizations, & perform complex calculations
