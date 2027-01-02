@@ -1904,6 +1904,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [AlphaResearch](https://alpharesearch.io/) — AlphaResearch helps investors extract information from unstructured texts, filings, earnings call transcripts, and much more.
 - [Avanzai](https://avanz.ai/) — Avanzai helps accelerate your financial data analysis by letting you use natural language to output production ready Python code
 - [Chaplin - ChatGPT Trading Assistant & Bot Builder](https://chaplin.app/) — Take all the guess work out of your time and quickly and easily build Indicators, Back test strategies and launch sophisticated Trading Bots without writing a single line of code. Support Stocks, Forex, Crypto, Futures, Options.
+- [Equibles](https://equibles.com/mcp) — Hosted MCP server for SEC filings, financial statements, earnings-call transcripts, 13F holdings, insider trades and stock prices, with OAuth sign-in or an API key.
 - [Finalle.ai](https://finalle.ai/) — Your GPT Powered Wall Street Analyst
 - [FinseaAI](https://finsea.ai/) — Search the Stock Market, Crypto and everything Finance powered by AI
 - [Gorilla AI](https://gorillaterminal.com/ai-landing) — Use bleeding-edge AI to analyze stocks
