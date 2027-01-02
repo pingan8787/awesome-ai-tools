@@ -966,6 +966,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [SceneryAI](https://sceneryai.com/) — Generate or update existing images with our AI image editing tool.
 - [Slazzer 3.0](https://www.slazzer.com/) — Remove background from image automatically in 5 seconds. Don't waste time manually selecting pixels. Just upload photo & get instant cutout.
 - [SparkPix](https://sparkpix.ai/) — Prompt-based AI photo editor that makes AI-generated photos look more real by fixing plastic skin and uncanny faces.
+- [StayLocalKit AI Image Upscaler](https://staylocalkit.com/tools/image-upscaler) — Free browser-local 2x/4x AI image upscaler powered by Real-ESRGAN Compact (BSD-3-Clause) via ONNX Runtime Web (WebGPU/WASM) with tiled inference, zero uploads, and offline reuse
 - [Stillgram](https://stillgram.io/) — Stillgram is an A.I. point & shoot camera app that magically removes background crowds from your urban/travel photos. FREE & PRO versions. GET IT NOW!!
 - [Synthesys](https://synthesys.io/x/) — Start Turning Your Online Inspiration Into Your Own Unique Creations!
 - [Text to Image by Photoleap](https://www.photoleapapp.com/) — Use all-in-one photo editor Photoleap for amazing creations on your iPhone: Change backgrounds, remove objects, create collages, apply filters & effects. Try a 7 day free trial now.
